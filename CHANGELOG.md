@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- `rift` pack: the Primary Cave spawns only zombies (count 1 to 2, weight 100, one `spawn_costs` entry), which the Mobs plugin turns into Maniers. Bats are unchanged.
+
 ## [0.37.0] - 2026-11-28
 
 minecraft-ref: 15ba35f63b3f62b61baacdf55ea6faa4ae514414
