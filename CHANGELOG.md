@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.37.0] - 2026-11-28
+
+minecraft-ref: 15ba35f63b3f62b61baacdf55ea6faa4ae514414
+
+The mobs pack's 33rd batch: the Iceologer redrawn after Daxton's picture (look only), with its own face: glowing red eyes in an ice-blue ring, a bigger trimmed hood, a trimmed front panel, pale cuffs and boots.
+
+### Changed
+
+- `mobs` pack: the Iceologer's look changes: `iceologer_arm_l_1.json`, `iceologer_arm_r_1.json`, `iceologer_h_head_1.json`, `iceologer_leg_l_1.json`, `iceologer_leg_r_1.json` and `iceologer_torso_1.json` change, `iceologer_ice_1.png` and `iceologer_ice_2.png` are added, and `iceologer_iceologer.png` and `iceologer_illager_face.png` are removed.
+- `mobs` pack: the items atlas, `assets/minecraft/atlases/items.json`, drops `minecraft:entity/illager/pillager` for the Iceologer. It only names the vanilla textures; no Mojang pixels ship. Every other existing model, texture and item is unchanged, and so is the pack icon.
+
 ## [0.36.5] - 2026-11-28
 
 minecraft-ref: 3e666366f1399dc0bba0d3ba62f5c8060aa57abb

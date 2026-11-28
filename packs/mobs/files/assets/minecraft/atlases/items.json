@@ -38,11 +38,6 @@
     {
       "type": "minecraft:single",
       "resource": "minecraft:entity/illager/pillager",
-      "sprite": "bettermodel:item/iceologer_illager_face"
-    },
-    {
-      "type": "minecraft:single",
-      "resource": "minecraft:entity/illager/pillager",
       "sprite": "bettermodel:item/illadator_illager_face"
     },
     {

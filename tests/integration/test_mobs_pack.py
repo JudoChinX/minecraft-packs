@@ -170,6 +170,7 @@ _MODELS = (
     'built_hopper',
     'built_poisonous_slime',
     'prime_illusioner',
+    'built_sarmoo',
 )
 _BLOCKS = (
     'moldy_oak_planks',
