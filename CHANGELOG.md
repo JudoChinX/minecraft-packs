@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.38.0] - 2026-11-29
 
-minecraft-ref: 0b9ac7e62e83a16259eb37f9b0319f376e345301
+minecraft-ref: aa7bee5476a44b7e8b91929fafa9b7cd1075326e
 
 The Paradox Rift refinement: the Manier, the Primary Cave's only monster, and the Rift's own surface blocks.
 
