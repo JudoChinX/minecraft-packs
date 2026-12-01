@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.38.1] - 2026-12-01
+
+minecraft-ref: 38a46098050b49bd37fe45060a6d833bf4506408
+
+### Changed
+
+- New mob burner, Daxton's idea.
+
 ## [0.38.0] - 2026-11-29
 
 minecraft-ref: aa7bee5476a44b7e8b91929fafa9b7cd1075326e
