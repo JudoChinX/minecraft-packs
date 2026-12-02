@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.38.3] - 2026-12-01
+
+minecraft-ref: 447d94fa55cd6c631d579dc3f05763e9b6d0266c
+
+### Changed
+
+- New structure Sulfur Ruin2, built by Daxton.
+
 ## [0.38.2] - 2026-12-01
 
 minecraft-ref: b282923640ee72f19082ebd9901ca88715321a36
