@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.38.4] - 2026-12-02
+
+minecraft-ref: 3f28a78165455b40b3c7205eeaeedb4628788160
+
+### Changed
+
+- New structure Sculk Ruin, built by Daxton.
+
 ## [0.38.3] - 2026-12-01
 
 minecraft-ref: 447d94fa55cd6c631d579dc3f05763e9b6d0266c
