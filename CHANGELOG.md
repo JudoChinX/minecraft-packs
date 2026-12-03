@@ -20,7 +20,7 @@ The Paradox Rift's rock: seven more borrowed brown mushroom block states.
 - `mobs` pack: `assets/minecraft/blockstates/brown_mushroom_block.json` draws the seven states. Every other existing model, texture and item is unchanged, and so is the pack icon.
 - `rift` pack: no change to its files; its README notes that the worldgen still names vanilla rock, which an offline swap replaced in every full chunk.
 
-minecraft-ref: 93497daa164855c0be3e50ee67628c742d7a8044
+minecraft-ref: 10d058773a0cdb9fad53562bd6cc107edd1f27b9
 
 ## [0.38.5] - 2026-12-02
 
