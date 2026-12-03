@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.38.5] - 2026-12-02
+
+minecraft-ref: b28fe7d40f6f7e8f8ca2ed8f62811278afc2500c
+
+### Changed
+
+- New mob ender crawler, built by Daxton.
+
 ## [0.38.4] - 2026-12-02
 
 minecraft-ref: 3f28a78165455b40b3c7205eeaeedb4628788160
