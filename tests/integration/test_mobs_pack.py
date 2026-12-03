@@ -172,6 +172,9 @@ _MODELS = (
     'prime_illusioner',
     'built_sarmoo',
     'manier',
+    'built_burner',
+    'built_ender_crawler',
+    'built_endergraw',
 )
 _BLOCKS = (
     'moldy_oak_planks',
@@ -186,6 +189,13 @@ _BLOCKS = (
     'fire_mud',
     'paradox_moss',
     'warped_moss',
+    'rift_basalt',
+    'rift_gravel',
+    'rift_marble',
+    'rift_slate',
+    'rift_soil',
+    'rift_stone',
+    'rift_tuff',
 )
 _BORROWED = {
     'moldy_oak_planks': 'mushroom_stem',
@@ -231,6 +241,24 @@ _SURFACE = {
     },
     'fire_mud': {'down': 'true', 'east': 'true', 'north': 'false', 'south': 'false', 'up': 'true', 'west': 'false'},
     'warped_moss': {'down': 'true', 'east': 'false', 'north': 'false', 'south': 'false', 'up': 'true', 'west': 'true'},
+}
+
+
+def _faces(*on: str) -> dict[str, str]:
+    """A six-face map with only ``on`` set to ``'true'``."""
+    return {face: 'true' if face in on else 'false' for face in _FACES}
+
+
+# The Rift's rock (0.39.0): seven more brown states, after the surface's in the blockstate's order. The rift data pack
+# names vanilla rock; the offline swap (minecraft rift_swap.py) places these states, so they are pinned here (D7 A).
+_ROCK = {
+    'rift_stone': _faces('down', 'north', 'up'),
+    'rift_slate': _faces('down', 'south', 'up'),
+    'rift_tuff': _faces('down', 'east'),
+    'rift_basalt': _faces('down', 'north'),
+    'rift_marble': _faces('down', 'south'),
+    'rift_soil': _faces('down', 'west'),
+    'rift_gravel': _faces('east'),
 }
 _REFERENCE = re.compile(r'^(bettermodel|mobs):([a-z0-9_/]+)$')
 _ATLAS = _ASSETS / 'minecraft' / 'atlases' / 'items.json'
@@ -371,7 +399,7 @@ def test_borrowed_blockstate_draws_the_block_only_in_its_state(block: str) -> No
     ours = f'mobs:block/{block}'
     ores = {_state_key(faces): f'mobs:block/{ore}' for ore, (on, faces) in _ORES.items() if on == base}
     if base == 'brown_mushroom_block':
-        ores |= {_state_key(faces): f'mobs:block/{name}' for name, faces in _SURFACE.items()}
+        ores |= {_state_key(faces): f'mobs:block/{name}' for name, faces in {**_SURFACE, **_ROCK}.items()}
     vanilla = {f'minecraft:block/{base}', 'minecraft:block/mushroom_block_inside'}
     assert {part['apply']['model'] for part in parts} == vanilla | {ours} | set(ores.values())
     assert [part['apply']['model'] for part in parts[-1 - len(ores) :]] == [ours, *ores.values()]

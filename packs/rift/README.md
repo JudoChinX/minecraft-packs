@@ -57,6 +57,10 @@ from vanilla blocks.
 - **The surface blocks:** the surface rule, `paradox:fire_mud` and `paradox:warped_clump` still name `grass_block`, `mud`
   and `warped_wart_block`: the Mobs console repaint (`mobs rift surface apply`) replaced them in every generated chunk,
   and a chunk generated later would show the vanilla blocks.
+- **The rock:** the worldgen still names `stone`, `deepslate`, `tuff`, `smooth_basalt`, the three blobs, `dirt` and
+  `gravel` (and the Mobs populator its `deepslate` seals and shelves); an offline swap (minecraft `rift_swap.py`, 2026-12
+  (the deploy window)) turned them into the Rift rock in every full chunk, so a chunk generated later (the ring past the
+  border) shows vanilla rock.
 
 ## Installing
 

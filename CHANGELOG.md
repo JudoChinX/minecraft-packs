@@ -7,6 +7,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.39.0] - 2026-12-02
+
+The Paradox Rift's rock: seven more borrowed brown mushroom block states.
+
+### Added
+
+- `mobs` pack: the Rift's seven rock blocks, drawn on borrowed brown mushroom block states: Rift stone (`mobs:rift_stone`), slate (`mobs:rift_slate`), tuff (`mobs:rift_tuff`), basalt (`mobs:rift_basalt`), marble (`mobs:rift_marble`), soil (`mobs:rift_soil`) and gravel (`mobs:rift_gravel`).
+
+### Changed
+
+- `mobs` pack: `assets/minecraft/blockstates/brown_mushroom_block.json` draws the seven states. Every other existing model, texture and item is unchanged, and so is the pack icon.
+- `rift` pack: no change to its files; its README notes that the worldgen still names vanilla rock, which an offline swap replaced in every full chunk.
+
+minecraft-ref: 93497daa164855c0be3e50ee67628c742d7a8044
+
 ## [0.38.5] - 2026-12-02
 
 minecraft-ref: b28fe7d40f6f7e8f8ca2ed8f62811278afc2500c
