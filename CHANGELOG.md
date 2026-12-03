@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.40.1] - 2026-12-03
+
+minecraft-ref: 2b07c19ea3101e678e03d3006bdad4eadf1ead6b
+
+### Changed
+
+- New Blub skin, painted by Daxton.
+
 ## [0.40.0] - 2026-12-03
 
 The mobs pack's 34th batch: the Blub, the Dark Dip Blub and the Dip Blub.
