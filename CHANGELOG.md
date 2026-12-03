@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.40.0] - 2026-12-03
+
+The mobs pack's 34th batch: the Blub, the Dark Dip Blub and the Dip Blub.
+
+### Added
+
+- `mobs` pack: three more mobs as BetterModel 3.5.0 display models — the Blub, the Dark Dip Blub and the Dip Blub; the Blubby Berry item (`mobs:blubby_berry`); and the blubby berry bush, with berries (`mobs:blubby_berry_bush`) and bare (`mobs:blubby_berry_bush_bare`), drawn on two borrowed brown mushroom block states.
+
+### Changed
+
+- `mobs` pack: `assets/minecraft/blockstates/brown_mushroom_block.json` draws the bush's two states. Every other existing model, texture and item is unchanged, and so is the pack icon.
+
+minecraft-ref: 7fcf431efb899461d16fe427e83a3a0da251cc9f
+
 ## [0.39.0] - 2026-12-02
 
 The Paradox Rift's rock: seven more borrowed brown mushroom block states.

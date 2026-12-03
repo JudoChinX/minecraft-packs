@@ -96,6 +96,7 @@ _ITEMS = (
     'paradox_pickaxe',
     'paradox_prism',
     'paradox_prism_shard',
+    'blubby_berry',
 )
 _MODELS = (
     'blob',
@@ -175,6 +176,9 @@ _MODELS = (
     'built_burner',
     'built_ender_crawler',
     'built_endergraw',
+    'blub',
+    'dark_dip_blub',
+    'dip_blub',
 )
 _BLOCKS = (
     'moldy_oak_planks',
@@ -196,6 +200,8 @@ _BLOCKS = (
     'rift_soil',
     'rift_stone',
     'rift_tuff',
+    'blubby_berry_bush',
+    'blubby_berry_bush_bare',
 )
 _BORROWED = {
     'moldy_oak_planks': 'mushroom_stem',
@@ -259,6 +265,12 @@ _ROCK = {
     'rift_marble': _faces('down', 'south'),
     'rift_soil': _faces('down', 'west'),
     'rift_gravel': _faces('east'),
+}
+# The blubby berry bush (0.40.0, mobs batch 34): two more brown states, after the rock's in the blockstate's order. The
+# Mobs plugin's forest populator places them in new chunks only, so they are pinned here.
+_BUSH = {
+    'blubby_berry_bush': _faces('north'),
+    'blubby_berry_bush_bare': _faces('south'),
 }
 _REFERENCE = re.compile(r'^(bettermodel|mobs):([a-z0-9_/]+)$')
 _ATLAS = _ASSETS / 'minecraft' / 'atlases' / 'items.json'
@@ -399,7 +411,7 @@ def test_borrowed_blockstate_draws_the_block_only_in_its_state(block: str) -> No
     ours = f'mobs:block/{block}'
     ores = {_state_key(faces): f'mobs:block/{ore}' for ore, (on, faces) in _ORES.items() if on == base}
     if base == 'brown_mushroom_block':
-        ores |= {_state_key(faces): f'mobs:block/{name}' for name, faces in {**_SURFACE, **_ROCK}.items()}
+        ores |= {_state_key(faces): f'mobs:block/{name}' for name, faces in {**_SURFACE, **_ROCK, **_BUSH}.items()}
     vanilla = {f'minecraft:block/{base}', 'minecraft:block/mushroom_block_inside'}
     assert {part['apply']['model'] for part in parts} == vanilla | {ours} | set(ores.values())
     assert [part['apply']['model'] for part in parts[-1 - len(ores) :]] == [ours, *ores.values()]
