@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.40.2] - 2026-12-03
+
+minecraft-ref: 9deb05dc21f2631ab43c6ec43883eb9a3afe36e0
+
+### Changed
+
+- New Prime Illusioner skin, painted by Daxton.
+
 ## [0.40.1] - 2026-12-03
 
 minecraft-ref: 2b07c19ea3101e678e03d3006bdad4eadf1ead6b
