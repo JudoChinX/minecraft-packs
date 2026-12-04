@@ -8,11 +8,6 @@
     {
       "type": "minecraft:single",
       "resource": "minecraft:entity/illager/pillager",
-      "sprite": "bettermodel:item/archer_illager_face"
-    },
-    {
-      "type": "minecraft:single",
-      "resource": "minecraft:entity/illager/pillager",
       "sprite": "bettermodel:item/archevoker_illager_face"
     },
     {
@@ -29,11 +24,6 @@
       "type": "minecraft:single",
       "resource": "minecraft:entity/pig/pig_temperate",
       "sprite": "bettermodel:item/hopping_pig_vanilla_pig"
-    },
-    {
-      "type": "minecraft:single",
-      "resource": "minecraft:entity/illager/pillager",
-      "sprite": "bettermodel:item/hunter_illager_face"
     },
     {
       "type": "minecraft:single",
@@ -104,11 +94,6 @@
       "type": "minecraft:single",
       "resource": "minecraft:entity/illager/pillager",
       "sprite": "bettermodel:item/simphtomer_illager_face"
-    },
-    {
-      "type": "minecraft:single",
-      "resource": "minecraft:entity/illager/pillager",
-      "sprite": "bettermodel:item/sulter_illager_face"
     },
     {
       "type": "minecraft:single",

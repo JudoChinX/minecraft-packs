@@ -54,14 +54,15 @@ Every custom mob look on the server this repository serves, as one resource pack
   borrowed tripwire state, open and shut; below).
 - **Daxton's 27th batch**, from the same pipeline: the Paradox Seeker, with the Totem of Paradox and the Primary
   Catalyst.
-- **Daxton's 30th batch**, from the same pipeline: the Hunter and the Sulter, each wearing the illager face (below),
+- **Daxton's 30th batch**, from the same pipeline: the Hunter and the Sulter (their own faces since 0.41.0),
   with the Junk Axe and the Sand Dust.
 - **Daxton's 34th batch**, from the same pipeline: the Blub, the Dark Dip Blub and the Dip Blub.
+- **Daxton's 35th batch** (0.41.0), from the same pipeline: new looks for the Archer (eyepatch, no helmet), the Sulter (robes, surprised brows), the Hunter (dark red, dark brows) and the three Blubs (wider faces, darker eyes, new skins), each of the three illagers now with its own original face.
 - **The Paradox Rift rework** (0.36.0), from the same pipeline: the Prime Illusioner, and the Paradox Pickaxe, Prism and Prism Shard items.
 - **The Iceologer's look** (0.37.0), from the same pipeline: the Iceologer redrawn with its own original face (glowing red eyes in an ice-blue ring), no longer the illager face.
 - **The Paradox Rift refinement** (0.38.0), from the same pipeline: the Manier, and the Paradox Moss, Fire Mud and Warped
   Moss blocks.
-- **The Archer's look** (0.34.0), from the same pipeline: the Archer wearing the illager face (below), a grey helmet and an orange jacket.
+- **The Archer's look** (0.34.0), from the same pipeline: the Archer with a grey helmet and an orange jacket (since 0.41.0 its own face with an eyepatch, no helmet).
 - **The Paradox Rift** (0.29.0), from the same pipeline: the four Rift ores (eatherite, pirelite, paralite and
   abyslite) as placed blocks and items, their raw items and ingots, and the Rift Upgrade Template (below).
 - **The Paradox Rift gear** (0.30.0), from the same pipeline: a sword, pickaxe, axe, shovel, hoe, helmet, chestplate,
@@ -91,7 +92,7 @@ texture.
 ## The illager faces
 
 The Summoner, the Enchanter, the Arch-Illager, the five pirates, the Pirate Captain, the Geomancer, the Infernoillager,
-the Simphtomer, the Archevoker, the Miner, the Wielder, the Wicked Geomancer, the Invader, the Illadator, the Sword Illadator, the Hunter and the Sulter wear the vanilla illager face, the one the pillager, the vindicator
+the Simphtomer, the Archevoker, the Miner, the Wielder, the Wicked Geomancer, the Invader, the Illadator and the Sword Illadator wear the vanilla illager face, the one the pillager, the vindicator
 and the evoker share, without the pack carrying it. Their head and nose use a second texture,
 `bettermodel:item/<model>_illager_face`, laid out like the vanilla illager texture. The pack ships that texture as an
 original stand-in, `assets/bettermodel/textures/item/<model>_illager_face.png`: a grey-green illager-style face drawn

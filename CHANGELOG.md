@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.41.0] - 2026-12-04
+
+minecraft-ref: a738c755578aacbeb88a556c34659ce79513ebe7
+
+The mobs pack's 35th batch: new looks for the Archer, the Sulter, the Hunter and the three Blubs.
+
+### Changed
+
+- `mobs` pack: the Archer wears an eyepatch and no helmet; the Sulter gets robes and surprised brows; the Hunter is dark red with dark brows; the Blub, the Dip Blub and the Dark Dip Blub get wider faces, darker eyes and new skins (Daxton's painted Blub skin of 0.40.1 is replaced, as he asked).
+- `mobs` pack: the Archer, the Hunter and the Sulter now draw their own original faces, so the items atlas no longer names `minecraft:entity/illager/pillager` for them and their `*_illager_face.png` stand-ins are gone. Every other model, texture and item is unchanged, and so is the pack icon.
+
 ## [0.40.2] - 2026-12-03
 
 minecraft-ref: 9deb05dc21f2631ab43c6ec43883eb9a3afe36e0
