@@ -7,9 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.41.1] - 2026-12-04
+
+minecraft-ref: e9b74e83bedf32cbb437808607f7b53c7f1d6d7c
+
 ### Changed
 
 - `built-mobs.zip` also carries uploaded models, `upl_<id>.bbmodel`, beside the `built_*` files.
+- New Blub skin, painted by Daxton.
 
 ## [0.41.0] - 2026-12-04
 
