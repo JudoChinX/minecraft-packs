@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- `built-mobs.zip` also carries uploaded models, `upl_<id>.bbmodel`, beside the `built_*` files.
+
 ## [0.41.0] - 2026-12-04
 
 minecraft-ref: a738c755578aacbeb88a556c34659ce79513ebe7

@@ -1,6 +1,7 @@
 """The built-mobs bundle: ``built-mobs/`` zipped deterministically for a release.
 
-The Mobs plugin reads the bundle as a stored zip of flat ``built_*.json`` and ``built_*.bbmodel`` entries.
+The Mobs plugin reads the bundle as a stored zip of flat entries: ``built_*.json`` (the mob), ``built_*.bbmodel``
+(its model), and ``upl_*.bbmodel`` (a model uploaded for a ``model.yml`` mob).
 It reuses the pack zip layout (sorted, stored, zip epoch, mode 0644), so the same files always give the
 same bytes and the same SHA-256.
 """
@@ -12,7 +13,7 @@ from minecraft_packs.archive import zip_flat
 
 SHA256_SUFFIX = '.sha256'
 
-_ENTRY = re.compile(r'built_[a-z0-9_]+\.(json|bbmodel)')
+_ENTRY = re.compile(r'built_[a-z0-9_]+\.(json|bbmodel)|upl_[a-z0-9_]+\.bbmodel')
 
 
 def sha256_path(zip_path: Path) -> Path:
@@ -30,8 +31,8 @@ def sha256_path(zip_path: Path) -> Path:
 def zip_bundle(src: Path, out: Path) -> str:
     """Zip the built mobs in a directory and write the zip's SHA-256 file beside it.
 
-    Only top-level files named ``built_<id>.json`` or ``built_<id>.bbmodel`` go in; the README and anything
-    else is left out. A directory with none gives a valid, empty zip.
+    Only top-level files named ``built_<id>.json``, ``built_<id>.bbmodel`` or ``upl_<id>.bbmodel`` (a model
+    uploaded for a ``model.yml`` mob) go in; the README and anything else is left out. A directory with none gives a valid, empty zip.
 
     Args:
         src: The ``built-mobs/`` directory.

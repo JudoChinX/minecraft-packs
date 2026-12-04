@@ -66,6 +66,26 @@ def test_readme_excluded(tmp_path: Path) -> None:
     assert names == ['built_ant.bbmodel', 'built_ant.json', 'built_zed.json']
 
 
+def test_uploaded_models_go_in_and_nothing_else_new(tmp_path: Path) -> None:
+    """Test uploaded ``upl_<id>.bbmodel`` files go in, and no other new name does."""
+    src = tmp_path / 'built-mobs'
+    src.mkdir()
+    for name in (
+        'built_ant.json',
+        'built_ant.bbmodel',
+        'upl_fox.bbmodel',
+        'upl_fox.json',
+        'uploaded.json',
+        'Upl_X.bbmodel',
+        'notes.txt',
+    ):
+        (src / name).write_text('{}', encoding='utf-8')
+
+    zip_bundle(src, tmp_path / 'built-mobs.zip')
+
+    assert _names(tmp_path / 'built-mobs.zip') == ['built_ant.bbmodel', 'built_ant.json', 'upl_fox.bbmodel']
+
+
 def test_sha_file_format(tmp_path: Path) -> None:
     """Test the SHA-256 file is one sha256sum-format line naming the zip."""
     digest = zip_bundle(_bundle(tmp_path), tmp_path / 'dist' / 'built-mobs.zip')
