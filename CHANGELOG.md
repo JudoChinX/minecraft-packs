@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.41.4] - 2026-12-04
+
+minecraft-ref: 6029b92c45d340bf45e269f5d839c0b09a34c292
+
+### Changed
+
+- New Archer skin, painted by Daxton.
+
 ## [0.41.3] - 2026-12-04
 
 minecraft-ref: 8f2f652bcbb5cc0b6b05a0ee0eb2eada54003b06
