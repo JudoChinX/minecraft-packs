@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.41.2] - 2026-12-04
+
+minecraft-ref: e2111aea356a5a32218c648b5cff65e445cef01a
+
+### Changed
+
+- New Soul Creeper skin, painted by Daxton.
+
 ## [0.41.1] - 2026-12-04
 
 minecraft-ref: e9b74e83bedf32cbb437808607f7b53c7f1d6d7c
