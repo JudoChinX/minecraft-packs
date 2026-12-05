@@ -58,6 +58,9 @@ Every custom mob look on the server this repository serves, as one resource pack
   with the Junk Axe and the Sand Dust.
 - **Daxton's 34th batch**, from the same pipeline: the Blub, the Dark Dip Blub and the Dip Blub.
 - **Daxton's 35th batch** (0.41.0), from the same pipeline: new looks for the Archer (eyepatch, no helmet), the Sulter (robes, surprised brows), the Hunter (dark red, dark brows) and the three Blubs (wider faces, darker eyes, new skins), each of the three illagers now with its own original face.
+- **Daxton's 36th batch** (0.42.0), from the same pipeline: the Endersent and the Crystallized Enderman, with the
+  Heart of Ender, the Endersent Shard, the Endersent Scrap, the Paradox Shard and the Paradox Shard Block (a borrowed
+  brown mushroom block state).
 - **The Paradox Rift rework** (0.36.0), from the same pipeline: the Prime Illusioner, and the Paradox Pickaxe, Prism and Prism Shard items.
 - **The Iceologer's look** (0.37.0), from the same pipeline: the Iceologer redrawn with its own original face (glowing red eyes in an ice-blue ring), no longer the illager face.
 - **The Paradox Rift refinement** (0.38.0), from the same pipeline: the Manier, and the Paradox Moss, Fire Mud and Warped

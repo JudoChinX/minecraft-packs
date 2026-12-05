@@ -97,6 +97,10 @@ _ITEMS = (
     'paradox_prism',
     'paradox_prism_shard',
     'blubby_berry',
+    'endersent_scrap',
+    'endersent_shard',
+    'heart_of_ender',
+    'paradox_shard',
 )
 _MODELS = (
     'blob',
@@ -179,6 +183,8 @@ _MODELS = (
     'blub',
     'dark_dip_blub',
     'dip_blub',
+    'crystallized_enderman',
+    'endersent',
 )
 _BLOCKS = (
     'moldy_oak_planks',
@@ -202,6 +208,7 @@ _BLOCKS = (
     'rift_tuff',
     'blubby_berry_bush',
     'blubby_berry_bush_bare',
+    'paradox_shard_block',
 )
 _BORROWED = {
     'moldy_oak_planks': 'mushroom_stem',
@@ -272,6 +279,9 @@ _BUSH = {
     'blubby_berry_bush': _faces('north'),
     'blubby_berry_bush_bare': _faces('south'),
 }
+# The Paradox Shard Block (0.42.0, mobs batch 36): one more brown state, after the bush's in the blockstate's order. The
+# Mobs plugin places it when a player places the item, so it is pinned here.
+_SHARD = {'paradox_shard_block': _faces('west')}
 _REFERENCE = re.compile(r'^(bettermodel|mobs):([a-z0-9_/]+)$')
 _ATLAS = _ASSETS / 'minecraft' / 'atlases' / 'items.json'
 _VANILLA_TEXTURE = re.compile(r'^minecraft:entity/(illager|pig)/[a-z0-9_]+$')
@@ -411,7 +421,7 @@ def test_borrowed_blockstate_draws_the_block_only_in_its_state(block: str) -> No
     ours = f'mobs:block/{block}'
     ores = {_state_key(faces): f'mobs:block/{ore}' for ore, (on, faces) in _ORES.items() if on == base}
     if base == 'brown_mushroom_block':
-        ores |= {_state_key(faces): f'mobs:block/{name}' for name, faces in {**_SURFACE, **_ROCK, **_BUSH}.items()}
+        ores |= {_state_key(faces): f'mobs:block/{name}' for name, faces in {**_SURFACE, **_ROCK, **_BUSH, **_SHARD}.items()}
     vanilla = {f'minecraft:block/{base}', 'minecraft:block/mushroom_block_inside'}
     assert {part['apply']['model'] for part in parts} == vanilla | {ours} | set(ores.values())
     assert [part['apply']['model'] for part in parts[-1 - len(ores) :]] == [ours, *ores.values()]

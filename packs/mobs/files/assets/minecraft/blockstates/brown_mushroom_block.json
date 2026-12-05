@@ -264,11 +264,40 @@
           {
             "west": "true",
             "up": "false",
-            "down": "false"
+            "down": "false",
+            "north": "true"
           },
           {
             "west": "true",
-            "down": "false"
+            "up": "false",
+            "down": "false",
+            "east": "true"
+          },
+          {
+            "west": "true",
+            "up": "false",
+            "down": "false",
+            "south": "true"
+          },
+          {
+            "west": "true",
+            "down": "false",
+            "north": "true"
+          },
+          {
+            "west": "true",
+            "down": "false",
+            "east": "true"
+          },
+          {
+            "west": "true",
+            "down": "false",
+            "south": "true"
+          },
+          {
+            "west": "true",
+            "down": "false",
+            "up": "true"
           }
         ]
       }
@@ -544,13 +573,8 @@
           {
             "north": "false",
             "west": "true",
-            "up": "false",
-            "down": "false"
-          },
-          {
-            "north": "false",
-            "west": "true",
-            "down": "false"
+            "down": "false",
+            "up": "true"
           },
           {
             "north": "false",
@@ -569,12 +593,6 @@
             "up": "true",
             "south": "true",
             "west": "true"
-          },
-          {
-            "north": "false",
-            "up": "true",
-            "west": "true",
-            "down": "false"
           },
           {
             "north": "false",
@@ -738,13 +756,8 @@
           {
             "east": "false",
             "west": "true",
-            "up": "false",
-            "down": "false"
-          },
-          {
-            "east": "false",
-            "west": "true",
-            "down": "false"
+            "down": "false",
+            "up": "true"
           },
           {
             "east": "false",
@@ -763,12 +776,6 @@
             "up": "true",
             "south": "true",
             "west": "true"
-          },
-          {
-            "east": "false",
-            "up": "true",
-            "west": "true",
-            "down": "false"
           },
           {
             "east": "false",
@@ -932,13 +939,8 @@
           {
             "south": "false",
             "west": "true",
-            "up": "false",
-            "down": "false"
-          },
-          {
-            "south": "false",
-            "west": "true",
-            "down": "false"
+            "down": "false",
+            "up": "true"
           },
           {
             "south": "false",
@@ -957,12 +959,6 @@
             "up": "true",
             "east": "true",
             "west": "true"
-          },
-          {
-            "south": "false",
-            "up": "true",
-            "west": "true",
-            "down": "false"
           },
           {
             "south": "false",
@@ -1290,11 +1286,6 @@
           },
           {
             "up": "false",
-            "west": "true",
-            "down": "false"
-          },
-          {
-            "up": "false",
             "down": "true",
             "north": "true",
             "east": "true"
@@ -1386,7 +1377,8 @@
           },
           {
             "down": "false",
-            "west": "true"
+            "west": "true",
+            "up": "true"
           },
           {
             "down": "false",
@@ -1575,6 +1567,19 @@
         "south": "true",
         "up": "false",
         "west": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "mobs:block/paradox_shard_block"
+      },
+      "when": {
+        "down": "false",
+        "east": "false",
+        "north": "false",
+        "south": "false",
+        "up": "false",
+        "west": "true"
       }
     }
   ]

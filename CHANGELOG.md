@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.42.0] - 2026-12-05
+
+The mobs pack's 36th batch: the Endersent, a Paradox Rift boss, and its Crystallized Endermen.
+
+### Added
+
+- `mobs` pack: two more mobs as BetterModel 3.5.0 display models — the Endersent and the Crystallized Enderman; and five items, the Heart of Ender (`mobs:heart_of_ender`), the Endersent Shard (`mobs:endersent_shard`), the Endersent Scrap (`mobs:endersent_scrap`), the Paradox Shard (`mobs:paradox_shard`) and the Paradox Shard Block (`mobs:paradox_shard_block`, a block model).
+
+### Changed
+
+- `mobs` pack: `assets/minecraft/blockstates/brown_mushroom_block.json` draws one more borrowed state (west face only) as the Paradox Shard Block. Every other existing model, texture and item is unchanged, and so is the pack icon.
+
+minecraft-ref: d60c491151ccea0fa9aaa63f79232175292bd099
+
 ## [0.41.4] - 2026-12-04
 
 minecraft-ref: 6029b92c45d340bf45e269f5d839c0b09a34c292
