@@ -421,7 +421,9 @@ def test_borrowed_blockstate_draws_the_block_only_in_its_state(block: str) -> No
     ours = f'mobs:block/{block}'
     ores = {_state_key(faces): f'mobs:block/{ore}' for ore, (on, faces) in _ORES.items() if on == base}
     if base == 'brown_mushroom_block':
-        ores |= {_state_key(faces): f'mobs:block/{name}' for name, faces in {**_SURFACE, **_ROCK, **_BUSH, **_SHARD}.items()}
+        ores |= {
+            _state_key(faces): f'mobs:block/{name}' for name, faces in {**_SURFACE, **_ROCK, **_BUSH, **_SHARD}.items()
+        }
     vanilla = {f'minecraft:block/{base}', 'minecraft:block/mushroom_block_inside'}
     assert {part['apply']['model'] for part in parts} == vanilla | {ours} | set(ores.values())
     assert [part['apply']['model'] for part in parts[-1 - len(ores) :]] == [ours, *ores.values()]
