@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.44.3] - 2026-12-05
+
+minecraft-ref: a256f7b2f1bcde92d929f9b518f77dbb4bf6e2ac
+
+### Changed
+
+- New mob cyclopethic, Daxton's idea.
+
 ## [0.44.2] - 2026-12-05
 
 minecraft-ref: a4d8dfc4d05323b43cb059c286af7a6ad1fa974e
