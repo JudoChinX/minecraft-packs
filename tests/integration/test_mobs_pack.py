@@ -101,6 +101,8 @@ _ITEMS = (
     'endersent_shard',
     'heart_of_ender',
     'paradox_shard',
+    'restart_shard',
+    'voice_template_level_1',
 )
 _MODELS = (
     'blob',
@@ -209,6 +211,9 @@ _BLOCKS = (
     'blubby_berry_bush',
     'blubby_berry_bush_bare',
     'paradox_shard_block',
+    'item_box',
+    'parsalock',
+    'voice_box',
 )
 _BORROWED = {
     'moldy_oak_planks': 'mushroom_stem',
@@ -220,8 +225,11 @@ _SLABS = {'palm_slab': ('palm_planks', 'petrified_oak_slab')}
 _FULL_OF = {full: slab for slab, (full, _) in _SLABS.items()}
 # The borrowed tripwire state (mobs 25): vanilla's tripwire, its disarmed variants drawn as the Spike Trap, open or shut.
 _TRIPWIRE = ('tripwire', ('spike_trap', 'spike_trap_shut'))
-# A borrowed block drawn as a column: its end texture (mobs 11's palm log, ringed ends).
-_COLUMNS = {'palm_log': 'palm_log_top'}
+# A borrowed block drawn as a column: its end texture (mobs 11's palm log, ringed ends; mobs 37's Voice Box, its
+# speaker top).
+_COLUMNS = {'palm_log': 'palm_log_top', 'voice_box': 'voice_box_top'}
+# A borrowed block drawn with its own top and bottom (mobs 37's Item Box, a crate with a slot on top).
+_BOTTOM_TOP = ('item_box',)
 _FACES = ('north', 'east', 'south', 'west', 'up', 'down')
 # The Paradox Rift's ores (0.29.0): each a mushroom-block state the rift data pack places, one a line of its ORE_STATES,
 # in this order; the base's blockstate draws it as the ore alone.
@@ -282,6 +290,13 @@ _BUSH = {
 # The Paradox Shard Block (0.42.0, mobs batch 36): one more brown state, after the bush's in the blockstate's order. The
 # Mobs plugin places it when a player places the item, so it is pinned here.
 _SHARD = {'paradox_shard_block': _faces('west')}
+# The Voice Box batch (0.43.0, mobs batch 37): three more brown states, after the shard block's. The plugin places
+# each when a player places its item, so they are pinned here.
+_VOICE_BOX = {
+    'voice_box': _faces('south', 'west'),
+    'item_box': _faces('east', 'west'),
+    'parsalock': _faces('north', 'south'),
+}
 _REFERENCE = re.compile(r'^(bettermodel|mobs):([a-z0-9_/]+)$')
 _ATLAS = _ASSETS / 'minecraft' / 'atlases' / 'items.json'
 _VANILLA_TEXTURE = re.compile(r'^minecraft:entity/(illager|pig)/[a-z0-9_]+$')
@@ -359,7 +374,8 @@ def test_block_item_resolves(block: str) -> None:
     """Test each borrowed block's item names its block model, which draws the block's own texture, which exists.
 
     Most are a ``cube_all``; the palm log is a ``cube_column`` with ringed ends, and the palm slab vanilla's ``slab``
-    on the palm planks' texture, and the paradox moss a ``cube_bottom_top`` over vanilla's dirt.
+    on the palm planks' texture, the paradox moss a ``cube_bottom_top`` over vanilla's dirt, the Voice Box a column
+    and the Item Box a ``cube_bottom_top`` of its own.
     """
     definition = json.loads((_ASSETS / 'mobs' / 'items' / f'{block}.json').read_text())
     assert definition['model']['model'] == f'mobs:block/{block}'
@@ -372,6 +388,15 @@ def test_block_item_resolves(block: str) -> None:
         texture = _SLABS[block][0]
         assert model['parent'] == 'minecraft:block/slab'
         assert model['textures'] == dict.fromkeys(('bottom', 'side', 'top'), f'mobs:block/{texture}')
+    elif block in _BOTTOM_TOP:
+        assert model['parent'] == 'minecraft:block/cube_bottom_top'
+        assert model['textures'] == {
+            'top': f'mobs:block/{block}_top',
+            'side': f'mobs:block/{block}',
+            'bottom': f'mobs:block/{block}_bottom',
+        }
+        for face in ('top', 'bottom'):
+            assert (_ASSETS / 'mobs' / 'textures' / 'block' / f'{block}_{face}.png').read_bytes().startswith(b'\x89PNG')
     elif block == 'paradox_moss':
         assert model['parent'] == 'minecraft:block/cube_bottom_top'
         assert model['textures'] == {
@@ -422,7 +447,8 @@ def test_borrowed_blockstate_draws_the_block_only_in_its_state(block: str) -> No
     ores = {_state_key(faces): f'mobs:block/{ore}' for ore, (on, faces) in _ORES.items() if on == base}
     if base == 'brown_mushroom_block':
         ores |= {
-            _state_key(faces): f'mobs:block/{name}' for name, faces in {**_SURFACE, **_ROCK, **_BUSH, **_SHARD}.items()
+            _state_key(faces): f'mobs:block/{name}'
+            for name, faces in {**_SURFACE, **_ROCK, **_BUSH, **_SHARD, **_VOICE_BOX}.items()
         }
     vanilla = {f'minecraft:block/{base}', 'minecraft:block/mushroom_block_inside'}
     assert {part['apply']['model'] for part in parts} == vanilla | {ours} | set(ores.values())
@@ -485,7 +511,7 @@ def test_every_mob_has_display_models(model: str) -> None:
 
 
 def test_every_reference_resolves() -> None:
-    """Test every namespaced model and texture reference in the pack's own files points at a file in the pack."""
+    """Test every namespaced model, texture and sound reference in the pack's own files points at a file in the pack."""
     missing = []
     for path in sorted(_ASSETS.rglob('*.json')):
         for ref in _strings(json.loads(path.read_text())):
@@ -496,6 +522,8 @@ def test_every_reference_resolves() -> None:
             candidates = [
                 _ASSETS / namespace / 'models' / f'{rest}.json',
                 _ASSETS / namespace / 'textures' / f'{rest}.png',
+                # A sounds.json entry names its clip at sounds/<name>.ogg (mobs 37's voices).
+                _ASSETS / namespace / 'sounds' / f'{rest}.ogg',
                 # An equipment asset's layer texture is read at textures/entity/equipment/<layer>/<name>.png.
                 *(
                     [

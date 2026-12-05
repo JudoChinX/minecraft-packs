@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "mobs:block/voice_box_top",
+    "side": "mobs:block/voice_box"
+  }
+}

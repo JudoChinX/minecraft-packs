@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "mobs:block/item_box_top",
+    "side": "mobs:block/item_box",
+    "bottom": "mobs:block/item_box_bottom"
+  }
+}

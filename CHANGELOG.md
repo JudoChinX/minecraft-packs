@@ -7,6 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.43.0] - 2026-12-05
+
+The mobs pack's 37th batch: the Voice Box, the Item Box, the Parsalock, the Restart Shard and the Voice Template Level 1.
+
+### Added
+
+- `mobs` pack: five items, the Item Box (`mobs:item_box`), the Parsalock (`mobs:parsalock`), the Restart Shard (`mobs:restart_shard`), the Voice Box (`mobs:voice_box`) and the Voice Template Level 1 (`mobs:voice_template_level_1`).
+- `mobs` pack: three borrowed brown mushroom block states, drawn as the Voice Box (south and west faces on), the Item Box (east and west) and the Parsalock (north and south).
+- `mobs` pack: the Voice Box's voices, `assets/mobs/sounds.json` and sixteen original clips in `assets/mobs/sounds/voice/` (`boy`, `girl`, `robot` and `alien`, four each).
+
+### Changed
+
+- `mobs` pack: `assets/minecraft/blockstates/brown_mushroom_block.json`, for the three new states. Every other existing model, texture and item is unchanged, and so is the pack icon.
+
+minecraft-ref: 32ef5e66c642f1b05a73b6cfcfa88b3f32e38b56
+
 ## [0.42.2] - 2026-12-05
 
 minecraft-ref: e68cb254572611361df5e53cc4004639f0b5ba77

@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "mobs:item/voice_template_level_1"
+  }
+}

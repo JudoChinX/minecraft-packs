@@ -1,0 +1,34 @@
+{
+  "voice.alien": {
+    "sounds": [
+      "mobs:voice/alien_1",
+      "mobs:voice/alien_2",
+      "mobs:voice/alien_3",
+      "mobs:voice/alien_4"
+    ]
+  },
+  "voice.boy": {
+    "sounds": [
+      "mobs:voice/boy_1",
+      "mobs:voice/boy_2",
+      "mobs:voice/boy_3",
+      "mobs:voice/boy_4"
+    ]
+  },
+  "voice.girl": {
+    "sounds": [
+      "mobs:voice/girl_1",
+      "mobs:voice/girl_2",
+      "mobs:voice/girl_3",
+      "mobs:voice/girl_4"
+    ]
+  },
+  "voice.robot": {
+    "sounds": [
+      "mobs:voice/robot_1",
+      "mobs:voice/robot_2",
+      "mobs:voice/robot_3",
+      "mobs:voice/robot_4"
+    ]
+  }
+}
