@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.44.1] - 2026-12-05
+
+minecraft-ref: 66f01f94bb130066324b86a6c4a45b31226d5eff
+
+### Changed
+
+- New mob arcnoze, Daxton's idea.
+
 ## [0.44.0] - 2026-12-05
 
 The mobs pack's 38th batch: no pack changes. It records the Mobs plugin's phantom fix (a built mob that acts like a phantom now goes for players who have slept, so its powers fire) and a CI fix so a painted built mob's skin can release.
