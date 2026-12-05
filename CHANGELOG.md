@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.44.2] - 2026-12-05
+
+minecraft-ref: a4d8dfc4d05323b43cb059c286af7a6ad1fa974e
+
+### Changed
+
+- New cinnabar cube skin, painted by Daxton.
+
 ## [0.44.1] - 2026-12-05
 
 minecraft-ref: 66f01f94bb130066324b86a6c4a45b31226d5eff
