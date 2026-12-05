@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.42.1] - 2026-12-04
+
+minecraft-ref: 0106253d2dd9360facce1591c47a512caf05dcdb
+
+### Changed
+
+- New model Test E2e, drawn by Daxton.
+
 ## [0.42.0] - 2026-12-05
 
 The mobs pack's 36th batch: the Endersent, a Paradox Rift boss, and its Crystallized Endermen.
