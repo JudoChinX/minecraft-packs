@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.44.0] - 2026-12-05
+
+The mobs pack's 38th batch: no pack changes. It records the Mobs plugin's phantom fix (a built mob that acts like a phantom now goes for players who have slept, so its powers fire) and a CI fix so a painted built mob's skin can release.
+
+minecraft-ref: 16fa96033215a96d0378de07a9c7fc07be43ef4b
+
 ## [0.43.0] - 2026-12-05
 
 The mobs pack's 37th batch: the Voice Box, the Item Box, the Parsalock, the Restart Shard and the Voice Template Level 1.
