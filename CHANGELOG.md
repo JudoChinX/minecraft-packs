@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.44.6] - 2026-12-06
+
+minecraft-ref: 8dcb8e968cf1f34c4adb233a7b4d35e83f5ef8ca
+
+### Changed
+
+- New version of model Redstone Golem Minecraft, drawn by Daxton.
+
 ## [0.44.5] - 2026-12-06
 
 minecraft-ref: 7f95e0adf1b4b604b32bd55dadda117a73ae0170
