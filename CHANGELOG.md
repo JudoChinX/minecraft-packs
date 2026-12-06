@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.44.7] - 2026-12-06
+
+minecraft-ref: 04a280d11927c57b4954792758a0be9419595ec5
+
+### Changed
+
+- New model Skeleton Warrior, drawn by Daxton.
+
 ## [0.44.6] - 2026-12-06
 
 minecraft-ref: 8dcb8e968cf1f34c4adb233a7b4d35e83f5ef8ca
