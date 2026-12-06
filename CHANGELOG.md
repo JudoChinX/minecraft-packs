@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.45.0] - 2026-12-06
+
+The mobs pack's 39th batch: the Endersent redrawn after Daxton's picture.
+
+### Changed
+
+- `mobs` pack: the Endersent's look: long thick arms hanging almost to the ground with black barbs and magenta crystals at the hands, a broad chest on wide shoulder pads with a big round ender eye high in it, and a small low head with six small eyes and a fan of magenta spikes (`endersent_arm_l_1.json`, `endersent_arm_r_1.json`, `endersent_body_1.json`, `endersent_head_1.json`, `endersent_leg_l_1.json`, `endersent_leg_r_1.json` and `endersent_endersent.png`). Every other existing model, texture and item is unchanged, and so is the pack icon.
+
+minecraft-ref: 738c849e0a48d796e9b61a187dd086d81ae8fb50
+
 ## [0.44.7] - 2026-12-06
 
 minecraft-ref: 04a280d11927c57b4954792758a0be9419595ec5

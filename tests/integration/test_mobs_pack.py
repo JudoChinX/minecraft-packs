@@ -187,6 +187,10 @@ _MODELS = (
     'dip_blub',
     'crystallized_enderman',
     'endersent',
+    'built_arcnoze',
+    'built_cyclopethic',
+    'upl_redstone_golem_minecraft',
+    'upl_skeleton_warrior',
 )
 _BLOCKS = (
     'moldy_oak_planks',
