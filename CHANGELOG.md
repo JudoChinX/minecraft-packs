@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.44.4] - 2026-12-05
+
+minecraft-ref: d272700464aa6dcdaa252a19139994d5b2c0dce2
+
+### Changed
+
+- New structure Cinnabar Ruin, built by Daxton.
+
 ## [0.44.3] - 2026-12-05
 
 minecraft-ref: a256f7b2f1bcde92d929f9b518f77dbb4bf6e2ac
