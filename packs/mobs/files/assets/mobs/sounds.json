@@ -1,34 +1,8582 @@
 {
-  "voice.alien": {
+  "voice.alien.a": {
     "sounds": [
-      "mobs:voice/alien_1",
-      "mobs:voice/alien_2",
-      "mobs:voice/alien_3",
-      "mobs:voice/alien_4"
+      "mobs:voice/alien/a"
     ]
   },
-  "voice.boy": {
+  "voice.alien.abyslite": {
     "sounds": [
-      "mobs:voice/boy_1",
-      "mobs:voice/boy_2",
-      "mobs:voice/boy_3",
-      "mobs:voice/boy_4"
+      "mobs:voice/alien/abyslite"
     ]
   },
-  "voice.girl": {
+  "voice.alien.after": {
     "sounds": [
-      "mobs:voice/girl_1",
-      "mobs:voice/girl_2",
-      "mobs:voice/girl_3",
-      "mobs:voice/girl_4"
+      "mobs:voice/alien/after"
     ]
   },
-  "voice.robot": {
+  "voice.alien.again": {
     "sounds": [
-      "mobs:voice/robot_1",
-      "mobs:voice/robot_2",
-      "mobs:voice/robot_3",
-      "mobs:voice/robot_4"
+      "mobs:voice/alien/again"
+    ]
+  },
+  "voice.alien.all": {
+    "sounds": [
+      "mobs:voice/alien/all"
+    ]
+  },
+  "voice.alien.also": {
+    "sounds": [
+      "mobs:voice/alien/also"
+    ]
+  },
+  "voice.alien.always": {
+    "sounds": [
+      "mobs:voice/alien/always"
+    ]
+  },
+  "voice.alien.amazing": {
+    "sounds": [
+      "mobs:voice/alien/amazing"
+    ]
+  },
+  "voice.alien.an": {
+    "sounds": [
+      "mobs:voice/alien/an"
+    ]
+  },
+  "voice.alien.ancient": {
+    "sounds": [
+      "mobs:voice/alien/ancient"
+    ]
+  },
+  "voice.alien.and": {
+    "sounds": [
+      "mobs:voice/alien/and"
+    ]
+  },
+  "voice.alien.anemone": {
+    "sounds": [
+      "mobs:voice/alien/anemone"
+    ]
+  },
+  "voice.alien.angry": {
+    "sounds": [
+      "mobs:voice/alien/angry"
+    ]
+  },
+  "voice.alien.arch": {
+    "sounds": [
+      "mobs:voice/alien/arch"
+    ]
+  },
+  "voice.alien.archer": {
+    "sounds": [
+      "mobs:voice/alien/archer"
+    ]
+  },
+  "voice.alien.archevoker": {
+    "sounds": [
+      "mobs:voice/alien/archevoker"
+    ]
+  },
+  "voice.alien.arcnoze": {
+    "sounds": [
+      "mobs:voice/alien/arcnoze"
+    ]
+  },
+  "voice.alien.are": {
+    "sounds": [
+      "mobs:voice/alien/are"
+    ]
+  },
+  "voice.alien.armor": {
+    "sounds": [
+      "mobs:voice/alien/armor"
+    ]
+  },
+  "voice.alien.arrow": {
+    "sounds": [
+      "mobs:voice/alien/arrow"
+    ]
+  },
+  "voice.alien.at": {
+    "sounds": [
+      "mobs:voice/alien/at"
+    ]
+  },
+  "voice.alien.awesome": {
+    "sounds": [
+      "mobs:voice/alien/awesome"
+    ]
+  },
+  "voice.alien.axe": {
+    "sounds": [
+      "mobs:voice/alien/axe"
+    ]
+  },
+  "voice.alien.back": {
+    "sounds": [
+      "mobs:voice/alien/back"
+    ]
+  },
+  "voice.alien.bad": {
+    "sounds": [
+      "mobs:voice/alien/bad"
+    ]
+  },
+  "voice.alien.banana": {
+    "sounds": [
+      "mobs:voice/alien/banana"
+    ]
+  },
+  "voice.alien.basalt": {
+    "sounds": [
+      "mobs:voice/alien/basalt"
+    ]
+  },
+  "voice.alien.base": {
+    "sounds": [
+      "mobs:voice/alien/base"
+    ]
+  },
+  "voice.alien.be": {
+    "sounds": [
+      "mobs:voice/alien/be"
+    ]
+  },
+  "voice.alien.bear": {
+    "sounds": [
+      "mobs:voice/alien/bear"
+    ]
+  },
+  "voice.alien.before": {
+    "sounds": [
+      "mobs:voice/alien/before"
+    ]
+  },
+  "voice.alien.berry": {
+    "sounds": [
+      "mobs:voice/alien/berry"
+    ]
+  },
+  "voice.alien.best": {
+    "sounds": [
+      "mobs:voice/alien/best"
+    ]
+  },
+  "voice.alien.beware": {
+    "sounds": [
+      "mobs:voice/alien/beware"
+    ]
+  },
+  "voice.alien.big": {
+    "sounds": [
+      "mobs:voice/alien/big"
+    ]
+  },
+  "voice.alien.birthday": {
+    "sounds": [
+      "mobs:voice/alien/birthday"
+    ]
+  },
+  "voice.alien.blob": {
+    "sounds": [
+      "mobs:voice/alien/blob"
+    ]
+  },
+  "voice.alien.blub": {
+    "sounds": [
+      "mobs:voice/alien/blub"
+    ]
+  },
+  "voice.alien.blubby": {
+    "sounds": [
+      "mobs:voice/alien/blubby"
+    ]
+  },
+  "voice.alien.blue": {
+    "sounds": [
+      "mobs:voice/alien/blue"
+    ]
+  },
+  "voice.alien.boom": {
+    "sounds": [
+      "mobs:voice/alien/boom"
+    ]
+  },
+  "voice.alien.boss": {
+    "sounds": [
+      "mobs:voice/alien/boss"
+    ]
+  },
+  "voice.alien.bow": {
+    "sounds": [
+      "mobs:voice/alien/bow"
+    ]
+  },
+  "voice.alien.brave": {
+    "sounds": [
+      "mobs:voice/alien/brave"
+    ]
+  },
+  "voice.alien.bug": {
+    "sounds": [
+      "mobs:voice/alien/bug"
+    ]
+  },
+  "voice.alien.build": {
+    "sounds": [
+      "mobs:voice/alien/build"
+    ]
+  },
+  "voice.alien.burned": {
+    "sounds": [
+      "mobs:voice/alien/burned"
+    ]
+  },
+  "voice.alien.burner": {
+    "sounds": [
+      "mobs:voice/alien/burner"
+    ]
+  },
+  "voice.alien.busy": {
+    "sounds": [
+      "mobs:voice/alien/busy"
+    ]
+  },
+  "voice.alien.but": {
+    "sounds": [
+      "mobs:voice/alien/but"
+    ]
+  },
+  "voice.alien.by": {
+    "sounds": [
+      "mobs:voice/alien/by"
+    ]
+  },
+  "voice.alien.bye": {
+    "sounds": [
+      "mobs:voice/alien/bye"
+    ]
+  },
+  "voice.alien.callings": {
+    "sounds": [
+      "mobs:voice/alien/callings"
+    ]
+  },
+  "voice.alien.came": {
+    "sounds": [
+      "mobs:voice/alien/came"
+    ]
+  },
+  "voice.alien.can": {
+    "sounds": [
+      "mobs:voice/alien/can"
+    ]
+  },
+  "voice.alien.cant": {
+    "sounds": [
+      "mobs:voice/alien/cant"
+    ]
+  },
+  "voice.alien.captain": {
+    "sounds": [
+      "mobs:voice/alien/captain"
+    ]
+  },
+  "voice.alien.careful": {
+    "sounds": [
+      "mobs:voice/alien/careful"
+    ]
+  },
+  "voice.alien.catalyst": {
+    "sounds": [
+      "mobs:voice/alien/catalyst"
+    ]
+  },
+  "voice.alien.cave": {
+    "sounds": [
+      "mobs:voice/alien/cave"
+    ]
+  },
+  "voice.alien.charged": {
+    "sounds": [
+      "mobs:voice/alien/charged"
+    ]
+  },
+  "voice.alien.chest": {
+    "sounds": [
+      "mobs:voice/alien/chest"
+    ]
+  },
+  "voice.alien.cinnabar": {
+    "sounds": [
+      "mobs:voice/alien/cinnabar"
+    ]
+  },
+  "voice.alien.claw": {
+    "sounds": [
+      "mobs:voice/alien/claw"
+    ]
+  },
+  "voice.alien.close": {
+    "sounds": [
+      "mobs:voice/alien/close"
+    ]
+  },
+  "voice.alien.coconut": {
+    "sounds": [
+      "mobs:voice/alien/coconut"
+    ]
+  },
+  "voice.alien.cold": {
+    "sounds": [
+      "mobs:voice/alien/cold"
+    ]
+  },
+  "voice.alien.come": {
+    "sounds": [
+      "mobs:voice/alien/come"
+    ]
+  },
+  "voice.alien.cooked": {
+    "sounds": [
+      "mobs:voice/alien/cooked"
+    ]
+  },
+  "voice.alien.cool": {
+    "sounds": [
+      "mobs:voice/alien/cool"
+    ]
+  },
+  "voice.alien.could": {
+    "sounds": [
+      "mobs:voice/alien/could"
+    ]
+  },
+  "voice.alien.crab": {
+    "sounds": [
+      "mobs:voice/alien/crab"
+    ]
+  },
+  "voice.alien.crawler": {
+    "sounds": [
+      "mobs:voice/alien/crawler"
+    ]
+  },
+  "voice.alien.creeper": {
+    "sounds": [
+      "mobs:voice/alien/creeper"
+    ]
+  },
+  "voice.alien.crocofang": {
+    "sounds": [
+      "mobs:voice/alien/crocofang"
+    ]
+  },
+  "voice.alien.crown": {
+    "sounds": [
+      "mobs:voice/alien/crown"
+    ]
+  },
+  "voice.alien.crystallized": {
+    "sounds": [
+      "mobs:voice/alien/crystallized"
+    ]
+  },
+  "voice.alien.cube": {
+    "sounds": [
+      "mobs:voice/alien/cube"
+    ]
+  },
+  "voice.alien.cutlass": {
+    "sounds": [
+      "mobs:voice/alien/cutlass"
+    ]
+  },
+  "voice.alien.cyclopethic": {
+    "sounds": [
+      "mobs:voice/alien/cyclopethic"
+    ]
+  },
+  "voice.alien.danger": {
+    "sounds": [
+      "mobs:voice/alien/danger"
+    ]
+  },
+  "voice.alien.day": {
+    "sounds": [
+      "mobs:voice/alien/day"
+    ]
+  },
+  "voice.alien.diamond": {
+    "sounds": [
+      "mobs:voice/alien/diamond"
+    ]
+  },
+  "voice.alien.did": {
+    "sounds": [
+      "mobs:voice/alien/did"
+    ]
+  },
+  "voice.alien.different": {
+    "sounds": [
+      "mobs:voice/alien/different"
+    ]
+  },
+  "voice.alien.dig": {
+    "sounds": [
+      "mobs:voice/alien/dig"
+    ]
+  },
+  "voice.alien.dip": {
+    "sounds": [
+      "mobs:voice/alien/dip"
+    ]
+  },
+  "voice.alien.do": {
+    "sounds": [
+      "mobs:voice/alien/do"
+    ]
+  },
+  "voice.alien.does": {
+    "sounds": [
+      "mobs:voice/alien/does"
+    ]
+  },
+  "voice.alien.dominance": {
+    "sounds": [
+      "mobs:voice/alien/dominance"
+    ]
+  },
+  "voice.alien.dont": {
+    "sounds": [
+      "mobs:voice/alien/dont"
+    ]
+  },
+  "voice.alien.down": {
+    "sounds": [
+      "mobs:voice/alien/down"
+    ]
+  },
+  "voice.alien.dragon": {
+    "sounds": [
+      "mobs:voice/alien/dragon"
+    ]
+  },
+  "voice.alien.drink": {
+    "sounds": [
+      "mobs:voice/alien/drink"
+    ]
+  },
+  "voice.alien.drowned": {
+    "sounds": [
+      "mobs:voice/alien/drowned"
+    ]
+  },
+  "voice.alien.duck": {
+    "sounds": [
+      "mobs:voice/alien/duck"
+    ]
+  },
+  "voice.alien.eat": {
+    "sounds": [
+      "mobs:voice/alien/eat"
+    ]
+  },
+  "voice.alien.eatherite": {
+    "sounds": [
+      "mobs:voice/alien/eatherite"
+    ]
+  },
+  "voice.alien.echo": {
+    "sounds": [
+      "mobs:voice/alien/echo"
+    ]
+  },
+  "voice.alien.elder": {
+    "sounds": [
+      "mobs:voice/alien/elder"
+    ]
+  },
+  "voice.alien.enchanter": {
+    "sounds": [
+      "mobs:voice/alien/enchanter"
+    ]
+  },
+  "voice.alien.end": {
+    "sounds": [
+      "mobs:voice/alien/end"
+    ]
+  },
+  "voice.alien.ender": {
+    "sounds": [
+      "mobs:voice/alien/ender"
+    ]
+  },
+  "voice.alien.endergraw": {
+    "sounds": [
+      "mobs:voice/alien/endergraw"
+    ]
+  },
+  "voice.alien.enderman": {
+    "sounds": [
+      "mobs:voice/alien/enderman"
+    ]
+  },
+  "voice.alien.endersent": {
+    "sounds": [
+      "mobs:voice/alien/endersent"
+    ]
+  },
+  "voice.alien.everyone": {
+    "sounds": [
+      "mobs:voice/alien/everyone"
+    ]
+  },
+  "voice.alien.fast": {
+    "sounds": [
+      "mobs:voice/alien/fast"
+    ]
+  },
+  "voice.alien.feel": {
+    "sounds": [
+      "mobs:voice/alien/feel"
+    ]
+  },
+  "voice.alien.fertilized": {
+    "sounds": [
+      "mobs:voice/alien/fertilized"
+    ]
+  },
+  "voice.alien.fight": {
+    "sounds": [
+      "mobs:voice/alien/fight"
+    ]
+  },
+  "voice.alien.find": {
+    "sounds": [
+      "mobs:voice/alien/find"
+    ]
+  },
+  "voice.alien.fire": {
+    "sounds": [
+      "mobs:voice/alien/fire"
+    ]
+  },
+  "voice.alien.first": {
+    "sounds": [
+      "mobs:voice/alien/first"
+    ]
+  },
+  "voice.alien.fish": {
+    "sounds": [
+      "mobs:voice/alien/fish"
+    ]
+  },
+  "voice.alien.five": {
+    "sounds": [
+      "mobs:voice/alien/five"
+    ]
+  },
+  "voice.alien.fly": {
+    "sounds": [
+      "mobs:voice/alien/fly"
+    ]
+  },
+  "voice.alien.follow": {
+    "sounds": [
+      "mobs:voice/alien/follow"
+    ]
+  },
+  "voice.alien.for": {
+    "sounds": [
+      "mobs:voice/alien/for"
+    ]
+  },
+  "voice.alien.found": {
+    "sounds": [
+      "mobs:voice/alien/found"
+    ]
+  },
+  "voice.alien.four": {
+    "sounds": [
+      "mobs:voice/alien/four"
+    ]
+  },
+  "voice.alien.friend": {
+    "sounds": [
+      "mobs:voice/alien/friend"
+    ]
+  },
+  "voice.alien.friends": {
+    "sounds": [
+      "mobs:voice/alien/friends"
+    ]
+  },
+  "voice.alien.frilled": {
+    "sounds": [
+      "mobs:voice/alien/frilled"
+    ]
+  },
+  "voice.alien.from": {
+    "sounds": [
+      "mobs:voice/alien/from"
+    ]
+  },
+  "voice.alien.funny": {
+    "sounds": [
+      "mobs:voice/alien/funny"
+    ]
+  },
+  "voice.alien.game": {
+    "sounds": [
+      "mobs:voice/alien/game"
+    ]
+  },
+  "voice.alien.geode": {
+    "sounds": [
+      "mobs:voice/alien/geode"
+    ]
+  },
+  "voice.alien.geomancer": {
+    "sounds": [
+      "mobs:voice/alien/geomancer"
+    ]
+  },
+  "voice.alien.get": {
+    "sounds": [
+      "mobs:voice/alien/get"
+    ]
+  },
+  "voice.alien.give": {
+    "sounds": [
+      "mobs:voice/alien/give"
+    ]
+  },
+  "voice.alien.glow": {
+    "sounds": [
+      "mobs:voice/alien/glow"
+    ]
+  },
+  "voice.alien.go": {
+    "sounds": [
+      "mobs:voice/alien/go"
+    ]
+  },
+  "voice.alien.goblin": {
+    "sounds": [
+      "mobs:voice/alien/goblin"
+    ]
+  },
+  "voice.alien.going": {
+    "sounds": [
+      "mobs:voice/alien/going"
+    ]
+  },
+  "voice.alien.golem": {
+    "sounds": [
+      "mobs:voice/alien/golem"
+    ]
+  },
+  "voice.alien.good": {
+    "sounds": [
+      "mobs:voice/alien/good"
+    ]
+  },
+  "voice.alien.goodbye": {
+    "sounds": [
+      "mobs:voice/alien/goodbye"
+    ]
+  },
+  "voice.alien.got": {
+    "sounds": [
+      "mobs:voice/alien/got"
+    ]
+  },
+  "voice.alien.great": {
+    "sounds": [
+      "mobs:voice/alien/great"
+    ]
+  },
+  "voice.alien.green": {
+    "sounds": [
+      "mobs:voice/alien/green"
+    ]
+  },
+  "voice.alien.had": {
+    "sounds": [
+      "mobs:voice/alien/had"
+    ]
+  },
+  "voice.alien.halibut": {
+    "sounds": [
+      "mobs:voice/alien/halibut"
+    ]
+  },
+  "voice.alien.happy": {
+    "sounds": [
+      "mobs:voice/alien/happy"
+    ]
+  },
+  "voice.alien.harmonizer": {
+    "sounds": [
+      "mobs:voice/alien/harmonizer"
+    ]
+  },
+  "voice.alien.has": {
+    "sounds": [
+      "mobs:voice/alien/has"
+    ]
+  },
+  "voice.alien.have": {
+    "sounds": [
+      "mobs:voice/alien/have"
+    ]
+  },
+  "voice.alien.he": {
+    "sounds": [
+      "mobs:voice/alien/he"
+    ]
+  },
+  "voice.alien.hear": {
+    "sounds": [
+      "mobs:voice/alien/hear"
+    ]
+  },
+  "voice.alien.heart": {
+    "sounds": [
+      "mobs:voice/alien/heart"
+    ]
+  },
+  "voice.alien.hearts": {
+    "sounds": [
+      "mobs:voice/alien/hearts"
+    ]
+  },
+  "voice.alien.hello": {
+    "sounds": [
+      "mobs:voice/alien/hello"
+    ]
+  },
+  "voice.alien.helmet": {
+    "sounds": [
+      "mobs:voice/alien/helmet"
+    ]
+  },
+  "voice.alien.help": {
+    "sounds": [
+      "mobs:voice/alien/help"
+    ]
+  },
+  "voice.alien.her": {
+    "sounds": [
+      "mobs:voice/alien/her"
+    ]
+  },
+  "voice.alien.here": {
+    "sounds": [
+      "mobs:voice/alien/here"
+    ]
+  },
+  "voice.alien.hey": {
+    "sounds": [
+      "mobs:voice/alien/hey"
+    ]
+  },
+  "voice.alien.hi": {
+    "sounds": [
+      "mobs:voice/alien/hi"
+    ]
+  },
+  "voice.alien.hide": {
+    "sounds": [
+      "mobs:voice/alien/hide"
+    ]
+  },
+  "voice.alien.his": {
+    "sounds": [
+      "mobs:voice/alien/his"
+    ]
+  },
+  "voice.alien.home": {
+    "sounds": [
+      "mobs:voice/alien/home"
+    ]
+  },
+  "voice.alien.hopper": {
+    "sounds": [
+      "mobs:voice/alien/hopper"
+    ]
+  },
+  "voice.alien.hopping": {
+    "sounds": [
+      "mobs:voice/alien/hopping"
+    ]
+  },
+  "voice.alien.hot": {
+    "sounds": [
+      "mobs:voice/alien/hot"
+    ]
+  },
+  "voice.alien.house": {
+    "sounds": [
+      "mobs:voice/alien/house"
+    ]
+  },
+  "voice.alien.how": {
+    "sounds": [
+      "mobs:voice/alien/how"
+    ]
+  },
+  "voice.alien.hungry": {
+    "sounds": [
+      "mobs:voice/alien/hungry"
+    ]
+  },
+  "voice.alien.hunter": {
+    "sounds": [
+      "mobs:voice/alien/hunter"
+    ]
+  },
+  "voice.alien.hurry": {
+    "sounds": [
+      "mobs:voice/alien/hurry"
+    ]
+  },
+  "voice.alien.husk": {
+    "sounds": [
+      "mobs:voice/alien/husk"
+    ]
+  },
+  "voice.alien.i": {
+    "sounds": [
+      "mobs:voice/alien/i"
+    ]
+  },
+  "voice.alien.iceologer": {
+    "sounds": [
+      "mobs:voice/alien/iceologer"
+    ]
+  },
+  "voice.alien.if": {
+    "sounds": [
+      "mobs:voice/alien/if"
+    ]
+  },
+  "voice.alien.ill": {
+    "sounds": [
+      "mobs:voice/alien/ill"
+    ]
+  },
+  "voice.alien.illadator": {
+    "sounds": [
+      "mobs:voice/alien/illadator"
+    ]
+  },
+  "voice.alien.illager": {
+    "sounds": [
+      "mobs:voice/alien/illager"
+    ]
+  },
+  "voice.alien.illusioner": {
+    "sounds": [
+      "mobs:voice/alien/illusioner"
+    ]
+  },
+  "voice.alien.im": {
+    "sounds": [
+      "mobs:voice/alien/im"
+    ]
+  },
+  "voice.alien.in": {
+    "sounds": [
+      "mobs:voice/alien/in"
+    ]
+  },
+  "voice.alien.infernoillager": {
+    "sounds": [
+      "mobs:voice/alien/infernoillager"
+    ]
+  },
+  "voice.alien.invader": {
+    "sounds": [
+      "mobs:voice/alien/invader"
+    ]
+  },
+  "voice.alien.is": {
+    "sounds": [
+      "mobs:voice/alien/is"
+    ]
+  },
+  "voice.alien.it": {
+    "sounds": [
+      "mobs:voice/alien/it"
+    ]
+  },
+  "voice.alien.its": {
+    "sounds": [
+      "mobs:voice/alien/its"
+    ]
+  },
+  "voice.alien.ive": {
+    "sounds": [
+      "mobs:voice/alien/ive"
+    ]
+  },
+  "voice.alien.jello": {
+    "sounds": [
+      "mobs:voice/alien/jello"
+    ]
+  },
+  "voice.alien.jellyfish": {
+    "sounds": [
+      "mobs:voice/alien/jellyfish"
+    ]
+  },
+  "voice.alien.jump": {
+    "sounds": [
+      "mobs:voice/alien/jump"
+    ]
+  },
+  "voice.alien.junk": {
+    "sounds": [
+      "mobs:voice/alien/junk"
+    ]
+  },
+  "voice.alien.just": {
+    "sounds": [
+      "mobs:voice/alien/just"
+    ]
+  },
+  "voice.alien.king": {
+    "sounds": [
+      "mobs:voice/alien/king"
+    ]
+  },
+  "voice.alien.knife": {
+    "sounds": [
+      "mobs:voice/alien/knife"
+    ]
+  },
+  "voice.alien.know": {
+    "sounds": [
+      "mobs:voice/alien/know"
+    ]
+  },
+  "voice.alien.lapis": {
+    "sounds": [
+      "mobs:voice/alien/lapis"
+    ]
+  },
+  "voice.alien.last": {
+    "sounds": [
+      "mobs:voice/alien/last"
+    ]
+  },
+  "voice.alien.later": {
+    "sounds": [
+      "mobs:voice/alien/later"
+    ]
+  },
+  "voice.alien.lava": {
+    "sounds": [
+      "mobs:voice/alien/lava"
+    ]
+  },
+  "voice.alien.left": {
+    "sounds": [
+      "mobs:voice/alien/left"
+    ]
+  },
+  "voice.alien.let": {
+    "sounds": [
+      "mobs:voice/alien/let"
+    ]
+  },
+  "voice.alien.lets": {
+    "sounds": [
+      "mobs:voice/alien/lets"
+    ]
+  },
+  "voice.alien.level": {
+    "sounds": [
+      "mobs:voice/alien/level"
+    ]
+  },
+  "voice.alien.life": {
+    "sounds": [
+      "mobs:voice/alien/life"
+    ]
+  },
+  "voice.alien.like": {
+    "sounds": [
+      "mobs:voice/alien/like"
+    ]
+  },
+  "voice.alien.listen": {
+    "sounds": [
+      "mobs:voice/alien/listen"
+    ]
+  },
+  "voice.alien.little": {
+    "sounds": [
+      "mobs:voice/alien/little"
+    ]
+  },
+  "voice.alien.long": {
+    "sounds": [
+      "mobs:voice/alien/long"
+    ]
+  },
+  "voice.alien.look": {
+    "sounds": [
+      "mobs:voice/alien/look"
+    ]
+  },
+  "voice.alien.love": {
+    "sounds": [
+      "mobs:voice/alien/love"
+    ]
+  },
+  "voice.alien.lucky": {
+    "sounds": [
+      "mobs:voice/alien/lucky"
+    ]
+  },
+  "voice.alien.made": {
+    "sounds": [
+      "mobs:voice/alien/made"
+    ]
+  },
+  "voice.alien.magger": {
+    "sounds": [
+      "mobs:voice/alien/magger"
+    ]
+  },
+  "voice.alien.make": {
+    "sounds": [
+      "mobs:voice/alien/make"
+    ]
+  },
+  "voice.alien.mallard": {
+    "sounds": [
+      "mobs:voice/alien/mallard"
+    ]
+  },
+  "voice.alien.manier": {
+    "sounds": [
+      "mobs:voice/alien/manier"
+    ]
+  },
+  "voice.alien.many": {
+    "sounds": [
+      "mobs:voice/alien/many"
+    ]
+  },
+  "voice.alien.marble": {
+    "sounds": [
+      "mobs:voice/alien/marble"
+    ]
+  },
+  "voice.alien.me": {
+    "sounds": [
+      "mobs:voice/alien/me"
+    ]
+  },
+  "voice.alien.membrane": {
+    "sounds": [
+      "mobs:voice/alien/membrane"
+    ]
+  },
+  "voice.alien.mine": {
+    "sounds": [
+      "mobs:voice/alien/mine"
+    ]
+  },
+  "voice.alien.miner": {
+    "sounds": [
+      "mobs:voice/alien/miner"
+    ]
+  },
+  "voice.alien.mob": {
+    "sounds": [
+      "mobs:voice/alien/mob"
+    ]
+  },
+  "voice.alien.mobs": {
+    "sounds": [
+      "mobs:voice/alien/mobs"
+    ]
+  },
+  "voice.alien.moldy": {
+    "sounds": [
+      "mobs:voice/alien/moldy"
+    ]
+  },
+  "voice.alien.monkey": {
+    "sounds": [
+      "mobs:voice/alien/monkey"
+    ]
+  },
+  "voice.alien.monster": {
+    "sounds": [
+      "mobs:voice/alien/monster"
+    ]
+  },
+  "voice.alien.monsters": {
+    "sounds": [
+      "mobs:voice/alien/monsters"
+    ]
+  },
+  "voice.alien.more": {
+    "sounds": [
+      "mobs:voice/alien/more"
+    ]
+  },
+  "voice.alien.morning": {
+    "sounds": [
+      "mobs:voice/alien/morning"
+    ]
+  },
+  "voice.alien.moss": {
+    "sounds": [
+      "mobs:voice/alien/moss"
+    ]
+  },
+  "voice.alien.mud": {
+    "sounds": [
+      "mobs:voice/alien/mud"
+    ]
+  },
+  "voice.alien.my": {
+    "sounds": [
+      "mobs:voice/alien/my"
+    ]
+  },
+  "voice.alien.necklace": {
+    "sounds": [
+      "mobs:voice/alien/necklace"
+    ]
+  },
+  "voice.alien.need": {
+    "sounds": [
+      "mobs:voice/alien/need"
+    ]
+  },
+  "voice.alien.netherite": {
+    "sounds": [
+      "mobs:voice/alien/netherite"
+    ]
+  },
+  "voice.alien.never": {
+    "sounds": [
+      "mobs:voice/alien/never"
+    ]
+  },
+  "voice.alien.new": {
+    "sounds": [
+      "mobs:voice/alien/new"
+    ]
+  },
+  "voice.alien.next": {
+    "sounds": [
+      "mobs:voice/alien/next"
+    ]
+  },
+  "voice.alien.nice": {
+    "sounds": [
+      "mobs:voice/alien/nice"
+    ]
+  },
+  "voice.alien.night": {
+    "sounds": [
+      "mobs:voice/alien/night"
+    ]
+  },
+  "voice.alien.no": {
+    "sounds": [
+      "mobs:voice/alien/no"
+    ]
+  },
+  "voice.alien.not": {
+    "sounds": [
+      "mobs:voice/alien/not"
+    ]
+  },
+  "voice.alien.now": {
+    "sounds": [
+      "mobs:voice/alien/now"
+    ]
+  },
+  "voice.alien.obsidian": {
+    "sounds": [
+      "mobs:voice/alien/obsidian"
+    ]
+  },
+  "voice.alien.of": {
+    "sounds": [
+      "mobs:voice/alien/of"
+    ]
+  },
+  "voice.alien.off": {
+    "sounds": [
+      "mobs:voice/alien/off"
+    ]
+  },
+  "voice.alien.ok": {
+    "sounds": [
+      "mobs:voice/alien/ok"
+    ]
+  },
+  "voice.alien.okay": {
+    "sounds": [
+      "mobs:voice/alien/okay"
+    ]
+  },
+  "voice.alien.old": {
+    "sounds": [
+      "mobs:voice/alien/old"
+    ]
+  },
+  "voice.alien.on": {
+    "sounds": [
+      "mobs:voice/alien/on"
+    ]
+  },
+  "voice.alien.one": {
+    "sounds": [
+      "mobs:voice/alien/one"
+    ]
+  },
+  "voice.alien.only": {
+    "sounds": [
+      "mobs:voice/alien/only"
+    ]
+  },
+  "voice.alien.oops": {
+    "sounds": [
+      "mobs:voice/alien/oops"
+    ]
+  },
+  "voice.alien.open": {
+    "sounds": [
+      "mobs:voice/alien/open"
+    ]
+  },
+  "voice.alien.or": {
+    "sounds": [
+      "mobs:voice/alien/or"
+    ]
+  },
+  "voice.alien.orb": {
+    "sounds": [
+      "mobs:voice/alien/orb"
+    ]
+  },
+  "voice.alien.our": {
+    "sounds": [
+      "mobs:voice/alien/our"
+    ]
+  },
+  "voice.alien.out": {
+    "sounds": [
+      "mobs:voice/alien/out"
+    ]
+  },
+  "voice.alien.over": {
+    "sounds": [
+      "mobs:voice/alien/over"
+    ]
+  },
+  "voice.alien.palm": {
+    "sounds": [
+      "mobs:voice/alien/palm"
+    ]
+  },
+  "voice.alien.paradox": {
+    "sounds": [
+      "mobs:voice/alien/paradox"
+    ]
+  },
+  "voice.alien.paralite": {
+    "sounds": [
+      "mobs:voice/alien/paralite"
+    ]
+  },
+  "voice.alien.parsalock": {
+    "sounds": [
+      "mobs:voice/alien/parsalock"
+    ]
+  },
+  "voice.alien.party": {
+    "sounds": [
+      "mobs:voice/alien/party"
+    ]
+  },
+  "voice.alien.peg": {
+    "sounds": [
+      "mobs:voice/alien/peg"
+    ]
+  },
+  "voice.alien.pickaxe": {
+    "sounds": [
+      "mobs:voice/alien/pickaxe"
+    ]
+  },
+  "voice.alien.pig": {
+    "sounds": [
+      "mobs:voice/alien/pig"
+    ]
+  },
+  "voice.alien.pink": {
+    "sounds": [
+      "mobs:voice/alien/pink"
+    ]
+  },
+  "voice.alien.pirate": {
+    "sounds": [
+      "mobs:voice/alien/pirate"
+    ]
+  },
+  "voice.alien.pirelite": {
+    "sounds": [
+      "mobs:voice/alien/pirelite"
+    ]
+  },
+  "voice.alien.piston": {
+    "sounds": [
+      "mobs:voice/alien/piston"
+    ]
+  },
+  "voice.alien.play": {
+    "sounds": [
+      "mobs:voice/alien/play"
+    ]
+  },
+  "voice.alien.player": {
+    "sounds": [
+      "mobs:voice/alien/player"
+    ]
+  },
+  "voice.alien.players": {
+    "sounds": [
+      "mobs:voice/alien/players"
+    ]
+  },
+  "voice.alien.please": {
+    "sounds": [
+      "mobs:voice/alien/please"
+    ]
+  },
+  "voice.alien.poisonous": {
+    "sounds": [
+      "mobs:voice/alien/poisonous"
+    ]
+  },
+  "voice.alien.primary": {
+    "sounds": [
+      "mobs:voice/alien/primary"
+    ]
+  },
+  "voice.alien.prime": {
+    "sounds": [
+      "mobs:voice/alien/prime"
+    ]
+  },
+  "voice.alien.prism": {
+    "sounds": [
+      "mobs:voice/alien/prism"
+    ]
+  },
+  "voice.alien.put": {
+    "sounds": [
+      "mobs:voice/alien/put"
+    ]
+  },
+  "voice.alien.queen": {
+    "sounds": [
+      "mobs:voice/alien/queen"
+    ]
+  },
+  "voice.alien.quick": {
+    "sounds": [
+      "mobs:voice/alien/quick"
+    ]
+  },
+  "voice.alien.quickly": {
+    "sounds": [
+      "mobs:voice/alien/quickly"
+    ]
+  },
+  "voice.alien.ready": {
+    "sounds": [
+      "mobs:voice/alien/ready"
+    ]
+  },
+  "voice.alien.red": {
+    "sounds": [
+      "mobs:voice/alien/red"
+    ]
+  },
+  "voice.alien.redstone": {
+    "sounds": [
+      "mobs:voice/alien/redstone"
+    ]
+  },
+  "voice.alien.restart": {
+    "sounds": [
+      "mobs:voice/alien/restart"
+    ]
+  },
+  "voice.alien.rift": {
+    "sounds": [
+      "mobs:voice/alien/rift"
+    ]
+  },
+  "voice.alien.right": {
+    "sounds": [
+      "mobs:voice/alien/right"
+    ]
+  },
+  "voice.alien.run": {
+    "sounds": [
+      "mobs:voice/alien/run"
+    ]
+  },
+  "voice.alien.sad": {
+    "sounds": [
+      "mobs:voice/alien/sad"
+    ]
+  },
+  "voice.alien.safe": {
+    "sounds": [
+      "mobs:voice/alien/safe"
+    ]
+  },
+  "voice.alien.same": {
+    "sounds": [
+      "mobs:voice/alien/same"
+    ]
+  },
+  "voice.alien.sarmoo": {
+    "sounds": [
+      "mobs:voice/alien/sarmoo"
+    ]
+  },
+  "voice.alien.say": {
+    "sounds": [
+      "mobs:voice/alien/say"
+    ]
+  },
+  "voice.alien.scared": {
+    "sounds": [
+      "mobs:voice/alien/scared"
+    ]
+  },
+  "voice.alien.scary": {
+    "sounds": [
+      "mobs:voice/alien/scary"
+    ]
+  },
+  "voice.alien.scorched": {
+    "sounds": [
+      "mobs:voice/alien/scorched"
+    ]
+  },
+  "voice.alien.scrap": {
+    "sounds": [
+      "mobs:voice/alien/scrap"
+    ]
+  },
+  "voice.alien.sculk": {
+    "sounds": [
+      "mobs:voice/alien/sculk"
+    ]
+  },
+  "voice.alien.sea": {
+    "sounds": [
+      "mobs:voice/alien/sea"
+    ]
+  },
+  "voice.alien.second": {
+    "sounds": [
+      "mobs:voice/alien/second"
+    ]
+  },
+  "voice.alien.see": {
+    "sounds": [
+      "mobs:voice/alien/see"
+    ]
+  },
+  "voice.alien.seeker": {
+    "sounds": [
+      "mobs:voice/alien/seeker"
+    ]
+  },
+  "voice.alien.server": {
+    "sounds": [
+      "mobs:voice/alien/server"
+    ]
+  },
+  "voice.alien.set": {
+    "sounds": [
+      "mobs:voice/alien/set"
+    ]
+  },
+  "voice.alien.shard": {
+    "sounds": [
+      "mobs:voice/alien/shard"
+    ]
+  },
+  "voice.alien.she": {
+    "sounds": [
+      "mobs:voice/alien/she"
+    ]
+  },
+  "voice.alien.shield": {
+    "sounds": [
+      "mobs:voice/alien/shield"
+    ]
+  },
+  "voice.alien.shovel": {
+    "sounds": [
+      "mobs:voice/alien/shovel"
+    ]
+  },
+  "voice.alien.sifter": {
+    "sounds": [
+      "mobs:voice/alien/sifter"
+    ]
+  },
+  "voice.alien.silly": {
+    "sounds": [
+      "mobs:voice/alien/silly"
+    ]
+  },
+  "voice.alien.simphtomer": {
+    "sounds": [
+      "mobs:voice/alien/simphtomer"
+    ]
+  },
+  "voice.alien.skeleton": {
+    "sounds": [
+      "mobs:voice/alien/skeleton"
+    ]
+  },
+  "voice.alien.slate": {
+    "sounds": [
+      "mobs:voice/alien/slate"
+    ]
+  },
+  "voice.alien.sleep": {
+    "sounds": [
+      "mobs:voice/alien/sleep"
+    ]
+  },
+  "voice.alien.slime": {
+    "sounds": [
+      "mobs:voice/alien/slime"
+    ]
+  },
+  "voice.alien.slow": {
+    "sounds": [
+      "mobs:voice/alien/slow"
+    ]
+  },
+  "voice.alien.small": {
+    "sounds": [
+      "mobs:voice/alien/small"
+    ]
+  },
+  "voice.alien.sniffer": {
+    "sounds": [
+      "mobs:voice/alien/sniffer"
+    ]
+  },
+  "voice.alien.so": {
+    "sounds": [
+      "mobs:voice/alien/so"
+    ]
+  },
+  "voice.alien.soil": {
+    "sounds": [
+      "mobs:voice/alien/soil"
+    ]
+  },
+  "voice.alien.some": {
+    "sounds": [
+      "mobs:voice/alien/some"
+    ]
+  },
+  "voice.alien.someone": {
+    "sounds": [
+      "mobs:voice/alien/someone"
+    ]
+  },
+  "voice.alien.soon": {
+    "sounds": [
+      "mobs:voice/alien/soon"
+    ]
+  },
+  "voice.alien.sorry": {
+    "sounds": [
+      "mobs:voice/alien/sorry"
+    ]
+  },
+  "voice.alien.soul": {
+    "sounds": [
+      "mobs:voice/alien/soul"
+    ]
+  },
+  "voice.alien.sound": {
+    "sounds": [
+      "mobs:voice/alien/sound"
+    ]
+  },
+  "voice.alien.speak": {
+    "sounds": [
+      "mobs:voice/alien/speak"
+    ]
+  },
+  "voice.alien.spear": {
+    "sounds": [
+      "mobs:voice/alien/spear"
+    ]
+  },
+  "voice.alien.spider": {
+    "sounds": [
+      "mobs:voice/alien/spider"
+    ]
+  },
+  "voice.alien.spike": {
+    "sounds": [
+      "mobs:voice/alien/spike"
+    ]
+  },
+  "voice.alien.spikes": {
+    "sounds": [
+      "mobs:voice/alien/spikes"
+    ]
+  },
+  "voice.alien.squog": {
+    "sounds": [
+      "mobs:voice/alien/squog"
+    ]
+  },
+  "voice.alien.staff": {
+    "sounds": [
+      "mobs:voice/alien/staff"
+    ]
+  },
+  "voice.alien.star": {
+    "sounds": [
+      "mobs:voice/alien/star"
+    ]
+  },
+  "voice.alien.stars": {
+    "sounds": [
+      "mobs:voice/alien/stars"
+    ]
+  },
+  "voice.alien.start": {
+    "sounds": [
+      "mobs:voice/alien/start"
+    ]
+  },
+  "voice.alien.started": {
+    "sounds": [
+      "mobs:voice/alien/started"
+    ]
+  },
+  "voice.alien.stay": {
+    "sounds": [
+      "mobs:voice/alien/stay"
+    ]
+  },
+  "voice.alien.stone": {
+    "sounds": [
+      "mobs:voice/alien/stone"
+    ]
+  },
+  "voice.alien.stop": {
+    "sounds": [
+      "mobs:voice/alien/stop"
+    ]
+  },
+  "voice.alien.stray": {
+    "sounds": [
+      "mobs:voice/alien/stray"
+    ]
+  },
+  "voice.alien.strong": {
+    "sounds": [
+      "mobs:voice/alien/strong"
+    ]
+  },
+  "voice.alien.sulter": {
+    "sounds": [
+      "mobs:voice/alien/sulter"
+    ]
+  },
+  "voice.alien.summoner": {
+    "sounds": [
+      "mobs:voice/alien/summoner"
+    ]
+  },
+  "voice.alien.swim": {
+    "sounds": [
+      "mobs:voice/alien/swim"
+    ]
+  },
+  "voice.alien.sword": {
+    "sounds": [
+      "mobs:voice/alien/sword"
+    ]
+  },
+  "voice.alien.take": {
+    "sounds": [
+      "mobs:voice/alien/take"
+    ]
+  },
+  "voice.alien.talk": {
+    "sounds": [
+      "mobs:voice/alien/talk"
+    ]
+  },
+  "voice.alien.team": {
+    "sounds": [
+      "mobs:voice/alien/team"
+    ]
+  },
+  "voice.alien.tell": {
+    "sounds": [
+      "mobs:voice/alien/tell"
+    ]
+  },
+  "voice.alien.template": {
+    "sounds": [
+      "mobs:voice/alien/template"
+    ]
+  },
+  "voice.alien.ten": {
+    "sounds": [
+      "mobs:voice/alien/ten"
+    ]
+  },
+  "voice.alien.tentacle": {
+    "sounds": [
+      "mobs:voice/alien/tentacle"
+    ]
+  },
+  "voice.alien.thank": {
+    "sounds": [
+      "mobs:voice/alien/thank"
+    ]
+  },
+  "voice.alien.thanks": {
+    "sounds": [
+      "mobs:voice/alien/thanks"
+    ]
+  },
+  "voice.alien.that": {
+    "sounds": [
+      "mobs:voice/alien/that"
+    ]
+  },
+  "voice.alien.thats": {
+    "sounds": [
+      "mobs:voice/alien/thats"
+    ]
+  },
+  "voice.alien.the": {
+    "sounds": [
+      "mobs:voice/alien/the"
+    ]
+  },
+  "voice.alien.them": {
+    "sounds": [
+      "mobs:voice/alien/them"
+    ]
+  },
+  "voice.alien.then": {
+    "sounds": [
+      "mobs:voice/alien/then"
+    ]
+  },
+  "voice.alien.there": {
+    "sounds": [
+      "mobs:voice/alien/there"
+    ]
+  },
+  "voice.alien.these": {
+    "sounds": [
+      "mobs:voice/alien/these"
+    ]
+  },
+  "voice.alien.they": {
+    "sounds": [
+      "mobs:voice/alien/they"
+    ]
+  },
+  "voice.alien.think": {
+    "sounds": [
+      "mobs:voice/alien/think"
+    ]
+  },
+  "voice.alien.this": {
+    "sounds": [
+      "mobs:voice/alien/this"
+    ]
+  },
+  "voice.alien.those": {
+    "sounds": [
+      "mobs:voice/alien/those"
+    ]
+  },
+  "voice.alien.three": {
+    "sounds": [
+      "mobs:voice/alien/three"
+    ]
+  },
+  "voice.alien.throwing": {
+    "sounds": [
+      "mobs:voice/alien/throwing"
+    ]
+  },
+  "voice.alien.time": {
+    "sounds": [
+      "mobs:voice/alien/time"
+    ]
+  },
+  "voice.alien.tired": {
+    "sounds": [
+      "mobs:voice/alien/tired"
+    ]
+  },
+  "voice.alien.to": {
+    "sounds": [
+      "mobs:voice/alien/to"
+    ]
+  },
+  "voice.alien.today": {
+    "sounds": [
+      "mobs:voice/alien/today"
+    ]
+  },
+  "voice.alien.tomorrow": {
+    "sounds": [
+      "mobs:voice/alien/tomorrow"
+    ]
+  },
+  "voice.alien.too": {
+    "sounds": [
+      "mobs:voice/alien/too"
+    ]
+  },
+  "voice.alien.tooth": {
+    "sounds": [
+      "mobs:voice/alien/tooth"
+    ]
+  },
+  "voice.alien.totem": {
+    "sounds": [
+      "mobs:voice/alien/totem"
+    ]
+  },
+  "voice.alien.trap": {
+    "sounds": [
+      "mobs:voice/alien/trap"
+    ]
+  },
+  "voice.alien.tropical": {
+    "sounds": [
+      "mobs:voice/alien/tropical"
+    ]
+  },
+  "voice.alien.tuff": {
+    "sounds": [
+      "mobs:voice/alien/tuff"
+    ]
+  },
+  "voice.alien.twisted": {
+    "sounds": [
+      "mobs:voice/alien/twisted"
+    ]
+  },
+  "voice.alien.two": {
+    "sounds": [
+      "mobs:voice/alien/two"
+    ]
+  },
+  "voice.alien.under": {
+    "sounds": [
+      "mobs:voice/alien/under"
+    ]
+  },
+  "voice.alien.up": {
+    "sounds": [
+      "mobs:voice/alien/up"
+    ]
+  },
+  "voice.alien.upgrade": {
+    "sounds": [
+      "mobs:voice/alien/upgrade"
+    ]
+  },
+  "voice.alien.urchin": {
+    "sounds": [
+      "mobs:voice/alien/urchin"
+    ]
+  },
+  "voice.alien.us": {
+    "sounds": [
+      "mobs:voice/alien/us"
+    ]
+  },
+  "voice.alien.use": {
+    "sounds": [
+      "mobs:voice/alien/use"
+    ]
+  },
+  "voice.alien.very": {
+    "sounds": [
+      "mobs:voice/alien/very"
+    ]
+  },
+  "voice.alien.village": {
+    "sounds": [
+      "mobs:voice/alien/village"
+    ]
+  },
+  "voice.alien.villager": {
+    "sounds": [
+      "mobs:voice/alien/villager"
+    ]
+  },
+  "voice.alien.voice": {
+    "sounds": [
+      "mobs:voice/alien/voice"
+    ]
+  },
+  "voice.alien.wait": {
+    "sounds": [
+      "mobs:voice/alien/wait"
+    ]
+  },
+  "voice.alien.wake": {
+    "sounds": [
+      "mobs:voice/alien/wake"
+    ]
+  },
+  "voice.alien.walk": {
+    "sounds": [
+      "mobs:voice/alien/walk"
+    ]
+  },
+  "voice.alien.want": {
+    "sounds": [
+      "mobs:voice/alien/want"
+    ]
+  },
+  "voice.alien.warning": {
+    "sounds": [
+      "mobs:voice/alien/warning"
+    ]
+  },
+  "voice.alien.warped": {
+    "sounds": [
+      "mobs:voice/alien/warped"
+    ]
+  },
+  "voice.alien.warrior": {
+    "sounds": [
+      "mobs:voice/alien/warrior"
+    ]
+  },
+  "voice.alien.was": {
+    "sounds": [
+      "mobs:voice/alien/was"
+    ]
+  },
+  "voice.alien.watch": {
+    "sounds": [
+      "mobs:voice/alien/watch"
+    ]
+  },
+  "voice.alien.water": {
+    "sounds": [
+      "mobs:voice/alien/water"
+    ]
+  },
+  "voice.alien.we": {
+    "sounds": [
+      "mobs:voice/alien/we"
+    ]
+  },
+  "voice.alien.weak": {
+    "sounds": [
+      "mobs:voice/alien/weak"
+    ]
+  },
+  "voice.alien.welcome": {
+    "sounds": [
+      "mobs:voice/alien/welcome"
+    ]
+  },
+  "voice.alien.went": {
+    "sounds": [
+      "mobs:voice/alien/went"
+    ]
+  },
+  "voice.alien.what": {
+    "sounds": [
+      "mobs:voice/alien/what"
+    ]
+  },
+  "voice.alien.whats": {
+    "sounds": [
+      "mobs:voice/alien/whats"
+    ]
+  },
+  "voice.alien.when": {
+    "sounds": [
+      "mobs:voice/alien/when"
+    ]
+  },
+  "voice.alien.where": {
+    "sounds": [
+      "mobs:voice/alien/where"
+    ]
+  },
+  "voice.alien.which": {
+    "sounds": [
+      "mobs:voice/alien/which"
+    ]
+  },
+  "voice.alien.who": {
+    "sounds": [
+      "mobs:voice/alien/who"
+    ]
+  },
+  "voice.alien.whoa": {
+    "sounds": [
+      "mobs:voice/alien/whoa"
+    ]
+  },
+  "voice.alien.why": {
+    "sounds": [
+      "mobs:voice/alien/why"
+    ]
+  },
+  "voice.alien.wicked": {
+    "sounds": [
+      "mobs:voice/alien/wicked"
+    ]
+  },
+  "voice.alien.wielder": {
+    "sounds": [
+      "mobs:voice/alien/wielder"
+    ]
+  },
+  "voice.alien.will": {
+    "sounds": [
+      "mobs:voice/alien/will"
+    ]
+  },
+  "voice.alien.win": {
+    "sounds": [
+      "mobs:voice/alien/win"
+    ]
+  },
+  "voice.alien.with": {
+    "sounds": [
+      "mobs:voice/alien/with"
+    ]
+  },
+  "voice.alien.wont": {
+    "sounds": [
+      "mobs:voice/alien/wont"
+    ]
+  },
+  "voice.alien.world": {
+    "sounds": [
+      "mobs:voice/alien/world"
+    ]
+  },
+  "voice.alien.would": {
+    "sounds": [
+      "mobs:voice/alien/would"
+    ]
+  },
+  "voice.alien.wow": {
+    "sounds": [
+      "mobs:voice/alien/wow"
+    ]
+  },
+  "voice.alien.yay": {
+    "sounds": [
+      "mobs:voice/alien/yay"
+    ]
+  },
+  "voice.alien.yellow": {
+    "sounds": [
+      "mobs:voice/alien/yellow"
+    ]
+  },
+  "voice.alien.yes": {
+    "sounds": [
+      "mobs:voice/alien/yes"
+    ]
+  },
+  "voice.alien.you": {
+    "sounds": [
+      "mobs:voice/alien/you"
+    ]
+  },
+  "voice.alien.your": {
+    "sounds": [
+      "mobs:voice/alien/your"
+    ]
+  },
+  "voice.alien.zombie": {
+    "sounds": [
+      "mobs:voice/alien/zombie"
+    ]
+  },
+  "voice.boy.a": {
+    "sounds": [
+      "mobs:voice/boy/a"
+    ]
+  },
+  "voice.boy.abyslite": {
+    "sounds": [
+      "mobs:voice/boy/abyslite"
+    ]
+  },
+  "voice.boy.after": {
+    "sounds": [
+      "mobs:voice/boy/after"
+    ]
+  },
+  "voice.boy.again": {
+    "sounds": [
+      "mobs:voice/boy/again"
+    ]
+  },
+  "voice.boy.all": {
+    "sounds": [
+      "mobs:voice/boy/all"
+    ]
+  },
+  "voice.boy.also": {
+    "sounds": [
+      "mobs:voice/boy/also"
+    ]
+  },
+  "voice.boy.always": {
+    "sounds": [
+      "mobs:voice/boy/always"
+    ]
+  },
+  "voice.boy.amazing": {
+    "sounds": [
+      "mobs:voice/boy/amazing"
+    ]
+  },
+  "voice.boy.an": {
+    "sounds": [
+      "mobs:voice/boy/an"
+    ]
+  },
+  "voice.boy.ancient": {
+    "sounds": [
+      "mobs:voice/boy/ancient"
+    ]
+  },
+  "voice.boy.and": {
+    "sounds": [
+      "mobs:voice/boy/and"
+    ]
+  },
+  "voice.boy.anemone": {
+    "sounds": [
+      "mobs:voice/boy/anemone"
+    ]
+  },
+  "voice.boy.angry": {
+    "sounds": [
+      "mobs:voice/boy/angry"
+    ]
+  },
+  "voice.boy.arch": {
+    "sounds": [
+      "mobs:voice/boy/arch"
+    ]
+  },
+  "voice.boy.archer": {
+    "sounds": [
+      "mobs:voice/boy/archer"
+    ]
+  },
+  "voice.boy.archevoker": {
+    "sounds": [
+      "mobs:voice/boy/archevoker"
+    ]
+  },
+  "voice.boy.arcnoze": {
+    "sounds": [
+      "mobs:voice/boy/arcnoze"
+    ]
+  },
+  "voice.boy.are": {
+    "sounds": [
+      "mobs:voice/boy/are"
+    ]
+  },
+  "voice.boy.armor": {
+    "sounds": [
+      "mobs:voice/boy/armor"
+    ]
+  },
+  "voice.boy.arrow": {
+    "sounds": [
+      "mobs:voice/boy/arrow"
+    ]
+  },
+  "voice.boy.at": {
+    "sounds": [
+      "mobs:voice/boy/at"
+    ]
+  },
+  "voice.boy.awesome": {
+    "sounds": [
+      "mobs:voice/boy/awesome"
+    ]
+  },
+  "voice.boy.axe": {
+    "sounds": [
+      "mobs:voice/boy/axe"
+    ]
+  },
+  "voice.boy.back": {
+    "sounds": [
+      "mobs:voice/boy/back"
+    ]
+  },
+  "voice.boy.bad": {
+    "sounds": [
+      "mobs:voice/boy/bad"
+    ]
+  },
+  "voice.boy.banana": {
+    "sounds": [
+      "mobs:voice/boy/banana"
+    ]
+  },
+  "voice.boy.basalt": {
+    "sounds": [
+      "mobs:voice/boy/basalt"
+    ]
+  },
+  "voice.boy.base": {
+    "sounds": [
+      "mobs:voice/boy/base"
+    ]
+  },
+  "voice.boy.be": {
+    "sounds": [
+      "mobs:voice/boy/be"
+    ]
+  },
+  "voice.boy.bear": {
+    "sounds": [
+      "mobs:voice/boy/bear"
+    ]
+  },
+  "voice.boy.before": {
+    "sounds": [
+      "mobs:voice/boy/before"
+    ]
+  },
+  "voice.boy.berry": {
+    "sounds": [
+      "mobs:voice/boy/berry"
+    ]
+  },
+  "voice.boy.best": {
+    "sounds": [
+      "mobs:voice/boy/best"
+    ]
+  },
+  "voice.boy.beware": {
+    "sounds": [
+      "mobs:voice/boy/beware"
+    ]
+  },
+  "voice.boy.big": {
+    "sounds": [
+      "mobs:voice/boy/big"
+    ]
+  },
+  "voice.boy.birthday": {
+    "sounds": [
+      "mobs:voice/boy/birthday"
+    ]
+  },
+  "voice.boy.blob": {
+    "sounds": [
+      "mobs:voice/boy/blob"
+    ]
+  },
+  "voice.boy.blub": {
+    "sounds": [
+      "mobs:voice/boy/blub"
+    ]
+  },
+  "voice.boy.blubby": {
+    "sounds": [
+      "mobs:voice/boy/blubby"
+    ]
+  },
+  "voice.boy.blue": {
+    "sounds": [
+      "mobs:voice/boy/blue"
+    ]
+  },
+  "voice.boy.boom": {
+    "sounds": [
+      "mobs:voice/boy/boom"
+    ]
+  },
+  "voice.boy.boss": {
+    "sounds": [
+      "mobs:voice/boy/boss"
+    ]
+  },
+  "voice.boy.bow": {
+    "sounds": [
+      "mobs:voice/boy/bow"
+    ]
+  },
+  "voice.boy.brave": {
+    "sounds": [
+      "mobs:voice/boy/brave"
+    ]
+  },
+  "voice.boy.bug": {
+    "sounds": [
+      "mobs:voice/boy/bug"
+    ]
+  },
+  "voice.boy.build": {
+    "sounds": [
+      "mobs:voice/boy/build"
+    ]
+  },
+  "voice.boy.burned": {
+    "sounds": [
+      "mobs:voice/boy/burned"
+    ]
+  },
+  "voice.boy.burner": {
+    "sounds": [
+      "mobs:voice/boy/burner"
+    ]
+  },
+  "voice.boy.busy": {
+    "sounds": [
+      "mobs:voice/boy/busy"
+    ]
+  },
+  "voice.boy.but": {
+    "sounds": [
+      "mobs:voice/boy/but"
+    ]
+  },
+  "voice.boy.by": {
+    "sounds": [
+      "mobs:voice/boy/by"
+    ]
+  },
+  "voice.boy.bye": {
+    "sounds": [
+      "mobs:voice/boy/bye"
+    ]
+  },
+  "voice.boy.callings": {
+    "sounds": [
+      "mobs:voice/boy/callings"
+    ]
+  },
+  "voice.boy.came": {
+    "sounds": [
+      "mobs:voice/boy/came"
+    ]
+  },
+  "voice.boy.can": {
+    "sounds": [
+      "mobs:voice/boy/can"
+    ]
+  },
+  "voice.boy.cant": {
+    "sounds": [
+      "mobs:voice/boy/cant"
+    ]
+  },
+  "voice.boy.captain": {
+    "sounds": [
+      "mobs:voice/boy/captain"
+    ]
+  },
+  "voice.boy.careful": {
+    "sounds": [
+      "mobs:voice/boy/careful"
+    ]
+  },
+  "voice.boy.catalyst": {
+    "sounds": [
+      "mobs:voice/boy/catalyst"
+    ]
+  },
+  "voice.boy.cave": {
+    "sounds": [
+      "mobs:voice/boy/cave"
+    ]
+  },
+  "voice.boy.charged": {
+    "sounds": [
+      "mobs:voice/boy/charged"
+    ]
+  },
+  "voice.boy.chest": {
+    "sounds": [
+      "mobs:voice/boy/chest"
+    ]
+  },
+  "voice.boy.cinnabar": {
+    "sounds": [
+      "mobs:voice/boy/cinnabar"
+    ]
+  },
+  "voice.boy.claw": {
+    "sounds": [
+      "mobs:voice/boy/claw"
+    ]
+  },
+  "voice.boy.close": {
+    "sounds": [
+      "mobs:voice/boy/close"
+    ]
+  },
+  "voice.boy.coconut": {
+    "sounds": [
+      "mobs:voice/boy/coconut"
+    ]
+  },
+  "voice.boy.cold": {
+    "sounds": [
+      "mobs:voice/boy/cold"
+    ]
+  },
+  "voice.boy.come": {
+    "sounds": [
+      "mobs:voice/boy/come"
+    ]
+  },
+  "voice.boy.cooked": {
+    "sounds": [
+      "mobs:voice/boy/cooked"
+    ]
+  },
+  "voice.boy.cool": {
+    "sounds": [
+      "mobs:voice/boy/cool"
+    ]
+  },
+  "voice.boy.could": {
+    "sounds": [
+      "mobs:voice/boy/could"
+    ]
+  },
+  "voice.boy.crab": {
+    "sounds": [
+      "mobs:voice/boy/crab"
+    ]
+  },
+  "voice.boy.crawler": {
+    "sounds": [
+      "mobs:voice/boy/crawler"
+    ]
+  },
+  "voice.boy.creeper": {
+    "sounds": [
+      "mobs:voice/boy/creeper"
+    ]
+  },
+  "voice.boy.crocofang": {
+    "sounds": [
+      "mobs:voice/boy/crocofang"
+    ]
+  },
+  "voice.boy.crown": {
+    "sounds": [
+      "mobs:voice/boy/crown"
+    ]
+  },
+  "voice.boy.crystallized": {
+    "sounds": [
+      "mobs:voice/boy/crystallized"
+    ]
+  },
+  "voice.boy.cube": {
+    "sounds": [
+      "mobs:voice/boy/cube"
+    ]
+  },
+  "voice.boy.cutlass": {
+    "sounds": [
+      "mobs:voice/boy/cutlass"
+    ]
+  },
+  "voice.boy.cyclopethic": {
+    "sounds": [
+      "mobs:voice/boy/cyclopethic"
+    ]
+  },
+  "voice.boy.danger": {
+    "sounds": [
+      "mobs:voice/boy/danger"
+    ]
+  },
+  "voice.boy.day": {
+    "sounds": [
+      "mobs:voice/boy/day"
+    ]
+  },
+  "voice.boy.diamond": {
+    "sounds": [
+      "mobs:voice/boy/diamond"
+    ]
+  },
+  "voice.boy.did": {
+    "sounds": [
+      "mobs:voice/boy/did"
+    ]
+  },
+  "voice.boy.different": {
+    "sounds": [
+      "mobs:voice/boy/different"
+    ]
+  },
+  "voice.boy.dig": {
+    "sounds": [
+      "mobs:voice/boy/dig"
+    ]
+  },
+  "voice.boy.dip": {
+    "sounds": [
+      "mobs:voice/boy/dip"
+    ]
+  },
+  "voice.boy.do": {
+    "sounds": [
+      "mobs:voice/boy/do"
+    ]
+  },
+  "voice.boy.does": {
+    "sounds": [
+      "mobs:voice/boy/does"
+    ]
+  },
+  "voice.boy.dominance": {
+    "sounds": [
+      "mobs:voice/boy/dominance"
+    ]
+  },
+  "voice.boy.dont": {
+    "sounds": [
+      "mobs:voice/boy/dont"
+    ]
+  },
+  "voice.boy.down": {
+    "sounds": [
+      "mobs:voice/boy/down"
+    ]
+  },
+  "voice.boy.dragon": {
+    "sounds": [
+      "mobs:voice/boy/dragon"
+    ]
+  },
+  "voice.boy.drink": {
+    "sounds": [
+      "mobs:voice/boy/drink"
+    ]
+  },
+  "voice.boy.drowned": {
+    "sounds": [
+      "mobs:voice/boy/drowned"
+    ]
+  },
+  "voice.boy.duck": {
+    "sounds": [
+      "mobs:voice/boy/duck"
+    ]
+  },
+  "voice.boy.eat": {
+    "sounds": [
+      "mobs:voice/boy/eat"
+    ]
+  },
+  "voice.boy.eatherite": {
+    "sounds": [
+      "mobs:voice/boy/eatherite"
+    ]
+  },
+  "voice.boy.echo": {
+    "sounds": [
+      "mobs:voice/boy/echo"
+    ]
+  },
+  "voice.boy.elder": {
+    "sounds": [
+      "mobs:voice/boy/elder"
+    ]
+  },
+  "voice.boy.enchanter": {
+    "sounds": [
+      "mobs:voice/boy/enchanter"
+    ]
+  },
+  "voice.boy.end": {
+    "sounds": [
+      "mobs:voice/boy/end"
+    ]
+  },
+  "voice.boy.ender": {
+    "sounds": [
+      "mobs:voice/boy/ender"
+    ]
+  },
+  "voice.boy.endergraw": {
+    "sounds": [
+      "mobs:voice/boy/endergraw"
+    ]
+  },
+  "voice.boy.enderman": {
+    "sounds": [
+      "mobs:voice/boy/enderman"
+    ]
+  },
+  "voice.boy.endersent": {
+    "sounds": [
+      "mobs:voice/boy/endersent"
+    ]
+  },
+  "voice.boy.everyone": {
+    "sounds": [
+      "mobs:voice/boy/everyone"
+    ]
+  },
+  "voice.boy.fast": {
+    "sounds": [
+      "mobs:voice/boy/fast"
+    ]
+  },
+  "voice.boy.feel": {
+    "sounds": [
+      "mobs:voice/boy/feel"
+    ]
+  },
+  "voice.boy.fertilized": {
+    "sounds": [
+      "mobs:voice/boy/fertilized"
+    ]
+  },
+  "voice.boy.fight": {
+    "sounds": [
+      "mobs:voice/boy/fight"
+    ]
+  },
+  "voice.boy.find": {
+    "sounds": [
+      "mobs:voice/boy/find"
+    ]
+  },
+  "voice.boy.fire": {
+    "sounds": [
+      "mobs:voice/boy/fire"
+    ]
+  },
+  "voice.boy.first": {
+    "sounds": [
+      "mobs:voice/boy/first"
+    ]
+  },
+  "voice.boy.fish": {
+    "sounds": [
+      "mobs:voice/boy/fish"
+    ]
+  },
+  "voice.boy.five": {
+    "sounds": [
+      "mobs:voice/boy/five"
+    ]
+  },
+  "voice.boy.fly": {
+    "sounds": [
+      "mobs:voice/boy/fly"
+    ]
+  },
+  "voice.boy.follow": {
+    "sounds": [
+      "mobs:voice/boy/follow"
+    ]
+  },
+  "voice.boy.for": {
+    "sounds": [
+      "mobs:voice/boy/for"
+    ]
+  },
+  "voice.boy.found": {
+    "sounds": [
+      "mobs:voice/boy/found"
+    ]
+  },
+  "voice.boy.four": {
+    "sounds": [
+      "mobs:voice/boy/four"
+    ]
+  },
+  "voice.boy.friend": {
+    "sounds": [
+      "mobs:voice/boy/friend"
+    ]
+  },
+  "voice.boy.friends": {
+    "sounds": [
+      "mobs:voice/boy/friends"
+    ]
+  },
+  "voice.boy.frilled": {
+    "sounds": [
+      "mobs:voice/boy/frilled"
+    ]
+  },
+  "voice.boy.from": {
+    "sounds": [
+      "mobs:voice/boy/from"
+    ]
+  },
+  "voice.boy.funny": {
+    "sounds": [
+      "mobs:voice/boy/funny"
+    ]
+  },
+  "voice.boy.game": {
+    "sounds": [
+      "mobs:voice/boy/game"
+    ]
+  },
+  "voice.boy.geode": {
+    "sounds": [
+      "mobs:voice/boy/geode"
+    ]
+  },
+  "voice.boy.geomancer": {
+    "sounds": [
+      "mobs:voice/boy/geomancer"
+    ]
+  },
+  "voice.boy.get": {
+    "sounds": [
+      "mobs:voice/boy/get"
+    ]
+  },
+  "voice.boy.give": {
+    "sounds": [
+      "mobs:voice/boy/give"
+    ]
+  },
+  "voice.boy.glow": {
+    "sounds": [
+      "mobs:voice/boy/glow"
+    ]
+  },
+  "voice.boy.go": {
+    "sounds": [
+      "mobs:voice/boy/go"
+    ]
+  },
+  "voice.boy.goblin": {
+    "sounds": [
+      "mobs:voice/boy/goblin"
+    ]
+  },
+  "voice.boy.going": {
+    "sounds": [
+      "mobs:voice/boy/going"
+    ]
+  },
+  "voice.boy.golem": {
+    "sounds": [
+      "mobs:voice/boy/golem"
+    ]
+  },
+  "voice.boy.good": {
+    "sounds": [
+      "mobs:voice/boy/good"
+    ]
+  },
+  "voice.boy.goodbye": {
+    "sounds": [
+      "mobs:voice/boy/goodbye"
+    ]
+  },
+  "voice.boy.got": {
+    "sounds": [
+      "mobs:voice/boy/got"
+    ]
+  },
+  "voice.boy.great": {
+    "sounds": [
+      "mobs:voice/boy/great"
+    ]
+  },
+  "voice.boy.green": {
+    "sounds": [
+      "mobs:voice/boy/green"
+    ]
+  },
+  "voice.boy.had": {
+    "sounds": [
+      "mobs:voice/boy/had"
+    ]
+  },
+  "voice.boy.halibut": {
+    "sounds": [
+      "mobs:voice/boy/halibut"
+    ]
+  },
+  "voice.boy.happy": {
+    "sounds": [
+      "mobs:voice/boy/happy"
+    ]
+  },
+  "voice.boy.harmonizer": {
+    "sounds": [
+      "mobs:voice/boy/harmonizer"
+    ]
+  },
+  "voice.boy.has": {
+    "sounds": [
+      "mobs:voice/boy/has"
+    ]
+  },
+  "voice.boy.have": {
+    "sounds": [
+      "mobs:voice/boy/have"
+    ]
+  },
+  "voice.boy.he": {
+    "sounds": [
+      "mobs:voice/boy/he"
+    ]
+  },
+  "voice.boy.hear": {
+    "sounds": [
+      "mobs:voice/boy/hear"
+    ]
+  },
+  "voice.boy.heart": {
+    "sounds": [
+      "mobs:voice/boy/heart"
+    ]
+  },
+  "voice.boy.hearts": {
+    "sounds": [
+      "mobs:voice/boy/hearts"
+    ]
+  },
+  "voice.boy.hello": {
+    "sounds": [
+      "mobs:voice/boy/hello"
+    ]
+  },
+  "voice.boy.helmet": {
+    "sounds": [
+      "mobs:voice/boy/helmet"
+    ]
+  },
+  "voice.boy.help": {
+    "sounds": [
+      "mobs:voice/boy/help"
+    ]
+  },
+  "voice.boy.her": {
+    "sounds": [
+      "mobs:voice/boy/her"
+    ]
+  },
+  "voice.boy.here": {
+    "sounds": [
+      "mobs:voice/boy/here"
+    ]
+  },
+  "voice.boy.hey": {
+    "sounds": [
+      "mobs:voice/boy/hey"
+    ]
+  },
+  "voice.boy.hi": {
+    "sounds": [
+      "mobs:voice/boy/hi"
+    ]
+  },
+  "voice.boy.hide": {
+    "sounds": [
+      "mobs:voice/boy/hide"
+    ]
+  },
+  "voice.boy.his": {
+    "sounds": [
+      "mobs:voice/boy/his"
+    ]
+  },
+  "voice.boy.home": {
+    "sounds": [
+      "mobs:voice/boy/home"
+    ]
+  },
+  "voice.boy.hopper": {
+    "sounds": [
+      "mobs:voice/boy/hopper"
+    ]
+  },
+  "voice.boy.hopping": {
+    "sounds": [
+      "mobs:voice/boy/hopping"
+    ]
+  },
+  "voice.boy.hot": {
+    "sounds": [
+      "mobs:voice/boy/hot"
+    ]
+  },
+  "voice.boy.house": {
+    "sounds": [
+      "mobs:voice/boy/house"
+    ]
+  },
+  "voice.boy.how": {
+    "sounds": [
+      "mobs:voice/boy/how"
+    ]
+  },
+  "voice.boy.hungry": {
+    "sounds": [
+      "mobs:voice/boy/hungry"
+    ]
+  },
+  "voice.boy.hunter": {
+    "sounds": [
+      "mobs:voice/boy/hunter"
+    ]
+  },
+  "voice.boy.hurry": {
+    "sounds": [
+      "mobs:voice/boy/hurry"
+    ]
+  },
+  "voice.boy.husk": {
+    "sounds": [
+      "mobs:voice/boy/husk"
+    ]
+  },
+  "voice.boy.i": {
+    "sounds": [
+      "mobs:voice/boy/i"
+    ]
+  },
+  "voice.boy.iceologer": {
+    "sounds": [
+      "mobs:voice/boy/iceologer"
+    ]
+  },
+  "voice.boy.if": {
+    "sounds": [
+      "mobs:voice/boy/if"
+    ]
+  },
+  "voice.boy.ill": {
+    "sounds": [
+      "mobs:voice/boy/ill"
+    ]
+  },
+  "voice.boy.illadator": {
+    "sounds": [
+      "mobs:voice/boy/illadator"
+    ]
+  },
+  "voice.boy.illager": {
+    "sounds": [
+      "mobs:voice/boy/illager"
+    ]
+  },
+  "voice.boy.illusioner": {
+    "sounds": [
+      "mobs:voice/boy/illusioner"
+    ]
+  },
+  "voice.boy.im": {
+    "sounds": [
+      "mobs:voice/boy/im"
+    ]
+  },
+  "voice.boy.in": {
+    "sounds": [
+      "mobs:voice/boy/in"
+    ]
+  },
+  "voice.boy.infernoillager": {
+    "sounds": [
+      "mobs:voice/boy/infernoillager"
+    ]
+  },
+  "voice.boy.invader": {
+    "sounds": [
+      "mobs:voice/boy/invader"
+    ]
+  },
+  "voice.boy.is": {
+    "sounds": [
+      "mobs:voice/boy/is"
+    ]
+  },
+  "voice.boy.it": {
+    "sounds": [
+      "mobs:voice/boy/it"
+    ]
+  },
+  "voice.boy.its": {
+    "sounds": [
+      "mobs:voice/boy/its"
+    ]
+  },
+  "voice.boy.ive": {
+    "sounds": [
+      "mobs:voice/boy/ive"
+    ]
+  },
+  "voice.boy.jello": {
+    "sounds": [
+      "mobs:voice/boy/jello"
+    ]
+  },
+  "voice.boy.jellyfish": {
+    "sounds": [
+      "mobs:voice/boy/jellyfish"
+    ]
+  },
+  "voice.boy.jump": {
+    "sounds": [
+      "mobs:voice/boy/jump"
+    ]
+  },
+  "voice.boy.junk": {
+    "sounds": [
+      "mobs:voice/boy/junk"
+    ]
+  },
+  "voice.boy.just": {
+    "sounds": [
+      "mobs:voice/boy/just"
+    ]
+  },
+  "voice.boy.king": {
+    "sounds": [
+      "mobs:voice/boy/king"
+    ]
+  },
+  "voice.boy.knife": {
+    "sounds": [
+      "mobs:voice/boy/knife"
+    ]
+  },
+  "voice.boy.know": {
+    "sounds": [
+      "mobs:voice/boy/know"
+    ]
+  },
+  "voice.boy.lapis": {
+    "sounds": [
+      "mobs:voice/boy/lapis"
+    ]
+  },
+  "voice.boy.last": {
+    "sounds": [
+      "mobs:voice/boy/last"
+    ]
+  },
+  "voice.boy.later": {
+    "sounds": [
+      "mobs:voice/boy/later"
+    ]
+  },
+  "voice.boy.lava": {
+    "sounds": [
+      "mobs:voice/boy/lava"
+    ]
+  },
+  "voice.boy.left": {
+    "sounds": [
+      "mobs:voice/boy/left"
+    ]
+  },
+  "voice.boy.let": {
+    "sounds": [
+      "mobs:voice/boy/let"
+    ]
+  },
+  "voice.boy.lets": {
+    "sounds": [
+      "mobs:voice/boy/lets"
+    ]
+  },
+  "voice.boy.level": {
+    "sounds": [
+      "mobs:voice/boy/level"
+    ]
+  },
+  "voice.boy.life": {
+    "sounds": [
+      "mobs:voice/boy/life"
+    ]
+  },
+  "voice.boy.like": {
+    "sounds": [
+      "mobs:voice/boy/like"
+    ]
+  },
+  "voice.boy.listen": {
+    "sounds": [
+      "mobs:voice/boy/listen"
+    ]
+  },
+  "voice.boy.little": {
+    "sounds": [
+      "mobs:voice/boy/little"
+    ]
+  },
+  "voice.boy.long": {
+    "sounds": [
+      "mobs:voice/boy/long"
+    ]
+  },
+  "voice.boy.look": {
+    "sounds": [
+      "mobs:voice/boy/look"
+    ]
+  },
+  "voice.boy.love": {
+    "sounds": [
+      "mobs:voice/boy/love"
+    ]
+  },
+  "voice.boy.lucky": {
+    "sounds": [
+      "mobs:voice/boy/lucky"
+    ]
+  },
+  "voice.boy.made": {
+    "sounds": [
+      "mobs:voice/boy/made"
+    ]
+  },
+  "voice.boy.magger": {
+    "sounds": [
+      "mobs:voice/boy/magger"
+    ]
+  },
+  "voice.boy.make": {
+    "sounds": [
+      "mobs:voice/boy/make"
+    ]
+  },
+  "voice.boy.mallard": {
+    "sounds": [
+      "mobs:voice/boy/mallard"
+    ]
+  },
+  "voice.boy.manier": {
+    "sounds": [
+      "mobs:voice/boy/manier"
+    ]
+  },
+  "voice.boy.many": {
+    "sounds": [
+      "mobs:voice/boy/many"
+    ]
+  },
+  "voice.boy.marble": {
+    "sounds": [
+      "mobs:voice/boy/marble"
+    ]
+  },
+  "voice.boy.me": {
+    "sounds": [
+      "mobs:voice/boy/me"
+    ]
+  },
+  "voice.boy.membrane": {
+    "sounds": [
+      "mobs:voice/boy/membrane"
+    ]
+  },
+  "voice.boy.mine": {
+    "sounds": [
+      "mobs:voice/boy/mine"
+    ]
+  },
+  "voice.boy.miner": {
+    "sounds": [
+      "mobs:voice/boy/miner"
+    ]
+  },
+  "voice.boy.mob": {
+    "sounds": [
+      "mobs:voice/boy/mob"
+    ]
+  },
+  "voice.boy.mobs": {
+    "sounds": [
+      "mobs:voice/boy/mobs"
+    ]
+  },
+  "voice.boy.moldy": {
+    "sounds": [
+      "mobs:voice/boy/moldy"
+    ]
+  },
+  "voice.boy.monkey": {
+    "sounds": [
+      "mobs:voice/boy/monkey"
+    ]
+  },
+  "voice.boy.monster": {
+    "sounds": [
+      "mobs:voice/boy/monster"
+    ]
+  },
+  "voice.boy.monsters": {
+    "sounds": [
+      "mobs:voice/boy/monsters"
+    ]
+  },
+  "voice.boy.more": {
+    "sounds": [
+      "mobs:voice/boy/more"
+    ]
+  },
+  "voice.boy.morning": {
+    "sounds": [
+      "mobs:voice/boy/morning"
+    ]
+  },
+  "voice.boy.moss": {
+    "sounds": [
+      "mobs:voice/boy/moss"
+    ]
+  },
+  "voice.boy.mud": {
+    "sounds": [
+      "mobs:voice/boy/mud"
+    ]
+  },
+  "voice.boy.my": {
+    "sounds": [
+      "mobs:voice/boy/my"
+    ]
+  },
+  "voice.boy.necklace": {
+    "sounds": [
+      "mobs:voice/boy/necklace"
+    ]
+  },
+  "voice.boy.need": {
+    "sounds": [
+      "mobs:voice/boy/need"
+    ]
+  },
+  "voice.boy.netherite": {
+    "sounds": [
+      "mobs:voice/boy/netherite"
+    ]
+  },
+  "voice.boy.never": {
+    "sounds": [
+      "mobs:voice/boy/never"
+    ]
+  },
+  "voice.boy.new": {
+    "sounds": [
+      "mobs:voice/boy/new"
+    ]
+  },
+  "voice.boy.next": {
+    "sounds": [
+      "mobs:voice/boy/next"
+    ]
+  },
+  "voice.boy.nice": {
+    "sounds": [
+      "mobs:voice/boy/nice"
+    ]
+  },
+  "voice.boy.night": {
+    "sounds": [
+      "mobs:voice/boy/night"
+    ]
+  },
+  "voice.boy.no": {
+    "sounds": [
+      "mobs:voice/boy/no"
+    ]
+  },
+  "voice.boy.not": {
+    "sounds": [
+      "mobs:voice/boy/not"
+    ]
+  },
+  "voice.boy.now": {
+    "sounds": [
+      "mobs:voice/boy/now"
+    ]
+  },
+  "voice.boy.obsidian": {
+    "sounds": [
+      "mobs:voice/boy/obsidian"
+    ]
+  },
+  "voice.boy.of": {
+    "sounds": [
+      "mobs:voice/boy/of"
+    ]
+  },
+  "voice.boy.off": {
+    "sounds": [
+      "mobs:voice/boy/off"
+    ]
+  },
+  "voice.boy.ok": {
+    "sounds": [
+      "mobs:voice/boy/ok"
+    ]
+  },
+  "voice.boy.okay": {
+    "sounds": [
+      "mobs:voice/boy/okay"
+    ]
+  },
+  "voice.boy.old": {
+    "sounds": [
+      "mobs:voice/boy/old"
+    ]
+  },
+  "voice.boy.on": {
+    "sounds": [
+      "mobs:voice/boy/on"
+    ]
+  },
+  "voice.boy.one": {
+    "sounds": [
+      "mobs:voice/boy/one"
+    ]
+  },
+  "voice.boy.only": {
+    "sounds": [
+      "mobs:voice/boy/only"
+    ]
+  },
+  "voice.boy.oops": {
+    "sounds": [
+      "mobs:voice/boy/oops"
+    ]
+  },
+  "voice.boy.open": {
+    "sounds": [
+      "mobs:voice/boy/open"
+    ]
+  },
+  "voice.boy.or": {
+    "sounds": [
+      "mobs:voice/boy/or"
+    ]
+  },
+  "voice.boy.orb": {
+    "sounds": [
+      "mobs:voice/boy/orb"
+    ]
+  },
+  "voice.boy.our": {
+    "sounds": [
+      "mobs:voice/boy/our"
+    ]
+  },
+  "voice.boy.out": {
+    "sounds": [
+      "mobs:voice/boy/out"
+    ]
+  },
+  "voice.boy.over": {
+    "sounds": [
+      "mobs:voice/boy/over"
+    ]
+  },
+  "voice.boy.palm": {
+    "sounds": [
+      "mobs:voice/boy/palm"
+    ]
+  },
+  "voice.boy.paradox": {
+    "sounds": [
+      "mobs:voice/boy/paradox"
+    ]
+  },
+  "voice.boy.paralite": {
+    "sounds": [
+      "mobs:voice/boy/paralite"
+    ]
+  },
+  "voice.boy.parsalock": {
+    "sounds": [
+      "mobs:voice/boy/parsalock"
+    ]
+  },
+  "voice.boy.party": {
+    "sounds": [
+      "mobs:voice/boy/party"
+    ]
+  },
+  "voice.boy.peg": {
+    "sounds": [
+      "mobs:voice/boy/peg"
+    ]
+  },
+  "voice.boy.pickaxe": {
+    "sounds": [
+      "mobs:voice/boy/pickaxe"
+    ]
+  },
+  "voice.boy.pig": {
+    "sounds": [
+      "mobs:voice/boy/pig"
+    ]
+  },
+  "voice.boy.pink": {
+    "sounds": [
+      "mobs:voice/boy/pink"
+    ]
+  },
+  "voice.boy.pirate": {
+    "sounds": [
+      "mobs:voice/boy/pirate"
+    ]
+  },
+  "voice.boy.pirelite": {
+    "sounds": [
+      "mobs:voice/boy/pirelite"
+    ]
+  },
+  "voice.boy.piston": {
+    "sounds": [
+      "mobs:voice/boy/piston"
+    ]
+  },
+  "voice.boy.play": {
+    "sounds": [
+      "mobs:voice/boy/play"
+    ]
+  },
+  "voice.boy.player": {
+    "sounds": [
+      "mobs:voice/boy/player"
+    ]
+  },
+  "voice.boy.players": {
+    "sounds": [
+      "mobs:voice/boy/players"
+    ]
+  },
+  "voice.boy.please": {
+    "sounds": [
+      "mobs:voice/boy/please"
+    ]
+  },
+  "voice.boy.poisonous": {
+    "sounds": [
+      "mobs:voice/boy/poisonous"
+    ]
+  },
+  "voice.boy.primary": {
+    "sounds": [
+      "mobs:voice/boy/primary"
+    ]
+  },
+  "voice.boy.prime": {
+    "sounds": [
+      "mobs:voice/boy/prime"
+    ]
+  },
+  "voice.boy.prism": {
+    "sounds": [
+      "mobs:voice/boy/prism"
+    ]
+  },
+  "voice.boy.put": {
+    "sounds": [
+      "mobs:voice/boy/put"
+    ]
+  },
+  "voice.boy.queen": {
+    "sounds": [
+      "mobs:voice/boy/queen"
+    ]
+  },
+  "voice.boy.quick": {
+    "sounds": [
+      "mobs:voice/boy/quick"
+    ]
+  },
+  "voice.boy.quickly": {
+    "sounds": [
+      "mobs:voice/boy/quickly"
+    ]
+  },
+  "voice.boy.ready": {
+    "sounds": [
+      "mobs:voice/boy/ready"
+    ]
+  },
+  "voice.boy.red": {
+    "sounds": [
+      "mobs:voice/boy/red"
+    ]
+  },
+  "voice.boy.redstone": {
+    "sounds": [
+      "mobs:voice/boy/redstone"
+    ]
+  },
+  "voice.boy.restart": {
+    "sounds": [
+      "mobs:voice/boy/restart"
+    ]
+  },
+  "voice.boy.rift": {
+    "sounds": [
+      "mobs:voice/boy/rift"
+    ]
+  },
+  "voice.boy.right": {
+    "sounds": [
+      "mobs:voice/boy/right"
+    ]
+  },
+  "voice.boy.run": {
+    "sounds": [
+      "mobs:voice/boy/run"
+    ]
+  },
+  "voice.boy.sad": {
+    "sounds": [
+      "mobs:voice/boy/sad"
+    ]
+  },
+  "voice.boy.safe": {
+    "sounds": [
+      "mobs:voice/boy/safe"
+    ]
+  },
+  "voice.boy.same": {
+    "sounds": [
+      "mobs:voice/boy/same"
+    ]
+  },
+  "voice.boy.sarmoo": {
+    "sounds": [
+      "mobs:voice/boy/sarmoo"
+    ]
+  },
+  "voice.boy.say": {
+    "sounds": [
+      "mobs:voice/boy/say"
+    ]
+  },
+  "voice.boy.scared": {
+    "sounds": [
+      "mobs:voice/boy/scared"
+    ]
+  },
+  "voice.boy.scary": {
+    "sounds": [
+      "mobs:voice/boy/scary"
+    ]
+  },
+  "voice.boy.scorched": {
+    "sounds": [
+      "mobs:voice/boy/scorched"
+    ]
+  },
+  "voice.boy.scrap": {
+    "sounds": [
+      "mobs:voice/boy/scrap"
+    ]
+  },
+  "voice.boy.sculk": {
+    "sounds": [
+      "mobs:voice/boy/sculk"
+    ]
+  },
+  "voice.boy.sea": {
+    "sounds": [
+      "mobs:voice/boy/sea"
+    ]
+  },
+  "voice.boy.second": {
+    "sounds": [
+      "mobs:voice/boy/second"
+    ]
+  },
+  "voice.boy.see": {
+    "sounds": [
+      "mobs:voice/boy/see"
+    ]
+  },
+  "voice.boy.seeker": {
+    "sounds": [
+      "mobs:voice/boy/seeker"
+    ]
+  },
+  "voice.boy.server": {
+    "sounds": [
+      "mobs:voice/boy/server"
+    ]
+  },
+  "voice.boy.set": {
+    "sounds": [
+      "mobs:voice/boy/set"
+    ]
+  },
+  "voice.boy.shard": {
+    "sounds": [
+      "mobs:voice/boy/shard"
+    ]
+  },
+  "voice.boy.she": {
+    "sounds": [
+      "mobs:voice/boy/she"
+    ]
+  },
+  "voice.boy.shield": {
+    "sounds": [
+      "mobs:voice/boy/shield"
+    ]
+  },
+  "voice.boy.shovel": {
+    "sounds": [
+      "mobs:voice/boy/shovel"
+    ]
+  },
+  "voice.boy.sifter": {
+    "sounds": [
+      "mobs:voice/boy/sifter"
+    ]
+  },
+  "voice.boy.silly": {
+    "sounds": [
+      "mobs:voice/boy/silly"
+    ]
+  },
+  "voice.boy.simphtomer": {
+    "sounds": [
+      "mobs:voice/boy/simphtomer"
+    ]
+  },
+  "voice.boy.skeleton": {
+    "sounds": [
+      "mobs:voice/boy/skeleton"
+    ]
+  },
+  "voice.boy.slate": {
+    "sounds": [
+      "mobs:voice/boy/slate"
+    ]
+  },
+  "voice.boy.sleep": {
+    "sounds": [
+      "mobs:voice/boy/sleep"
+    ]
+  },
+  "voice.boy.slime": {
+    "sounds": [
+      "mobs:voice/boy/slime"
+    ]
+  },
+  "voice.boy.slow": {
+    "sounds": [
+      "mobs:voice/boy/slow"
+    ]
+  },
+  "voice.boy.small": {
+    "sounds": [
+      "mobs:voice/boy/small"
+    ]
+  },
+  "voice.boy.sniffer": {
+    "sounds": [
+      "mobs:voice/boy/sniffer"
+    ]
+  },
+  "voice.boy.so": {
+    "sounds": [
+      "mobs:voice/boy/so"
+    ]
+  },
+  "voice.boy.soil": {
+    "sounds": [
+      "mobs:voice/boy/soil"
+    ]
+  },
+  "voice.boy.some": {
+    "sounds": [
+      "mobs:voice/boy/some"
+    ]
+  },
+  "voice.boy.someone": {
+    "sounds": [
+      "mobs:voice/boy/someone"
+    ]
+  },
+  "voice.boy.soon": {
+    "sounds": [
+      "mobs:voice/boy/soon"
+    ]
+  },
+  "voice.boy.sorry": {
+    "sounds": [
+      "mobs:voice/boy/sorry"
+    ]
+  },
+  "voice.boy.soul": {
+    "sounds": [
+      "mobs:voice/boy/soul"
+    ]
+  },
+  "voice.boy.sound": {
+    "sounds": [
+      "mobs:voice/boy/sound"
+    ]
+  },
+  "voice.boy.speak": {
+    "sounds": [
+      "mobs:voice/boy/speak"
+    ]
+  },
+  "voice.boy.spear": {
+    "sounds": [
+      "mobs:voice/boy/spear"
+    ]
+  },
+  "voice.boy.spider": {
+    "sounds": [
+      "mobs:voice/boy/spider"
+    ]
+  },
+  "voice.boy.spike": {
+    "sounds": [
+      "mobs:voice/boy/spike"
+    ]
+  },
+  "voice.boy.spikes": {
+    "sounds": [
+      "mobs:voice/boy/spikes"
+    ]
+  },
+  "voice.boy.squog": {
+    "sounds": [
+      "mobs:voice/boy/squog"
+    ]
+  },
+  "voice.boy.staff": {
+    "sounds": [
+      "mobs:voice/boy/staff"
+    ]
+  },
+  "voice.boy.star": {
+    "sounds": [
+      "mobs:voice/boy/star"
+    ]
+  },
+  "voice.boy.stars": {
+    "sounds": [
+      "mobs:voice/boy/stars"
+    ]
+  },
+  "voice.boy.start": {
+    "sounds": [
+      "mobs:voice/boy/start"
+    ]
+  },
+  "voice.boy.started": {
+    "sounds": [
+      "mobs:voice/boy/started"
+    ]
+  },
+  "voice.boy.stay": {
+    "sounds": [
+      "mobs:voice/boy/stay"
+    ]
+  },
+  "voice.boy.stone": {
+    "sounds": [
+      "mobs:voice/boy/stone"
+    ]
+  },
+  "voice.boy.stop": {
+    "sounds": [
+      "mobs:voice/boy/stop"
+    ]
+  },
+  "voice.boy.stray": {
+    "sounds": [
+      "mobs:voice/boy/stray"
+    ]
+  },
+  "voice.boy.strong": {
+    "sounds": [
+      "mobs:voice/boy/strong"
+    ]
+  },
+  "voice.boy.sulter": {
+    "sounds": [
+      "mobs:voice/boy/sulter"
+    ]
+  },
+  "voice.boy.summoner": {
+    "sounds": [
+      "mobs:voice/boy/summoner"
+    ]
+  },
+  "voice.boy.swim": {
+    "sounds": [
+      "mobs:voice/boy/swim"
+    ]
+  },
+  "voice.boy.sword": {
+    "sounds": [
+      "mobs:voice/boy/sword"
+    ]
+  },
+  "voice.boy.take": {
+    "sounds": [
+      "mobs:voice/boy/take"
+    ]
+  },
+  "voice.boy.talk": {
+    "sounds": [
+      "mobs:voice/boy/talk"
+    ]
+  },
+  "voice.boy.team": {
+    "sounds": [
+      "mobs:voice/boy/team"
+    ]
+  },
+  "voice.boy.tell": {
+    "sounds": [
+      "mobs:voice/boy/tell"
+    ]
+  },
+  "voice.boy.template": {
+    "sounds": [
+      "mobs:voice/boy/template"
+    ]
+  },
+  "voice.boy.ten": {
+    "sounds": [
+      "mobs:voice/boy/ten"
+    ]
+  },
+  "voice.boy.tentacle": {
+    "sounds": [
+      "mobs:voice/boy/tentacle"
+    ]
+  },
+  "voice.boy.thank": {
+    "sounds": [
+      "mobs:voice/boy/thank"
+    ]
+  },
+  "voice.boy.thanks": {
+    "sounds": [
+      "mobs:voice/boy/thanks"
+    ]
+  },
+  "voice.boy.that": {
+    "sounds": [
+      "mobs:voice/boy/that"
+    ]
+  },
+  "voice.boy.thats": {
+    "sounds": [
+      "mobs:voice/boy/thats"
+    ]
+  },
+  "voice.boy.the": {
+    "sounds": [
+      "mobs:voice/boy/the"
+    ]
+  },
+  "voice.boy.them": {
+    "sounds": [
+      "mobs:voice/boy/them"
+    ]
+  },
+  "voice.boy.then": {
+    "sounds": [
+      "mobs:voice/boy/then"
+    ]
+  },
+  "voice.boy.there": {
+    "sounds": [
+      "mobs:voice/boy/there"
+    ]
+  },
+  "voice.boy.these": {
+    "sounds": [
+      "mobs:voice/boy/these"
+    ]
+  },
+  "voice.boy.they": {
+    "sounds": [
+      "mobs:voice/boy/they"
+    ]
+  },
+  "voice.boy.think": {
+    "sounds": [
+      "mobs:voice/boy/think"
+    ]
+  },
+  "voice.boy.this": {
+    "sounds": [
+      "mobs:voice/boy/this"
+    ]
+  },
+  "voice.boy.those": {
+    "sounds": [
+      "mobs:voice/boy/those"
+    ]
+  },
+  "voice.boy.three": {
+    "sounds": [
+      "mobs:voice/boy/three"
+    ]
+  },
+  "voice.boy.throwing": {
+    "sounds": [
+      "mobs:voice/boy/throwing"
+    ]
+  },
+  "voice.boy.time": {
+    "sounds": [
+      "mobs:voice/boy/time"
+    ]
+  },
+  "voice.boy.tired": {
+    "sounds": [
+      "mobs:voice/boy/tired"
+    ]
+  },
+  "voice.boy.to": {
+    "sounds": [
+      "mobs:voice/boy/to"
+    ]
+  },
+  "voice.boy.today": {
+    "sounds": [
+      "mobs:voice/boy/today"
+    ]
+  },
+  "voice.boy.tomorrow": {
+    "sounds": [
+      "mobs:voice/boy/tomorrow"
+    ]
+  },
+  "voice.boy.too": {
+    "sounds": [
+      "mobs:voice/boy/too"
+    ]
+  },
+  "voice.boy.tooth": {
+    "sounds": [
+      "mobs:voice/boy/tooth"
+    ]
+  },
+  "voice.boy.totem": {
+    "sounds": [
+      "mobs:voice/boy/totem"
+    ]
+  },
+  "voice.boy.trap": {
+    "sounds": [
+      "mobs:voice/boy/trap"
+    ]
+  },
+  "voice.boy.tropical": {
+    "sounds": [
+      "mobs:voice/boy/tropical"
+    ]
+  },
+  "voice.boy.tuff": {
+    "sounds": [
+      "mobs:voice/boy/tuff"
+    ]
+  },
+  "voice.boy.twisted": {
+    "sounds": [
+      "mobs:voice/boy/twisted"
+    ]
+  },
+  "voice.boy.two": {
+    "sounds": [
+      "mobs:voice/boy/two"
+    ]
+  },
+  "voice.boy.under": {
+    "sounds": [
+      "mobs:voice/boy/under"
+    ]
+  },
+  "voice.boy.up": {
+    "sounds": [
+      "mobs:voice/boy/up"
+    ]
+  },
+  "voice.boy.upgrade": {
+    "sounds": [
+      "mobs:voice/boy/upgrade"
+    ]
+  },
+  "voice.boy.urchin": {
+    "sounds": [
+      "mobs:voice/boy/urchin"
+    ]
+  },
+  "voice.boy.us": {
+    "sounds": [
+      "mobs:voice/boy/us"
+    ]
+  },
+  "voice.boy.use": {
+    "sounds": [
+      "mobs:voice/boy/use"
+    ]
+  },
+  "voice.boy.very": {
+    "sounds": [
+      "mobs:voice/boy/very"
+    ]
+  },
+  "voice.boy.village": {
+    "sounds": [
+      "mobs:voice/boy/village"
+    ]
+  },
+  "voice.boy.villager": {
+    "sounds": [
+      "mobs:voice/boy/villager"
+    ]
+  },
+  "voice.boy.voice": {
+    "sounds": [
+      "mobs:voice/boy/voice"
+    ]
+  },
+  "voice.boy.wait": {
+    "sounds": [
+      "mobs:voice/boy/wait"
+    ]
+  },
+  "voice.boy.wake": {
+    "sounds": [
+      "mobs:voice/boy/wake"
+    ]
+  },
+  "voice.boy.walk": {
+    "sounds": [
+      "mobs:voice/boy/walk"
+    ]
+  },
+  "voice.boy.want": {
+    "sounds": [
+      "mobs:voice/boy/want"
+    ]
+  },
+  "voice.boy.warning": {
+    "sounds": [
+      "mobs:voice/boy/warning"
+    ]
+  },
+  "voice.boy.warped": {
+    "sounds": [
+      "mobs:voice/boy/warped"
+    ]
+  },
+  "voice.boy.warrior": {
+    "sounds": [
+      "mobs:voice/boy/warrior"
+    ]
+  },
+  "voice.boy.was": {
+    "sounds": [
+      "mobs:voice/boy/was"
+    ]
+  },
+  "voice.boy.watch": {
+    "sounds": [
+      "mobs:voice/boy/watch"
+    ]
+  },
+  "voice.boy.water": {
+    "sounds": [
+      "mobs:voice/boy/water"
+    ]
+  },
+  "voice.boy.we": {
+    "sounds": [
+      "mobs:voice/boy/we"
+    ]
+  },
+  "voice.boy.weak": {
+    "sounds": [
+      "mobs:voice/boy/weak"
+    ]
+  },
+  "voice.boy.welcome": {
+    "sounds": [
+      "mobs:voice/boy/welcome"
+    ]
+  },
+  "voice.boy.went": {
+    "sounds": [
+      "mobs:voice/boy/went"
+    ]
+  },
+  "voice.boy.what": {
+    "sounds": [
+      "mobs:voice/boy/what"
+    ]
+  },
+  "voice.boy.whats": {
+    "sounds": [
+      "mobs:voice/boy/whats"
+    ]
+  },
+  "voice.boy.when": {
+    "sounds": [
+      "mobs:voice/boy/when"
+    ]
+  },
+  "voice.boy.where": {
+    "sounds": [
+      "mobs:voice/boy/where"
+    ]
+  },
+  "voice.boy.which": {
+    "sounds": [
+      "mobs:voice/boy/which"
+    ]
+  },
+  "voice.boy.who": {
+    "sounds": [
+      "mobs:voice/boy/who"
+    ]
+  },
+  "voice.boy.whoa": {
+    "sounds": [
+      "mobs:voice/boy/whoa"
+    ]
+  },
+  "voice.boy.why": {
+    "sounds": [
+      "mobs:voice/boy/why"
+    ]
+  },
+  "voice.boy.wicked": {
+    "sounds": [
+      "mobs:voice/boy/wicked"
+    ]
+  },
+  "voice.boy.wielder": {
+    "sounds": [
+      "mobs:voice/boy/wielder"
+    ]
+  },
+  "voice.boy.will": {
+    "sounds": [
+      "mobs:voice/boy/will"
+    ]
+  },
+  "voice.boy.win": {
+    "sounds": [
+      "mobs:voice/boy/win"
+    ]
+  },
+  "voice.boy.with": {
+    "sounds": [
+      "mobs:voice/boy/with"
+    ]
+  },
+  "voice.boy.wont": {
+    "sounds": [
+      "mobs:voice/boy/wont"
+    ]
+  },
+  "voice.boy.world": {
+    "sounds": [
+      "mobs:voice/boy/world"
+    ]
+  },
+  "voice.boy.would": {
+    "sounds": [
+      "mobs:voice/boy/would"
+    ]
+  },
+  "voice.boy.wow": {
+    "sounds": [
+      "mobs:voice/boy/wow"
+    ]
+  },
+  "voice.boy.yay": {
+    "sounds": [
+      "mobs:voice/boy/yay"
+    ]
+  },
+  "voice.boy.yellow": {
+    "sounds": [
+      "mobs:voice/boy/yellow"
+    ]
+  },
+  "voice.boy.yes": {
+    "sounds": [
+      "mobs:voice/boy/yes"
+    ]
+  },
+  "voice.boy.you": {
+    "sounds": [
+      "mobs:voice/boy/you"
+    ]
+  },
+  "voice.boy.your": {
+    "sounds": [
+      "mobs:voice/boy/your"
+    ]
+  },
+  "voice.boy.zombie": {
+    "sounds": [
+      "mobs:voice/boy/zombie"
+    ]
+  },
+  "voice.girl.a": {
+    "sounds": [
+      "mobs:voice/girl/a"
+    ]
+  },
+  "voice.girl.abyslite": {
+    "sounds": [
+      "mobs:voice/girl/abyslite"
+    ]
+  },
+  "voice.girl.after": {
+    "sounds": [
+      "mobs:voice/girl/after"
+    ]
+  },
+  "voice.girl.again": {
+    "sounds": [
+      "mobs:voice/girl/again"
+    ]
+  },
+  "voice.girl.all": {
+    "sounds": [
+      "mobs:voice/girl/all"
+    ]
+  },
+  "voice.girl.also": {
+    "sounds": [
+      "mobs:voice/girl/also"
+    ]
+  },
+  "voice.girl.always": {
+    "sounds": [
+      "mobs:voice/girl/always"
+    ]
+  },
+  "voice.girl.amazing": {
+    "sounds": [
+      "mobs:voice/girl/amazing"
+    ]
+  },
+  "voice.girl.an": {
+    "sounds": [
+      "mobs:voice/girl/an"
+    ]
+  },
+  "voice.girl.ancient": {
+    "sounds": [
+      "mobs:voice/girl/ancient"
+    ]
+  },
+  "voice.girl.and": {
+    "sounds": [
+      "mobs:voice/girl/and"
+    ]
+  },
+  "voice.girl.anemone": {
+    "sounds": [
+      "mobs:voice/girl/anemone"
+    ]
+  },
+  "voice.girl.angry": {
+    "sounds": [
+      "mobs:voice/girl/angry"
+    ]
+  },
+  "voice.girl.arch": {
+    "sounds": [
+      "mobs:voice/girl/arch"
+    ]
+  },
+  "voice.girl.archer": {
+    "sounds": [
+      "mobs:voice/girl/archer"
+    ]
+  },
+  "voice.girl.archevoker": {
+    "sounds": [
+      "mobs:voice/girl/archevoker"
+    ]
+  },
+  "voice.girl.arcnoze": {
+    "sounds": [
+      "mobs:voice/girl/arcnoze"
+    ]
+  },
+  "voice.girl.are": {
+    "sounds": [
+      "mobs:voice/girl/are"
+    ]
+  },
+  "voice.girl.armor": {
+    "sounds": [
+      "mobs:voice/girl/armor"
+    ]
+  },
+  "voice.girl.arrow": {
+    "sounds": [
+      "mobs:voice/girl/arrow"
+    ]
+  },
+  "voice.girl.at": {
+    "sounds": [
+      "mobs:voice/girl/at"
+    ]
+  },
+  "voice.girl.awesome": {
+    "sounds": [
+      "mobs:voice/girl/awesome"
+    ]
+  },
+  "voice.girl.axe": {
+    "sounds": [
+      "mobs:voice/girl/axe"
+    ]
+  },
+  "voice.girl.back": {
+    "sounds": [
+      "mobs:voice/girl/back"
+    ]
+  },
+  "voice.girl.bad": {
+    "sounds": [
+      "mobs:voice/girl/bad"
+    ]
+  },
+  "voice.girl.banana": {
+    "sounds": [
+      "mobs:voice/girl/banana"
+    ]
+  },
+  "voice.girl.basalt": {
+    "sounds": [
+      "mobs:voice/girl/basalt"
+    ]
+  },
+  "voice.girl.base": {
+    "sounds": [
+      "mobs:voice/girl/base"
+    ]
+  },
+  "voice.girl.be": {
+    "sounds": [
+      "mobs:voice/girl/be"
+    ]
+  },
+  "voice.girl.bear": {
+    "sounds": [
+      "mobs:voice/girl/bear"
+    ]
+  },
+  "voice.girl.before": {
+    "sounds": [
+      "mobs:voice/girl/before"
+    ]
+  },
+  "voice.girl.berry": {
+    "sounds": [
+      "mobs:voice/girl/berry"
+    ]
+  },
+  "voice.girl.best": {
+    "sounds": [
+      "mobs:voice/girl/best"
+    ]
+  },
+  "voice.girl.beware": {
+    "sounds": [
+      "mobs:voice/girl/beware"
+    ]
+  },
+  "voice.girl.big": {
+    "sounds": [
+      "mobs:voice/girl/big"
+    ]
+  },
+  "voice.girl.birthday": {
+    "sounds": [
+      "mobs:voice/girl/birthday"
+    ]
+  },
+  "voice.girl.blob": {
+    "sounds": [
+      "mobs:voice/girl/blob"
+    ]
+  },
+  "voice.girl.blub": {
+    "sounds": [
+      "mobs:voice/girl/blub"
+    ]
+  },
+  "voice.girl.blubby": {
+    "sounds": [
+      "mobs:voice/girl/blubby"
+    ]
+  },
+  "voice.girl.blue": {
+    "sounds": [
+      "mobs:voice/girl/blue"
+    ]
+  },
+  "voice.girl.boom": {
+    "sounds": [
+      "mobs:voice/girl/boom"
+    ]
+  },
+  "voice.girl.boss": {
+    "sounds": [
+      "mobs:voice/girl/boss"
+    ]
+  },
+  "voice.girl.bow": {
+    "sounds": [
+      "mobs:voice/girl/bow"
+    ]
+  },
+  "voice.girl.brave": {
+    "sounds": [
+      "mobs:voice/girl/brave"
+    ]
+  },
+  "voice.girl.bug": {
+    "sounds": [
+      "mobs:voice/girl/bug"
+    ]
+  },
+  "voice.girl.build": {
+    "sounds": [
+      "mobs:voice/girl/build"
+    ]
+  },
+  "voice.girl.burned": {
+    "sounds": [
+      "mobs:voice/girl/burned"
+    ]
+  },
+  "voice.girl.burner": {
+    "sounds": [
+      "mobs:voice/girl/burner"
+    ]
+  },
+  "voice.girl.busy": {
+    "sounds": [
+      "mobs:voice/girl/busy"
+    ]
+  },
+  "voice.girl.but": {
+    "sounds": [
+      "mobs:voice/girl/but"
+    ]
+  },
+  "voice.girl.by": {
+    "sounds": [
+      "mobs:voice/girl/by"
+    ]
+  },
+  "voice.girl.bye": {
+    "sounds": [
+      "mobs:voice/girl/bye"
+    ]
+  },
+  "voice.girl.callings": {
+    "sounds": [
+      "mobs:voice/girl/callings"
+    ]
+  },
+  "voice.girl.came": {
+    "sounds": [
+      "mobs:voice/girl/came"
+    ]
+  },
+  "voice.girl.can": {
+    "sounds": [
+      "mobs:voice/girl/can"
+    ]
+  },
+  "voice.girl.cant": {
+    "sounds": [
+      "mobs:voice/girl/cant"
+    ]
+  },
+  "voice.girl.captain": {
+    "sounds": [
+      "mobs:voice/girl/captain"
+    ]
+  },
+  "voice.girl.careful": {
+    "sounds": [
+      "mobs:voice/girl/careful"
+    ]
+  },
+  "voice.girl.catalyst": {
+    "sounds": [
+      "mobs:voice/girl/catalyst"
+    ]
+  },
+  "voice.girl.cave": {
+    "sounds": [
+      "mobs:voice/girl/cave"
+    ]
+  },
+  "voice.girl.charged": {
+    "sounds": [
+      "mobs:voice/girl/charged"
+    ]
+  },
+  "voice.girl.chest": {
+    "sounds": [
+      "mobs:voice/girl/chest"
+    ]
+  },
+  "voice.girl.cinnabar": {
+    "sounds": [
+      "mobs:voice/girl/cinnabar"
+    ]
+  },
+  "voice.girl.claw": {
+    "sounds": [
+      "mobs:voice/girl/claw"
+    ]
+  },
+  "voice.girl.close": {
+    "sounds": [
+      "mobs:voice/girl/close"
+    ]
+  },
+  "voice.girl.coconut": {
+    "sounds": [
+      "mobs:voice/girl/coconut"
+    ]
+  },
+  "voice.girl.cold": {
+    "sounds": [
+      "mobs:voice/girl/cold"
+    ]
+  },
+  "voice.girl.come": {
+    "sounds": [
+      "mobs:voice/girl/come"
+    ]
+  },
+  "voice.girl.cooked": {
+    "sounds": [
+      "mobs:voice/girl/cooked"
+    ]
+  },
+  "voice.girl.cool": {
+    "sounds": [
+      "mobs:voice/girl/cool"
+    ]
+  },
+  "voice.girl.could": {
+    "sounds": [
+      "mobs:voice/girl/could"
+    ]
+  },
+  "voice.girl.crab": {
+    "sounds": [
+      "mobs:voice/girl/crab"
+    ]
+  },
+  "voice.girl.crawler": {
+    "sounds": [
+      "mobs:voice/girl/crawler"
+    ]
+  },
+  "voice.girl.creeper": {
+    "sounds": [
+      "mobs:voice/girl/creeper"
+    ]
+  },
+  "voice.girl.crocofang": {
+    "sounds": [
+      "mobs:voice/girl/crocofang"
+    ]
+  },
+  "voice.girl.crown": {
+    "sounds": [
+      "mobs:voice/girl/crown"
+    ]
+  },
+  "voice.girl.crystallized": {
+    "sounds": [
+      "mobs:voice/girl/crystallized"
+    ]
+  },
+  "voice.girl.cube": {
+    "sounds": [
+      "mobs:voice/girl/cube"
+    ]
+  },
+  "voice.girl.cutlass": {
+    "sounds": [
+      "mobs:voice/girl/cutlass"
+    ]
+  },
+  "voice.girl.cyclopethic": {
+    "sounds": [
+      "mobs:voice/girl/cyclopethic"
+    ]
+  },
+  "voice.girl.danger": {
+    "sounds": [
+      "mobs:voice/girl/danger"
+    ]
+  },
+  "voice.girl.day": {
+    "sounds": [
+      "mobs:voice/girl/day"
+    ]
+  },
+  "voice.girl.diamond": {
+    "sounds": [
+      "mobs:voice/girl/diamond"
+    ]
+  },
+  "voice.girl.did": {
+    "sounds": [
+      "mobs:voice/girl/did"
+    ]
+  },
+  "voice.girl.different": {
+    "sounds": [
+      "mobs:voice/girl/different"
+    ]
+  },
+  "voice.girl.dig": {
+    "sounds": [
+      "mobs:voice/girl/dig"
+    ]
+  },
+  "voice.girl.dip": {
+    "sounds": [
+      "mobs:voice/girl/dip"
+    ]
+  },
+  "voice.girl.do": {
+    "sounds": [
+      "mobs:voice/girl/do"
+    ]
+  },
+  "voice.girl.does": {
+    "sounds": [
+      "mobs:voice/girl/does"
+    ]
+  },
+  "voice.girl.dominance": {
+    "sounds": [
+      "mobs:voice/girl/dominance"
+    ]
+  },
+  "voice.girl.dont": {
+    "sounds": [
+      "mobs:voice/girl/dont"
+    ]
+  },
+  "voice.girl.down": {
+    "sounds": [
+      "mobs:voice/girl/down"
+    ]
+  },
+  "voice.girl.dragon": {
+    "sounds": [
+      "mobs:voice/girl/dragon"
+    ]
+  },
+  "voice.girl.drink": {
+    "sounds": [
+      "mobs:voice/girl/drink"
+    ]
+  },
+  "voice.girl.drowned": {
+    "sounds": [
+      "mobs:voice/girl/drowned"
+    ]
+  },
+  "voice.girl.duck": {
+    "sounds": [
+      "mobs:voice/girl/duck"
+    ]
+  },
+  "voice.girl.eat": {
+    "sounds": [
+      "mobs:voice/girl/eat"
+    ]
+  },
+  "voice.girl.eatherite": {
+    "sounds": [
+      "mobs:voice/girl/eatherite"
+    ]
+  },
+  "voice.girl.echo": {
+    "sounds": [
+      "mobs:voice/girl/echo"
+    ]
+  },
+  "voice.girl.elder": {
+    "sounds": [
+      "mobs:voice/girl/elder"
+    ]
+  },
+  "voice.girl.enchanter": {
+    "sounds": [
+      "mobs:voice/girl/enchanter"
+    ]
+  },
+  "voice.girl.end": {
+    "sounds": [
+      "mobs:voice/girl/end"
+    ]
+  },
+  "voice.girl.ender": {
+    "sounds": [
+      "mobs:voice/girl/ender"
+    ]
+  },
+  "voice.girl.endergraw": {
+    "sounds": [
+      "mobs:voice/girl/endergraw"
+    ]
+  },
+  "voice.girl.enderman": {
+    "sounds": [
+      "mobs:voice/girl/enderman"
+    ]
+  },
+  "voice.girl.endersent": {
+    "sounds": [
+      "mobs:voice/girl/endersent"
+    ]
+  },
+  "voice.girl.everyone": {
+    "sounds": [
+      "mobs:voice/girl/everyone"
+    ]
+  },
+  "voice.girl.fast": {
+    "sounds": [
+      "mobs:voice/girl/fast"
+    ]
+  },
+  "voice.girl.feel": {
+    "sounds": [
+      "mobs:voice/girl/feel"
+    ]
+  },
+  "voice.girl.fertilized": {
+    "sounds": [
+      "mobs:voice/girl/fertilized"
+    ]
+  },
+  "voice.girl.fight": {
+    "sounds": [
+      "mobs:voice/girl/fight"
+    ]
+  },
+  "voice.girl.find": {
+    "sounds": [
+      "mobs:voice/girl/find"
+    ]
+  },
+  "voice.girl.fire": {
+    "sounds": [
+      "mobs:voice/girl/fire"
+    ]
+  },
+  "voice.girl.first": {
+    "sounds": [
+      "mobs:voice/girl/first"
+    ]
+  },
+  "voice.girl.fish": {
+    "sounds": [
+      "mobs:voice/girl/fish"
+    ]
+  },
+  "voice.girl.five": {
+    "sounds": [
+      "mobs:voice/girl/five"
+    ]
+  },
+  "voice.girl.fly": {
+    "sounds": [
+      "mobs:voice/girl/fly"
+    ]
+  },
+  "voice.girl.follow": {
+    "sounds": [
+      "mobs:voice/girl/follow"
+    ]
+  },
+  "voice.girl.for": {
+    "sounds": [
+      "mobs:voice/girl/for"
+    ]
+  },
+  "voice.girl.found": {
+    "sounds": [
+      "mobs:voice/girl/found"
+    ]
+  },
+  "voice.girl.four": {
+    "sounds": [
+      "mobs:voice/girl/four"
+    ]
+  },
+  "voice.girl.friend": {
+    "sounds": [
+      "mobs:voice/girl/friend"
+    ]
+  },
+  "voice.girl.friends": {
+    "sounds": [
+      "mobs:voice/girl/friends"
+    ]
+  },
+  "voice.girl.frilled": {
+    "sounds": [
+      "mobs:voice/girl/frilled"
+    ]
+  },
+  "voice.girl.from": {
+    "sounds": [
+      "mobs:voice/girl/from"
+    ]
+  },
+  "voice.girl.funny": {
+    "sounds": [
+      "mobs:voice/girl/funny"
+    ]
+  },
+  "voice.girl.game": {
+    "sounds": [
+      "mobs:voice/girl/game"
+    ]
+  },
+  "voice.girl.geode": {
+    "sounds": [
+      "mobs:voice/girl/geode"
+    ]
+  },
+  "voice.girl.geomancer": {
+    "sounds": [
+      "mobs:voice/girl/geomancer"
+    ]
+  },
+  "voice.girl.get": {
+    "sounds": [
+      "mobs:voice/girl/get"
+    ]
+  },
+  "voice.girl.give": {
+    "sounds": [
+      "mobs:voice/girl/give"
+    ]
+  },
+  "voice.girl.glow": {
+    "sounds": [
+      "mobs:voice/girl/glow"
+    ]
+  },
+  "voice.girl.go": {
+    "sounds": [
+      "mobs:voice/girl/go"
+    ]
+  },
+  "voice.girl.goblin": {
+    "sounds": [
+      "mobs:voice/girl/goblin"
+    ]
+  },
+  "voice.girl.going": {
+    "sounds": [
+      "mobs:voice/girl/going"
+    ]
+  },
+  "voice.girl.golem": {
+    "sounds": [
+      "mobs:voice/girl/golem"
+    ]
+  },
+  "voice.girl.good": {
+    "sounds": [
+      "mobs:voice/girl/good"
+    ]
+  },
+  "voice.girl.goodbye": {
+    "sounds": [
+      "mobs:voice/girl/goodbye"
+    ]
+  },
+  "voice.girl.got": {
+    "sounds": [
+      "mobs:voice/girl/got"
+    ]
+  },
+  "voice.girl.great": {
+    "sounds": [
+      "mobs:voice/girl/great"
+    ]
+  },
+  "voice.girl.green": {
+    "sounds": [
+      "mobs:voice/girl/green"
+    ]
+  },
+  "voice.girl.had": {
+    "sounds": [
+      "mobs:voice/girl/had"
+    ]
+  },
+  "voice.girl.halibut": {
+    "sounds": [
+      "mobs:voice/girl/halibut"
+    ]
+  },
+  "voice.girl.happy": {
+    "sounds": [
+      "mobs:voice/girl/happy"
+    ]
+  },
+  "voice.girl.harmonizer": {
+    "sounds": [
+      "mobs:voice/girl/harmonizer"
+    ]
+  },
+  "voice.girl.has": {
+    "sounds": [
+      "mobs:voice/girl/has"
+    ]
+  },
+  "voice.girl.have": {
+    "sounds": [
+      "mobs:voice/girl/have"
+    ]
+  },
+  "voice.girl.he": {
+    "sounds": [
+      "mobs:voice/girl/he"
+    ]
+  },
+  "voice.girl.hear": {
+    "sounds": [
+      "mobs:voice/girl/hear"
+    ]
+  },
+  "voice.girl.heart": {
+    "sounds": [
+      "mobs:voice/girl/heart"
+    ]
+  },
+  "voice.girl.hearts": {
+    "sounds": [
+      "mobs:voice/girl/hearts"
+    ]
+  },
+  "voice.girl.hello": {
+    "sounds": [
+      "mobs:voice/girl/hello"
+    ]
+  },
+  "voice.girl.helmet": {
+    "sounds": [
+      "mobs:voice/girl/helmet"
+    ]
+  },
+  "voice.girl.help": {
+    "sounds": [
+      "mobs:voice/girl/help"
+    ]
+  },
+  "voice.girl.her": {
+    "sounds": [
+      "mobs:voice/girl/her"
+    ]
+  },
+  "voice.girl.here": {
+    "sounds": [
+      "mobs:voice/girl/here"
+    ]
+  },
+  "voice.girl.hey": {
+    "sounds": [
+      "mobs:voice/girl/hey"
+    ]
+  },
+  "voice.girl.hi": {
+    "sounds": [
+      "mobs:voice/girl/hi"
+    ]
+  },
+  "voice.girl.hide": {
+    "sounds": [
+      "mobs:voice/girl/hide"
+    ]
+  },
+  "voice.girl.his": {
+    "sounds": [
+      "mobs:voice/girl/his"
+    ]
+  },
+  "voice.girl.home": {
+    "sounds": [
+      "mobs:voice/girl/home"
+    ]
+  },
+  "voice.girl.hopper": {
+    "sounds": [
+      "mobs:voice/girl/hopper"
+    ]
+  },
+  "voice.girl.hopping": {
+    "sounds": [
+      "mobs:voice/girl/hopping"
+    ]
+  },
+  "voice.girl.hot": {
+    "sounds": [
+      "mobs:voice/girl/hot"
+    ]
+  },
+  "voice.girl.house": {
+    "sounds": [
+      "mobs:voice/girl/house"
+    ]
+  },
+  "voice.girl.how": {
+    "sounds": [
+      "mobs:voice/girl/how"
+    ]
+  },
+  "voice.girl.hungry": {
+    "sounds": [
+      "mobs:voice/girl/hungry"
+    ]
+  },
+  "voice.girl.hunter": {
+    "sounds": [
+      "mobs:voice/girl/hunter"
+    ]
+  },
+  "voice.girl.hurry": {
+    "sounds": [
+      "mobs:voice/girl/hurry"
+    ]
+  },
+  "voice.girl.husk": {
+    "sounds": [
+      "mobs:voice/girl/husk"
+    ]
+  },
+  "voice.girl.i": {
+    "sounds": [
+      "mobs:voice/girl/i"
+    ]
+  },
+  "voice.girl.iceologer": {
+    "sounds": [
+      "mobs:voice/girl/iceologer"
+    ]
+  },
+  "voice.girl.if": {
+    "sounds": [
+      "mobs:voice/girl/if"
+    ]
+  },
+  "voice.girl.ill": {
+    "sounds": [
+      "mobs:voice/girl/ill"
+    ]
+  },
+  "voice.girl.illadator": {
+    "sounds": [
+      "mobs:voice/girl/illadator"
+    ]
+  },
+  "voice.girl.illager": {
+    "sounds": [
+      "mobs:voice/girl/illager"
+    ]
+  },
+  "voice.girl.illusioner": {
+    "sounds": [
+      "mobs:voice/girl/illusioner"
+    ]
+  },
+  "voice.girl.im": {
+    "sounds": [
+      "mobs:voice/girl/im"
+    ]
+  },
+  "voice.girl.in": {
+    "sounds": [
+      "mobs:voice/girl/in"
+    ]
+  },
+  "voice.girl.infernoillager": {
+    "sounds": [
+      "mobs:voice/girl/infernoillager"
+    ]
+  },
+  "voice.girl.invader": {
+    "sounds": [
+      "mobs:voice/girl/invader"
+    ]
+  },
+  "voice.girl.is": {
+    "sounds": [
+      "mobs:voice/girl/is"
+    ]
+  },
+  "voice.girl.it": {
+    "sounds": [
+      "mobs:voice/girl/it"
+    ]
+  },
+  "voice.girl.its": {
+    "sounds": [
+      "mobs:voice/girl/its"
+    ]
+  },
+  "voice.girl.ive": {
+    "sounds": [
+      "mobs:voice/girl/ive"
+    ]
+  },
+  "voice.girl.jello": {
+    "sounds": [
+      "mobs:voice/girl/jello"
+    ]
+  },
+  "voice.girl.jellyfish": {
+    "sounds": [
+      "mobs:voice/girl/jellyfish"
+    ]
+  },
+  "voice.girl.jump": {
+    "sounds": [
+      "mobs:voice/girl/jump"
+    ]
+  },
+  "voice.girl.junk": {
+    "sounds": [
+      "mobs:voice/girl/junk"
+    ]
+  },
+  "voice.girl.just": {
+    "sounds": [
+      "mobs:voice/girl/just"
+    ]
+  },
+  "voice.girl.king": {
+    "sounds": [
+      "mobs:voice/girl/king"
+    ]
+  },
+  "voice.girl.knife": {
+    "sounds": [
+      "mobs:voice/girl/knife"
+    ]
+  },
+  "voice.girl.know": {
+    "sounds": [
+      "mobs:voice/girl/know"
+    ]
+  },
+  "voice.girl.lapis": {
+    "sounds": [
+      "mobs:voice/girl/lapis"
+    ]
+  },
+  "voice.girl.last": {
+    "sounds": [
+      "mobs:voice/girl/last"
+    ]
+  },
+  "voice.girl.later": {
+    "sounds": [
+      "mobs:voice/girl/later"
+    ]
+  },
+  "voice.girl.lava": {
+    "sounds": [
+      "mobs:voice/girl/lava"
+    ]
+  },
+  "voice.girl.left": {
+    "sounds": [
+      "mobs:voice/girl/left"
+    ]
+  },
+  "voice.girl.let": {
+    "sounds": [
+      "mobs:voice/girl/let"
+    ]
+  },
+  "voice.girl.lets": {
+    "sounds": [
+      "mobs:voice/girl/lets"
+    ]
+  },
+  "voice.girl.level": {
+    "sounds": [
+      "mobs:voice/girl/level"
+    ]
+  },
+  "voice.girl.life": {
+    "sounds": [
+      "mobs:voice/girl/life"
+    ]
+  },
+  "voice.girl.like": {
+    "sounds": [
+      "mobs:voice/girl/like"
+    ]
+  },
+  "voice.girl.listen": {
+    "sounds": [
+      "mobs:voice/girl/listen"
+    ]
+  },
+  "voice.girl.little": {
+    "sounds": [
+      "mobs:voice/girl/little"
+    ]
+  },
+  "voice.girl.long": {
+    "sounds": [
+      "mobs:voice/girl/long"
+    ]
+  },
+  "voice.girl.look": {
+    "sounds": [
+      "mobs:voice/girl/look"
+    ]
+  },
+  "voice.girl.love": {
+    "sounds": [
+      "mobs:voice/girl/love"
+    ]
+  },
+  "voice.girl.lucky": {
+    "sounds": [
+      "mobs:voice/girl/lucky"
+    ]
+  },
+  "voice.girl.made": {
+    "sounds": [
+      "mobs:voice/girl/made"
+    ]
+  },
+  "voice.girl.magger": {
+    "sounds": [
+      "mobs:voice/girl/magger"
+    ]
+  },
+  "voice.girl.make": {
+    "sounds": [
+      "mobs:voice/girl/make"
+    ]
+  },
+  "voice.girl.mallard": {
+    "sounds": [
+      "mobs:voice/girl/mallard"
+    ]
+  },
+  "voice.girl.manier": {
+    "sounds": [
+      "mobs:voice/girl/manier"
+    ]
+  },
+  "voice.girl.many": {
+    "sounds": [
+      "mobs:voice/girl/many"
+    ]
+  },
+  "voice.girl.marble": {
+    "sounds": [
+      "mobs:voice/girl/marble"
+    ]
+  },
+  "voice.girl.me": {
+    "sounds": [
+      "mobs:voice/girl/me"
+    ]
+  },
+  "voice.girl.membrane": {
+    "sounds": [
+      "mobs:voice/girl/membrane"
+    ]
+  },
+  "voice.girl.mine": {
+    "sounds": [
+      "mobs:voice/girl/mine"
+    ]
+  },
+  "voice.girl.miner": {
+    "sounds": [
+      "mobs:voice/girl/miner"
+    ]
+  },
+  "voice.girl.mob": {
+    "sounds": [
+      "mobs:voice/girl/mob"
+    ]
+  },
+  "voice.girl.mobs": {
+    "sounds": [
+      "mobs:voice/girl/mobs"
+    ]
+  },
+  "voice.girl.moldy": {
+    "sounds": [
+      "mobs:voice/girl/moldy"
+    ]
+  },
+  "voice.girl.monkey": {
+    "sounds": [
+      "mobs:voice/girl/monkey"
+    ]
+  },
+  "voice.girl.monster": {
+    "sounds": [
+      "mobs:voice/girl/monster"
+    ]
+  },
+  "voice.girl.monsters": {
+    "sounds": [
+      "mobs:voice/girl/monsters"
+    ]
+  },
+  "voice.girl.more": {
+    "sounds": [
+      "mobs:voice/girl/more"
+    ]
+  },
+  "voice.girl.morning": {
+    "sounds": [
+      "mobs:voice/girl/morning"
+    ]
+  },
+  "voice.girl.moss": {
+    "sounds": [
+      "mobs:voice/girl/moss"
+    ]
+  },
+  "voice.girl.mud": {
+    "sounds": [
+      "mobs:voice/girl/mud"
+    ]
+  },
+  "voice.girl.my": {
+    "sounds": [
+      "mobs:voice/girl/my"
+    ]
+  },
+  "voice.girl.necklace": {
+    "sounds": [
+      "mobs:voice/girl/necklace"
+    ]
+  },
+  "voice.girl.need": {
+    "sounds": [
+      "mobs:voice/girl/need"
+    ]
+  },
+  "voice.girl.netherite": {
+    "sounds": [
+      "mobs:voice/girl/netherite"
+    ]
+  },
+  "voice.girl.never": {
+    "sounds": [
+      "mobs:voice/girl/never"
+    ]
+  },
+  "voice.girl.new": {
+    "sounds": [
+      "mobs:voice/girl/new"
+    ]
+  },
+  "voice.girl.next": {
+    "sounds": [
+      "mobs:voice/girl/next"
+    ]
+  },
+  "voice.girl.nice": {
+    "sounds": [
+      "mobs:voice/girl/nice"
+    ]
+  },
+  "voice.girl.night": {
+    "sounds": [
+      "mobs:voice/girl/night"
+    ]
+  },
+  "voice.girl.no": {
+    "sounds": [
+      "mobs:voice/girl/no"
+    ]
+  },
+  "voice.girl.not": {
+    "sounds": [
+      "mobs:voice/girl/not"
+    ]
+  },
+  "voice.girl.now": {
+    "sounds": [
+      "mobs:voice/girl/now"
+    ]
+  },
+  "voice.girl.obsidian": {
+    "sounds": [
+      "mobs:voice/girl/obsidian"
+    ]
+  },
+  "voice.girl.of": {
+    "sounds": [
+      "mobs:voice/girl/of"
+    ]
+  },
+  "voice.girl.off": {
+    "sounds": [
+      "mobs:voice/girl/off"
+    ]
+  },
+  "voice.girl.ok": {
+    "sounds": [
+      "mobs:voice/girl/ok"
+    ]
+  },
+  "voice.girl.okay": {
+    "sounds": [
+      "mobs:voice/girl/okay"
+    ]
+  },
+  "voice.girl.old": {
+    "sounds": [
+      "mobs:voice/girl/old"
+    ]
+  },
+  "voice.girl.on": {
+    "sounds": [
+      "mobs:voice/girl/on"
+    ]
+  },
+  "voice.girl.one": {
+    "sounds": [
+      "mobs:voice/girl/one"
+    ]
+  },
+  "voice.girl.only": {
+    "sounds": [
+      "mobs:voice/girl/only"
+    ]
+  },
+  "voice.girl.oops": {
+    "sounds": [
+      "mobs:voice/girl/oops"
+    ]
+  },
+  "voice.girl.open": {
+    "sounds": [
+      "mobs:voice/girl/open"
+    ]
+  },
+  "voice.girl.or": {
+    "sounds": [
+      "mobs:voice/girl/or"
+    ]
+  },
+  "voice.girl.orb": {
+    "sounds": [
+      "mobs:voice/girl/orb"
+    ]
+  },
+  "voice.girl.our": {
+    "sounds": [
+      "mobs:voice/girl/our"
+    ]
+  },
+  "voice.girl.out": {
+    "sounds": [
+      "mobs:voice/girl/out"
+    ]
+  },
+  "voice.girl.over": {
+    "sounds": [
+      "mobs:voice/girl/over"
+    ]
+  },
+  "voice.girl.palm": {
+    "sounds": [
+      "mobs:voice/girl/palm"
+    ]
+  },
+  "voice.girl.paradox": {
+    "sounds": [
+      "mobs:voice/girl/paradox"
+    ]
+  },
+  "voice.girl.paralite": {
+    "sounds": [
+      "mobs:voice/girl/paralite"
+    ]
+  },
+  "voice.girl.parsalock": {
+    "sounds": [
+      "mobs:voice/girl/parsalock"
+    ]
+  },
+  "voice.girl.party": {
+    "sounds": [
+      "mobs:voice/girl/party"
+    ]
+  },
+  "voice.girl.peg": {
+    "sounds": [
+      "mobs:voice/girl/peg"
+    ]
+  },
+  "voice.girl.pickaxe": {
+    "sounds": [
+      "mobs:voice/girl/pickaxe"
+    ]
+  },
+  "voice.girl.pig": {
+    "sounds": [
+      "mobs:voice/girl/pig"
+    ]
+  },
+  "voice.girl.pink": {
+    "sounds": [
+      "mobs:voice/girl/pink"
+    ]
+  },
+  "voice.girl.pirate": {
+    "sounds": [
+      "mobs:voice/girl/pirate"
+    ]
+  },
+  "voice.girl.pirelite": {
+    "sounds": [
+      "mobs:voice/girl/pirelite"
+    ]
+  },
+  "voice.girl.piston": {
+    "sounds": [
+      "mobs:voice/girl/piston"
+    ]
+  },
+  "voice.girl.play": {
+    "sounds": [
+      "mobs:voice/girl/play"
+    ]
+  },
+  "voice.girl.player": {
+    "sounds": [
+      "mobs:voice/girl/player"
+    ]
+  },
+  "voice.girl.players": {
+    "sounds": [
+      "mobs:voice/girl/players"
+    ]
+  },
+  "voice.girl.please": {
+    "sounds": [
+      "mobs:voice/girl/please"
+    ]
+  },
+  "voice.girl.poisonous": {
+    "sounds": [
+      "mobs:voice/girl/poisonous"
+    ]
+  },
+  "voice.girl.primary": {
+    "sounds": [
+      "mobs:voice/girl/primary"
+    ]
+  },
+  "voice.girl.prime": {
+    "sounds": [
+      "mobs:voice/girl/prime"
+    ]
+  },
+  "voice.girl.prism": {
+    "sounds": [
+      "mobs:voice/girl/prism"
+    ]
+  },
+  "voice.girl.put": {
+    "sounds": [
+      "mobs:voice/girl/put"
+    ]
+  },
+  "voice.girl.queen": {
+    "sounds": [
+      "mobs:voice/girl/queen"
+    ]
+  },
+  "voice.girl.quick": {
+    "sounds": [
+      "mobs:voice/girl/quick"
+    ]
+  },
+  "voice.girl.quickly": {
+    "sounds": [
+      "mobs:voice/girl/quickly"
+    ]
+  },
+  "voice.girl.ready": {
+    "sounds": [
+      "mobs:voice/girl/ready"
+    ]
+  },
+  "voice.girl.red": {
+    "sounds": [
+      "mobs:voice/girl/red"
+    ]
+  },
+  "voice.girl.redstone": {
+    "sounds": [
+      "mobs:voice/girl/redstone"
+    ]
+  },
+  "voice.girl.restart": {
+    "sounds": [
+      "mobs:voice/girl/restart"
+    ]
+  },
+  "voice.girl.rift": {
+    "sounds": [
+      "mobs:voice/girl/rift"
+    ]
+  },
+  "voice.girl.right": {
+    "sounds": [
+      "mobs:voice/girl/right"
+    ]
+  },
+  "voice.girl.run": {
+    "sounds": [
+      "mobs:voice/girl/run"
+    ]
+  },
+  "voice.girl.sad": {
+    "sounds": [
+      "mobs:voice/girl/sad"
+    ]
+  },
+  "voice.girl.safe": {
+    "sounds": [
+      "mobs:voice/girl/safe"
+    ]
+  },
+  "voice.girl.same": {
+    "sounds": [
+      "mobs:voice/girl/same"
+    ]
+  },
+  "voice.girl.sarmoo": {
+    "sounds": [
+      "mobs:voice/girl/sarmoo"
+    ]
+  },
+  "voice.girl.say": {
+    "sounds": [
+      "mobs:voice/girl/say"
+    ]
+  },
+  "voice.girl.scared": {
+    "sounds": [
+      "mobs:voice/girl/scared"
+    ]
+  },
+  "voice.girl.scary": {
+    "sounds": [
+      "mobs:voice/girl/scary"
+    ]
+  },
+  "voice.girl.scorched": {
+    "sounds": [
+      "mobs:voice/girl/scorched"
+    ]
+  },
+  "voice.girl.scrap": {
+    "sounds": [
+      "mobs:voice/girl/scrap"
+    ]
+  },
+  "voice.girl.sculk": {
+    "sounds": [
+      "mobs:voice/girl/sculk"
+    ]
+  },
+  "voice.girl.sea": {
+    "sounds": [
+      "mobs:voice/girl/sea"
+    ]
+  },
+  "voice.girl.second": {
+    "sounds": [
+      "mobs:voice/girl/second"
+    ]
+  },
+  "voice.girl.see": {
+    "sounds": [
+      "mobs:voice/girl/see"
+    ]
+  },
+  "voice.girl.seeker": {
+    "sounds": [
+      "mobs:voice/girl/seeker"
+    ]
+  },
+  "voice.girl.server": {
+    "sounds": [
+      "mobs:voice/girl/server"
+    ]
+  },
+  "voice.girl.set": {
+    "sounds": [
+      "mobs:voice/girl/set"
+    ]
+  },
+  "voice.girl.shard": {
+    "sounds": [
+      "mobs:voice/girl/shard"
+    ]
+  },
+  "voice.girl.she": {
+    "sounds": [
+      "mobs:voice/girl/she"
+    ]
+  },
+  "voice.girl.shield": {
+    "sounds": [
+      "mobs:voice/girl/shield"
+    ]
+  },
+  "voice.girl.shovel": {
+    "sounds": [
+      "mobs:voice/girl/shovel"
+    ]
+  },
+  "voice.girl.sifter": {
+    "sounds": [
+      "mobs:voice/girl/sifter"
+    ]
+  },
+  "voice.girl.silly": {
+    "sounds": [
+      "mobs:voice/girl/silly"
+    ]
+  },
+  "voice.girl.simphtomer": {
+    "sounds": [
+      "mobs:voice/girl/simphtomer"
+    ]
+  },
+  "voice.girl.skeleton": {
+    "sounds": [
+      "mobs:voice/girl/skeleton"
+    ]
+  },
+  "voice.girl.slate": {
+    "sounds": [
+      "mobs:voice/girl/slate"
+    ]
+  },
+  "voice.girl.sleep": {
+    "sounds": [
+      "mobs:voice/girl/sleep"
+    ]
+  },
+  "voice.girl.slime": {
+    "sounds": [
+      "mobs:voice/girl/slime"
+    ]
+  },
+  "voice.girl.slow": {
+    "sounds": [
+      "mobs:voice/girl/slow"
+    ]
+  },
+  "voice.girl.small": {
+    "sounds": [
+      "mobs:voice/girl/small"
+    ]
+  },
+  "voice.girl.sniffer": {
+    "sounds": [
+      "mobs:voice/girl/sniffer"
+    ]
+  },
+  "voice.girl.so": {
+    "sounds": [
+      "mobs:voice/girl/so"
+    ]
+  },
+  "voice.girl.soil": {
+    "sounds": [
+      "mobs:voice/girl/soil"
+    ]
+  },
+  "voice.girl.some": {
+    "sounds": [
+      "mobs:voice/girl/some"
+    ]
+  },
+  "voice.girl.someone": {
+    "sounds": [
+      "mobs:voice/girl/someone"
+    ]
+  },
+  "voice.girl.soon": {
+    "sounds": [
+      "mobs:voice/girl/soon"
+    ]
+  },
+  "voice.girl.sorry": {
+    "sounds": [
+      "mobs:voice/girl/sorry"
+    ]
+  },
+  "voice.girl.soul": {
+    "sounds": [
+      "mobs:voice/girl/soul"
+    ]
+  },
+  "voice.girl.sound": {
+    "sounds": [
+      "mobs:voice/girl/sound"
+    ]
+  },
+  "voice.girl.speak": {
+    "sounds": [
+      "mobs:voice/girl/speak"
+    ]
+  },
+  "voice.girl.spear": {
+    "sounds": [
+      "mobs:voice/girl/spear"
+    ]
+  },
+  "voice.girl.spider": {
+    "sounds": [
+      "mobs:voice/girl/spider"
+    ]
+  },
+  "voice.girl.spike": {
+    "sounds": [
+      "mobs:voice/girl/spike"
+    ]
+  },
+  "voice.girl.spikes": {
+    "sounds": [
+      "mobs:voice/girl/spikes"
+    ]
+  },
+  "voice.girl.squog": {
+    "sounds": [
+      "mobs:voice/girl/squog"
+    ]
+  },
+  "voice.girl.staff": {
+    "sounds": [
+      "mobs:voice/girl/staff"
+    ]
+  },
+  "voice.girl.star": {
+    "sounds": [
+      "mobs:voice/girl/star"
+    ]
+  },
+  "voice.girl.stars": {
+    "sounds": [
+      "mobs:voice/girl/stars"
+    ]
+  },
+  "voice.girl.start": {
+    "sounds": [
+      "mobs:voice/girl/start"
+    ]
+  },
+  "voice.girl.started": {
+    "sounds": [
+      "mobs:voice/girl/started"
+    ]
+  },
+  "voice.girl.stay": {
+    "sounds": [
+      "mobs:voice/girl/stay"
+    ]
+  },
+  "voice.girl.stone": {
+    "sounds": [
+      "mobs:voice/girl/stone"
+    ]
+  },
+  "voice.girl.stop": {
+    "sounds": [
+      "mobs:voice/girl/stop"
+    ]
+  },
+  "voice.girl.stray": {
+    "sounds": [
+      "mobs:voice/girl/stray"
+    ]
+  },
+  "voice.girl.strong": {
+    "sounds": [
+      "mobs:voice/girl/strong"
+    ]
+  },
+  "voice.girl.sulter": {
+    "sounds": [
+      "mobs:voice/girl/sulter"
+    ]
+  },
+  "voice.girl.summoner": {
+    "sounds": [
+      "mobs:voice/girl/summoner"
+    ]
+  },
+  "voice.girl.swim": {
+    "sounds": [
+      "mobs:voice/girl/swim"
+    ]
+  },
+  "voice.girl.sword": {
+    "sounds": [
+      "mobs:voice/girl/sword"
+    ]
+  },
+  "voice.girl.take": {
+    "sounds": [
+      "mobs:voice/girl/take"
+    ]
+  },
+  "voice.girl.talk": {
+    "sounds": [
+      "mobs:voice/girl/talk"
+    ]
+  },
+  "voice.girl.team": {
+    "sounds": [
+      "mobs:voice/girl/team"
+    ]
+  },
+  "voice.girl.tell": {
+    "sounds": [
+      "mobs:voice/girl/tell"
+    ]
+  },
+  "voice.girl.template": {
+    "sounds": [
+      "mobs:voice/girl/template"
+    ]
+  },
+  "voice.girl.ten": {
+    "sounds": [
+      "mobs:voice/girl/ten"
+    ]
+  },
+  "voice.girl.tentacle": {
+    "sounds": [
+      "mobs:voice/girl/tentacle"
+    ]
+  },
+  "voice.girl.thank": {
+    "sounds": [
+      "mobs:voice/girl/thank"
+    ]
+  },
+  "voice.girl.thanks": {
+    "sounds": [
+      "mobs:voice/girl/thanks"
+    ]
+  },
+  "voice.girl.that": {
+    "sounds": [
+      "mobs:voice/girl/that"
+    ]
+  },
+  "voice.girl.thats": {
+    "sounds": [
+      "mobs:voice/girl/thats"
+    ]
+  },
+  "voice.girl.the": {
+    "sounds": [
+      "mobs:voice/girl/the"
+    ]
+  },
+  "voice.girl.them": {
+    "sounds": [
+      "mobs:voice/girl/them"
+    ]
+  },
+  "voice.girl.then": {
+    "sounds": [
+      "mobs:voice/girl/then"
+    ]
+  },
+  "voice.girl.there": {
+    "sounds": [
+      "mobs:voice/girl/there"
+    ]
+  },
+  "voice.girl.these": {
+    "sounds": [
+      "mobs:voice/girl/these"
+    ]
+  },
+  "voice.girl.they": {
+    "sounds": [
+      "mobs:voice/girl/they"
+    ]
+  },
+  "voice.girl.think": {
+    "sounds": [
+      "mobs:voice/girl/think"
+    ]
+  },
+  "voice.girl.this": {
+    "sounds": [
+      "mobs:voice/girl/this"
+    ]
+  },
+  "voice.girl.those": {
+    "sounds": [
+      "mobs:voice/girl/those"
+    ]
+  },
+  "voice.girl.three": {
+    "sounds": [
+      "mobs:voice/girl/three"
+    ]
+  },
+  "voice.girl.throwing": {
+    "sounds": [
+      "mobs:voice/girl/throwing"
+    ]
+  },
+  "voice.girl.time": {
+    "sounds": [
+      "mobs:voice/girl/time"
+    ]
+  },
+  "voice.girl.tired": {
+    "sounds": [
+      "mobs:voice/girl/tired"
+    ]
+  },
+  "voice.girl.to": {
+    "sounds": [
+      "mobs:voice/girl/to"
+    ]
+  },
+  "voice.girl.today": {
+    "sounds": [
+      "mobs:voice/girl/today"
+    ]
+  },
+  "voice.girl.tomorrow": {
+    "sounds": [
+      "mobs:voice/girl/tomorrow"
+    ]
+  },
+  "voice.girl.too": {
+    "sounds": [
+      "mobs:voice/girl/too"
+    ]
+  },
+  "voice.girl.tooth": {
+    "sounds": [
+      "mobs:voice/girl/tooth"
+    ]
+  },
+  "voice.girl.totem": {
+    "sounds": [
+      "mobs:voice/girl/totem"
+    ]
+  },
+  "voice.girl.trap": {
+    "sounds": [
+      "mobs:voice/girl/trap"
+    ]
+  },
+  "voice.girl.tropical": {
+    "sounds": [
+      "mobs:voice/girl/tropical"
+    ]
+  },
+  "voice.girl.tuff": {
+    "sounds": [
+      "mobs:voice/girl/tuff"
+    ]
+  },
+  "voice.girl.twisted": {
+    "sounds": [
+      "mobs:voice/girl/twisted"
+    ]
+  },
+  "voice.girl.two": {
+    "sounds": [
+      "mobs:voice/girl/two"
+    ]
+  },
+  "voice.girl.under": {
+    "sounds": [
+      "mobs:voice/girl/under"
+    ]
+  },
+  "voice.girl.up": {
+    "sounds": [
+      "mobs:voice/girl/up"
+    ]
+  },
+  "voice.girl.upgrade": {
+    "sounds": [
+      "mobs:voice/girl/upgrade"
+    ]
+  },
+  "voice.girl.urchin": {
+    "sounds": [
+      "mobs:voice/girl/urchin"
+    ]
+  },
+  "voice.girl.us": {
+    "sounds": [
+      "mobs:voice/girl/us"
+    ]
+  },
+  "voice.girl.use": {
+    "sounds": [
+      "mobs:voice/girl/use"
+    ]
+  },
+  "voice.girl.very": {
+    "sounds": [
+      "mobs:voice/girl/very"
+    ]
+  },
+  "voice.girl.village": {
+    "sounds": [
+      "mobs:voice/girl/village"
+    ]
+  },
+  "voice.girl.villager": {
+    "sounds": [
+      "mobs:voice/girl/villager"
+    ]
+  },
+  "voice.girl.voice": {
+    "sounds": [
+      "mobs:voice/girl/voice"
+    ]
+  },
+  "voice.girl.wait": {
+    "sounds": [
+      "mobs:voice/girl/wait"
+    ]
+  },
+  "voice.girl.wake": {
+    "sounds": [
+      "mobs:voice/girl/wake"
+    ]
+  },
+  "voice.girl.walk": {
+    "sounds": [
+      "mobs:voice/girl/walk"
+    ]
+  },
+  "voice.girl.want": {
+    "sounds": [
+      "mobs:voice/girl/want"
+    ]
+  },
+  "voice.girl.warning": {
+    "sounds": [
+      "mobs:voice/girl/warning"
+    ]
+  },
+  "voice.girl.warped": {
+    "sounds": [
+      "mobs:voice/girl/warped"
+    ]
+  },
+  "voice.girl.warrior": {
+    "sounds": [
+      "mobs:voice/girl/warrior"
+    ]
+  },
+  "voice.girl.was": {
+    "sounds": [
+      "mobs:voice/girl/was"
+    ]
+  },
+  "voice.girl.watch": {
+    "sounds": [
+      "mobs:voice/girl/watch"
+    ]
+  },
+  "voice.girl.water": {
+    "sounds": [
+      "mobs:voice/girl/water"
+    ]
+  },
+  "voice.girl.we": {
+    "sounds": [
+      "mobs:voice/girl/we"
+    ]
+  },
+  "voice.girl.weak": {
+    "sounds": [
+      "mobs:voice/girl/weak"
+    ]
+  },
+  "voice.girl.welcome": {
+    "sounds": [
+      "mobs:voice/girl/welcome"
+    ]
+  },
+  "voice.girl.went": {
+    "sounds": [
+      "mobs:voice/girl/went"
+    ]
+  },
+  "voice.girl.what": {
+    "sounds": [
+      "mobs:voice/girl/what"
+    ]
+  },
+  "voice.girl.whats": {
+    "sounds": [
+      "mobs:voice/girl/whats"
+    ]
+  },
+  "voice.girl.when": {
+    "sounds": [
+      "mobs:voice/girl/when"
+    ]
+  },
+  "voice.girl.where": {
+    "sounds": [
+      "mobs:voice/girl/where"
+    ]
+  },
+  "voice.girl.which": {
+    "sounds": [
+      "mobs:voice/girl/which"
+    ]
+  },
+  "voice.girl.who": {
+    "sounds": [
+      "mobs:voice/girl/who"
+    ]
+  },
+  "voice.girl.whoa": {
+    "sounds": [
+      "mobs:voice/girl/whoa"
+    ]
+  },
+  "voice.girl.why": {
+    "sounds": [
+      "mobs:voice/girl/why"
+    ]
+  },
+  "voice.girl.wicked": {
+    "sounds": [
+      "mobs:voice/girl/wicked"
+    ]
+  },
+  "voice.girl.wielder": {
+    "sounds": [
+      "mobs:voice/girl/wielder"
+    ]
+  },
+  "voice.girl.will": {
+    "sounds": [
+      "mobs:voice/girl/will"
+    ]
+  },
+  "voice.girl.win": {
+    "sounds": [
+      "mobs:voice/girl/win"
+    ]
+  },
+  "voice.girl.with": {
+    "sounds": [
+      "mobs:voice/girl/with"
+    ]
+  },
+  "voice.girl.wont": {
+    "sounds": [
+      "mobs:voice/girl/wont"
+    ]
+  },
+  "voice.girl.world": {
+    "sounds": [
+      "mobs:voice/girl/world"
+    ]
+  },
+  "voice.girl.would": {
+    "sounds": [
+      "mobs:voice/girl/would"
+    ]
+  },
+  "voice.girl.wow": {
+    "sounds": [
+      "mobs:voice/girl/wow"
+    ]
+  },
+  "voice.girl.yay": {
+    "sounds": [
+      "mobs:voice/girl/yay"
+    ]
+  },
+  "voice.girl.yellow": {
+    "sounds": [
+      "mobs:voice/girl/yellow"
+    ]
+  },
+  "voice.girl.yes": {
+    "sounds": [
+      "mobs:voice/girl/yes"
+    ]
+  },
+  "voice.girl.you": {
+    "sounds": [
+      "mobs:voice/girl/you"
+    ]
+  },
+  "voice.girl.your": {
+    "sounds": [
+      "mobs:voice/girl/your"
+    ]
+  },
+  "voice.girl.zombie": {
+    "sounds": [
+      "mobs:voice/girl/zombie"
+    ]
+  },
+  "voice.robot.a": {
+    "sounds": [
+      "mobs:voice/robot/a"
+    ]
+  },
+  "voice.robot.abyslite": {
+    "sounds": [
+      "mobs:voice/robot/abyslite"
+    ]
+  },
+  "voice.robot.after": {
+    "sounds": [
+      "mobs:voice/robot/after"
+    ]
+  },
+  "voice.robot.again": {
+    "sounds": [
+      "mobs:voice/robot/again"
+    ]
+  },
+  "voice.robot.all": {
+    "sounds": [
+      "mobs:voice/robot/all"
+    ]
+  },
+  "voice.robot.also": {
+    "sounds": [
+      "mobs:voice/robot/also"
+    ]
+  },
+  "voice.robot.always": {
+    "sounds": [
+      "mobs:voice/robot/always"
+    ]
+  },
+  "voice.robot.amazing": {
+    "sounds": [
+      "mobs:voice/robot/amazing"
+    ]
+  },
+  "voice.robot.an": {
+    "sounds": [
+      "mobs:voice/robot/an"
+    ]
+  },
+  "voice.robot.ancient": {
+    "sounds": [
+      "mobs:voice/robot/ancient"
+    ]
+  },
+  "voice.robot.and": {
+    "sounds": [
+      "mobs:voice/robot/and"
+    ]
+  },
+  "voice.robot.anemone": {
+    "sounds": [
+      "mobs:voice/robot/anemone"
+    ]
+  },
+  "voice.robot.angry": {
+    "sounds": [
+      "mobs:voice/robot/angry"
+    ]
+  },
+  "voice.robot.arch": {
+    "sounds": [
+      "mobs:voice/robot/arch"
+    ]
+  },
+  "voice.robot.archer": {
+    "sounds": [
+      "mobs:voice/robot/archer"
+    ]
+  },
+  "voice.robot.archevoker": {
+    "sounds": [
+      "mobs:voice/robot/archevoker"
+    ]
+  },
+  "voice.robot.arcnoze": {
+    "sounds": [
+      "mobs:voice/robot/arcnoze"
+    ]
+  },
+  "voice.robot.are": {
+    "sounds": [
+      "mobs:voice/robot/are"
+    ]
+  },
+  "voice.robot.armor": {
+    "sounds": [
+      "mobs:voice/robot/armor"
+    ]
+  },
+  "voice.robot.arrow": {
+    "sounds": [
+      "mobs:voice/robot/arrow"
+    ]
+  },
+  "voice.robot.at": {
+    "sounds": [
+      "mobs:voice/robot/at"
+    ]
+  },
+  "voice.robot.awesome": {
+    "sounds": [
+      "mobs:voice/robot/awesome"
+    ]
+  },
+  "voice.robot.axe": {
+    "sounds": [
+      "mobs:voice/robot/axe"
+    ]
+  },
+  "voice.robot.back": {
+    "sounds": [
+      "mobs:voice/robot/back"
+    ]
+  },
+  "voice.robot.bad": {
+    "sounds": [
+      "mobs:voice/robot/bad"
+    ]
+  },
+  "voice.robot.banana": {
+    "sounds": [
+      "mobs:voice/robot/banana"
+    ]
+  },
+  "voice.robot.basalt": {
+    "sounds": [
+      "mobs:voice/robot/basalt"
+    ]
+  },
+  "voice.robot.base": {
+    "sounds": [
+      "mobs:voice/robot/base"
+    ]
+  },
+  "voice.robot.be": {
+    "sounds": [
+      "mobs:voice/robot/be"
+    ]
+  },
+  "voice.robot.bear": {
+    "sounds": [
+      "mobs:voice/robot/bear"
+    ]
+  },
+  "voice.robot.before": {
+    "sounds": [
+      "mobs:voice/robot/before"
+    ]
+  },
+  "voice.robot.berry": {
+    "sounds": [
+      "mobs:voice/robot/berry"
+    ]
+  },
+  "voice.robot.best": {
+    "sounds": [
+      "mobs:voice/robot/best"
+    ]
+  },
+  "voice.robot.beware": {
+    "sounds": [
+      "mobs:voice/robot/beware"
+    ]
+  },
+  "voice.robot.big": {
+    "sounds": [
+      "mobs:voice/robot/big"
+    ]
+  },
+  "voice.robot.birthday": {
+    "sounds": [
+      "mobs:voice/robot/birthday"
+    ]
+  },
+  "voice.robot.blob": {
+    "sounds": [
+      "mobs:voice/robot/blob"
+    ]
+  },
+  "voice.robot.blub": {
+    "sounds": [
+      "mobs:voice/robot/blub"
+    ]
+  },
+  "voice.robot.blubby": {
+    "sounds": [
+      "mobs:voice/robot/blubby"
+    ]
+  },
+  "voice.robot.blue": {
+    "sounds": [
+      "mobs:voice/robot/blue"
+    ]
+  },
+  "voice.robot.boom": {
+    "sounds": [
+      "mobs:voice/robot/boom"
+    ]
+  },
+  "voice.robot.boss": {
+    "sounds": [
+      "mobs:voice/robot/boss"
+    ]
+  },
+  "voice.robot.bow": {
+    "sounds": [
+      "mobs:voice/robot/bow"
+    ]
+  },
+  "voice.robot.brave": {
+    "sounds": [
+      "mobs:voice/robot/brave"
+    ]
+  },
+  "voice.robot.bug": {
+    "sounds": [
+      "mobs:voice/robot/bug"
+    ]
+  },
+  "voice.robot.build": {
+    "sounds": [
+      "mobs:voice/robot/build"
+    ]
+  },
+  "voice.robot.burned": {
+    "sounds": [
+      "mobs:voice/robot/burned"
+    ]
+  },
+  "voice.robot.burner": {
+    "sounds": [
+      "mobs:voice/robot/burner"
+    ]
+  },
+  "voice.robot.busy": {
+    "sounds": [
+      "mobs:voice/robot/busy"
+    ]
+  },
+  "voice.robot.but": {
+    "sounds": [
+      "mobs:voice/robot/but"
+    ]
+  },
+  "voice.robot.by": {
+    "sounds": [
+      "mobs:voice/robot/by"
+    ]
+  },
+  "voice.robot.bye": {
+    "sounds": [
+      "mobs:voice/robot/bye"
+    ]
+  },
+  "voice.robot.callings": {
+    "sounds": [
+      "mobs:voice/robot/callings"
+    ]
+  },
+  "voice.robot.came": {
+    "sounds": [
+      "mobs:voice/robot/came"
+    ]
+  },
+  "voice.robot.can": {
+    "sounds": [
+      "mobs:voice/robot/can"
+    ]
+  },
+  "voice.robot.cant": {
+    "sounds": [
+      "mobs:voice/robot/cant"
+    ]
+  },
+  "voice.robot.captain": {
+    "sounds": [
+      "mobs:voice/robot/captain"
+    ]
+  },
+  "voice.robot.careful": {
+    "sounds": [
+      "mobs:voice/robot/careful"
+    ]
+  },
+  "voice.robot.catalyst": {
+    "sounds": [
+      "mobs:voice/robot/catalyst"
+    ]
+  },
+  "voice.robot.cave": {
+    "sounds": [
+      "mobs:voice/robot/cave"
+    ]
+  },
+  "voice.robot.charged": {
+    "sounds": [
+      "mobs:voice/robot/charged"
+    ]
+  },
+  "voice.robot.chest": {
+    "sounds": [
+      "mobs:voice/robot/chest"
+    ]
+  },
+  "voice.robot.cinnabar": {
+    "sounds": [
+      "mobs:voice/robot/cinnabar"
+    ]
+  },
+  "voice.robot.claw": {
+    "sounds": [
+      "mobs:voice/robot/claw"
+    ]
+  },
+  "voice.robot.close": {
+    "sounds": [
+      "mobs:voice/robot/close"
+    ]
+  },
+  "voice.robot.coconut": {
+    "sounds": [
+      "mobs:voice/robot/coconut"
+    ]
+  },
+  "voice.robot.cold": {
+    "sounds": [
+      "mobs:voice/robot/cold"
+    ]
+  },
+  "voice.robot.come": {
+    "sounds": [
+      "mobs:voice/robot/come"
+    ]
+  },
+  "voice.robot.cooked": {
+    "sounds": [
+      "mobs:voice/robot/cooked"
+    ]
+  },
+  "voice.robot.cool": {
+    "sounds": [
+      "mobs:voice/robot/cool"
+    ]
+  },
+  "voice.robot.could": {
+    "sounds": [
+      "mobs:voice/robot/could"
+    ]
+  },
+  "voice.robot.crab": {
+    "sounds": [
+      "mobs:voice/robot/crab"
+    ]
+  },
+  "voice.robot.crawler": {
+    "sounds": [
+      "mobs:voice/robot/crawler"
+    ]
+  },
+  "voice.robot.creeper": {
+    "sounds": [
+      "mobs:voice/robot/creeper"
+    ]
+  },
+  "voice.robot.crocofang": {
+    "sounds": [
+      "mobs:voice/robot/crocofang"
+    ]
+  },
+  "voice.robot.crown": {
+    "sounds": [
+      "mobs:voice/robot/crown"
+    ]
+  },
+  "voice.robot.crystallized": {
+    "sounds": [
+      "mobs:voice/robot/crystallized"
+    ]
+  },
+  "voice.robot.cube": {
+    "sounds": [
+      "mobs:voice/robot/cube"
+    ]
+  },
+  "voice.robot.cutlass": {
+    "sounds": [
+      "mobs:voice/robot/cutlass"
+    ]
+  },
+  "voice.robot.cyclopethic": {
+    "sounds": [
+      "mobs:voice/robot/cyclopethic"
+    ]
+  },
+  "voice.robot.danger": {
+    "sounds": [
+      "mobs:voice/robot/danger"
+    ]
+  },
+  "voice.robot.day": {
+    "sounds": [
+      "mobs:voice/robot/day"
+    ]
+  },
+  "voice.robot.diamond": {
+    "sounds": [
+      "mobs:voice/robot/diamond"
+    ]
+  },
+  "voice.robot.did": {
+    "sounds": [
+      "mobs:voice/robot/did"
+    ]
+  },
+  "voice.robot.different": {
+    "sounds": [
+      "mobs:voice/robot/different"
+    ]
+  },
+  "voice.robot.dig": {
+    "sounds": [
+      "mobs:voice/robot/dig"
+    ]
+  },
+  "voice.robot.dip": {
+    "sounds": [
+      "mobs:voice/robot/dip"
+    ]
+  },
+  "voice.robot.do": {
+    "sounds": [
+      "mobs:voice/robot/do"
+    ]
+  },
+  "voice.robot.does": {
+    "sounds": [
+      "mobs:voice/robot/does"
+    ]
+  },
+  "voice.robot.dominance": {
+    "sounds": [
+      "mobs:voice/robot/dominance"
+    ]
+  },
+  "voice.robot.dont": {
+    "sounds": [
+      "mobs:voice/robot/dont"
+    ]
+  },
+  "voice.robot.down": {
+    "sounds": [
+      "mobs:voice/robot/down"
+    ]
+  },
+  "voice.robot.dragon": {
+    "sounds": [
+      "mobs:voice/robot/dragon"
+    ]
+  },
+  "voice.robot.drink": {
+    "sounds": [
+      "mobs:voice/robot/drink"
+    ]
+  },
+  "voice.robot.drowned": {
+    "sounds": [
+      "mobs:voice/robot/drowned"
+    ]
+  },
+  "voice.robot.duck": {
+    "sounds": [
+      "mobs:voice/robot/duck"
+    ]
+  },
+  "voice.robot.eat": {
+    "sounds": [
+      "mobs:voice/robot/eat"
+    ]
+  },
+  "voice.robot.eatherite": {
+    "sounds": [
+      "mobs:voice/robot/eatherite"
+    ]
+  },
+  "voice.robot.echo": {
+    "sounds": [
+      "mobs:voice/robot/echo"
+    ]
+  },
+  "voice.robot.elder": {
+    "sounds": [
+      "mobs:voice/robot/elder"
+    ]
+  },
+  "voice.robot.enchanter": {
+    "sounds": [
+      "mobs:voice/robot/enchanter"
+    ]
+  },
+  "voice.robot.end": {
+    "sounds": [
+      "mobs:voice/robot/end"
+    ]
+  },
+  "voice.robot.ender": {
+    "sounds": [
+      "mobs:voice/robot/ender"
+    ]
+  },
+  "voice.robot.endergraw": {
+    "sounds": [
+      "mobs:voice/robot/endergraw"
+    ]
+  },
+  "voice.robot.enderman": {
+    "sounds": [
+      "mobs:voice/robot/enderman"
+    ]
+  },
+  "voice.robot.endersent": {
+    "sounds": [
+      "mobs:voice/robot/endersent"
+    ]
+  },
+  "voice.robot.everyone": {
+    "sounds": [
+      "mobs:voice/robot/everyone"
+    ]
+  },
+  "voice.robot.fast": {
+    "sounds": [
+      "mobs:voice/robot/fast"
+    ]
+  },
+  "voice.robot.feel": {
+    "sounds": [
+      "mobs:voice/robot/feel"
+    ]
+  },
+  "voice.robot.fertilized": {
+    "sounds": [
+      "mobs:voice/robot/fertilized"
+    ]
+  },
+  "voice.robot.fight": {
+    "sounds": [
+      "mobs:voice/robot/fight"
+    ]
+  },
+  "voice.robot.find": {
+    "sounds": [
+      "mobs:voice/robot/find"
+    ]
+  },
+  "voice.robot.fire": {
+    "sounds": [
+      "mobs:voice/robot/fire"
+    ]
+  },
+  "voice.robot.first": {
+    "sounds": [
+      "mobs:voice/robot/first"
+    ]
+  },
+  "voice.robot.fish": {
+    "sounds": [
+      "mobs:voice/robot/fish"
+    ]
+  },
+  "voice.robot.five": {
+    "sounds": [
+      "mobs:voice/robot/five"
+    ]
+  },
+  "voice.robot.fly": {
+    "sounds": [
+      "mobs:voice/robot/fly"
+    ]
+  },
+  "voice.robot.follow": {
+    "sounds": [
+      "mobs:voice/robot/follow"
+    ]
+  },
+  "voice.robot.for": {
+    "sounds": [
+      "mobs:voice/robot/for"
+    ]
+  },
+  "voice.robot.found": {
+    "sounds": [
+      "mobs:voice/robot/found"
+    ]
+  },
+  "voice.robot.four": {
+    "sounds": [
+      "mobs:voice/robot/four"
+    ]
+  },
+  "voice.robot.friend": {
+    "sounds": [
+      "mobs:voice/robot/friend"
+    ]
+  },
+  "voice.robot.friends": {
+    "sounds": [
+      "mobs:voice/robot/friends"
+    ]
+  },
+  "voice.robot.frilled": {
+    "sounds": [
+      "mobs:voice/robot/frilled"
+    ]
+  },
+  "voice.robot.from": {
+    "sounds": [
+      "mobs:voice/robot/from"
+    ]
+  },
+  "voice.robot.funny": {
+    "sounds": [
+      "mobs:voice/robot/funny"
+    ]
+  },
+  "voice.robot.game": {
+    "sounds": [
+      "mobs:voice/robot/game"
+    ]
+  },
+  "voice.robot.geode": {
+    "sounds": [
+      "mobs:voice/robot/geode"
+    ]
+  },
+  "voice.robot.geomancer": {
+    "sounds": [
+      "mobs:voice/robot/geomancer"
+    ]
+  },
+  "voice.robot.get": {
+    "sounds": [
+      "mobs:voice/robot/get"
+    ]
+  },
+  "voice.robot.give": {
+    "sounds": [
+      "mobs:voice/robot/give"
+    ]
+  },
+  "voice.robot.glow": {
+    "sounds": [
+      "mobs:voice/robot/glow"
+    ]
+  },
+  "voice.robot.go": {
+    "sounds": [
+      "mobs:voice/robot/go"
+    ]
+  },
+  "voice.robot.goblin": {
+    "sounds": [
+      "mobs:voice/robot/goblin"
+    ]
+  },
+  "voice.robot.going": {
+    "sounds": [
+      "mobs:voice/robot/going"
+    ]
+  },
+  "voice.robot.golem": {
+    "sounds": [
+      "mobs:voice/robot/golem"
+    ]
+  },
+  "voice.robot.good": {
+    "sounds": [
+      "mobs:voice/robot/good"
+    ]
+  },
+  "voice.robot.goodbye": {
+    "sounds": [
+      "mobs:voice/robot/goodbye"
+    ]
+  },
+  "voice.robot.got": {
+    "sounds": [
+      "mobs:voice/robot/got"
+    ]
+  },
+  "voice.robot.great": {
+    "sounds": [
+      "mobs:voice/robot/great"
+    ]
+  },
+  "voice.robot.green": {
+    "sounds": [
+      "mobs:voice/robot/green"
+    ]
+  },
+  "voice.robot.had": {
+    "sounds": [
+      "mobs:voice/robot/had"
+    ]
+  },
+  "voice.robot.halibut": {
+    "sounds": [
+      "mobs:voice/robot/halibut"
+    ]
+  },
+  "voice.robot.happy": {
+    "sounds": [
+      "mobs:voice/robot/happy"
+    ]
+  },
+  "voice.robot.harmonizer": {
+    "sounds": [
+      "mobs:voice/robot/harmonizer"
+    ]
+  },
+  "voice.robot.has": {
+    "sounds": [
+      "mobs:voice/robot/has"
+    ]
+  },
+  "voice.robot.have": {
+    "sounds": [
+      "mobs:voice/robot/have"
+    ]
+  },
+  "voice.robot.he": {
+    "sounds": [
+      "mobs:voice/robot/he"
+    ]
+  },
+  "voice.robot.hear": {
+    "sounds": [
+      "mobs:voice/robot/hear"
+    ]
+  },
+  "voice.robot.heart": {
+    "sounds": [
+      "mobs:voice/robot/heart"
+    ]
+  },
+  "voice.robot.hearts": {
+    "sounds": [
+      "mobs:voice/robot/hearts"
+    ]
+  },
+  "voice.robot.hello": {
+    "sounds": [
+      "mobs:voice/robot/hello"
+    ]
+  },
+  "voice.robot.helmet": {
+    "sounds": [
+      "mobs:voice/robot/helmet"
+    ]
+  },
+  "voice.robot.help": {
+    "sounds": [
+      "mobs:voice/robot/help"
+    ]
+  },
+  "voice.robot.her": {
+    "sounds": [
+      "mobs:voice/robot/her"
+    ]
+  },
+  "voice.robot.here": {
+    "sounds": [
+      "mobs:voice/robot/here"
+    ]
+  },
+  "voice.robot.hey": {
+    "sounds": [
+      "mobs:voice/robot/hey"
+    ]
+  },
+  "voice.robot.hi": {
+    "sounds": [
+      "mobs:voice/robot/hi"
+    ]
+  },
+  "voice.robot.hide": {
+    "sounds": [
+      "mobs:voice/robot/hide"
+    ]
+  },
+  "voice.robot.his": {
+    "sounds": [
+      "mobs:voice/robot/his"
+    ]
+  },
+  "voice.robot.home": {
+    "sounds": [
+      "mobs:voice/robot/home"
+    ]
+  },
+  "voice.robot.hopper": {
+    "sounds": [
+      "mobs:voice/robot/hopper"
+    ]
+  },
+  "voice.robot.hopping": {
+    "sounds": [
+      "mobs:voice/robot/hopping"
+    ]
+  },
+  "voice.robot.hot": {
+    "sounds": [
+      "mobs:voice/robot/hot"
+    ]
+  },
+  "voice.robot.house": {
+    "sounds": [
+      "mobs:voice/robot/house"
+    ]
+  },
+  "voice.robot.how": {
+    "sounds": [
+      "mobs:voice/robot/how"
+    ]
+  },
+  "voice.robot.hungry": {
+    "sounds": [
+      "mobs:voice/robot/hungry"
+    ]
+  },
+  "voice.robot.hunter": {
+    "sounds": [
+      "mobs:voice/robot/hunter"
+    ]
+  },
+  "voice.robot.hurry": {
+    "sounds": [
+      "mobs:voice/robot/hurry"
+    ]
+  },
+  "voice.robot.husk": {
+    "sounds": [
+      "mobs:voice/robot/husk"
+    ]
+  },
+  "voice.robot.i": {
+    "sounds": [
+      "mobs:voice/robot/i"
+    ]
+  },
+  "voice.robot.iceologer": {
+    "sounds": [
+      "mobs:voice/robot/iceologer"
+    ]
+  },
+  "voice.robot.if": {
+    "sounds": [
+      "mobs:voice/robot/if"
+    ]
+  },
+  "voice.robot.ill": {
+    "sounds": [
+      "mobs:voice/robot/ill"
+    ]
+  },
+  "voice.robot.illadator": {
+    "sounds": [
+      "mobs:voice/robot/illadator"
+    ]
+  },
+  "voice.robot.illager": {
+    "sounds": [
+      "mobs:voice/robot/illager"
+    ]
+  },
+  "voice.robot.illusioner": {
+    "sounds": [
+      "mobs:voice/robot/illusioner"
+    ]
+  },
+  "voice.robot.im": {
+    "sounds": [
+      "mobs:voice/robot/im"
+    ]
+  },
+  "voice.robot.in": {
+    "sounds": [
+      "mobs:voice/robot/in"
+    ]
+  },
+  "voice.robot.infernoillager": {
+    "sounds": [
+      "mobs:voice/robot/infernoillager"
+    ]
+  },
+  "voice.robot.invader": {
+    "sounds": [
+      "mobs:voice/robot/invader"
+    ]
+  },
+  "voice.robot.is": {
+    "sounds": [
+      "mobs:voice/robot/is"
+    ]
+  },
+  "voice.robot.it": {
+    "sounds": [
+      "mobs:voice/robot/it"
+    ]
+  },
+  "voice.robot.its": {
+    "sounds": [
+      "mobs:voice/robot/its"
+    ]
+  },
+  "voice.robot.ive": {
+    "sounds": [
+      "mobs:voice/robot/ive"
+    ]
+  },
+  "voice.robot.jello": {
+    "sounds": [
+      "mobs:voice/robot/jello"
+    ]
+  },
+  "voice.robot.jellyfish": {
+    "sounds": [
+      "mobs:voice/robot/jellyfish"
+    ]
+  },
+  "voice.robot.jump": {
+    "sounds": [
+      "mobs:voice/robot/jump"
+    ]
+  },
+  "voice.robot.junk": {
+    "sounds": [
+      "mobs:voice/robot/junk"
+    ]
+  },
+  "voice.robot.just": {
+    "sounds": [
+      "mobs:voice/robot/just"
+    ]
+  },
+  "voice.robot.king": {
+    "sounds": [
+      "mobs:voice/robot/king"
+    ]
+  },
+  "voice.robot.knife": {
+    "sounds": [
+      "mobs:voice/robot/knife"
+    ]
+  },
+  "voice.robot.know": {
+    "sounds": [
+      "mobs:voice/robot/know"
+    ]
+  },
+  "voice.robot.lapis": {
+    "sounds": [
+      "mobs:voice/robot/lapis"
+    ]
+  },
+  "voice.robot.last": {
+    "sounds": [
+      "mobs:voice/robot/last"
+    ]
+  },
+  "voice.robot.later": {
+    "sounds": [
+      "mobs:voice/robot/later"
+    ]
+  },
+  "voice.robot.lava": {
+    "sounds": [
+      "mobs:voice/robot/lava"
+    ]
+  },
+  "voice.robot.left": {
+    "sounds": [
+      "mobs:voice/robot/left"
+    ]
+  },
+  "voice.robot.let": {
+    "sounds": [
+      "mobs:voice/robot/let"
+    ]
+  },
+  "voice.robot.lets": {
+    "sounds": [
+      "mobs:voice/robot/lets"
+    ]
+  },
+  "voice.robot.level": {
+    "sounds": [
+      "mobs:voice/robot/level"
+    ]
+  },
+  "voice.robot.life": {
+    "sounds": [
+      "mobs:voice/robot/life"
+    ]
+  },
+  "voice.robot.like": {
+    "sounds": [
+      "mobs:voice/robot/like"
+    ]
+  },
+  "voice.robot.listen": {
+    "sounds": [
+      "mobs:voice/robot/listen"
+    ]
+  },
+  "voice.robot.little": {
+    "sounds": [
+      "mobs:voice/robot/little"
+    ]
+  },
+  "voice.robot.long": {
+    "sounds": [
+      "mobs:voice/robot/long"
+    ]
+  },
+  "voice.robot.look": {
+    "sounds": [
+      "mobs:voice/robot/look"
+    ]
+  },
+  "voice.robot.love": {
+    "sounds": [
+      "mobs:voice/robot/love"
+    ]
+  },
+  "voice.robot.lucky": {
+    "sounds": [
+      "mobs:voice/robot/lucky"
+    ]
+  },
+  "voice.robot.made": {
+    "sounds": [
+      "mobs:voice/robot/made"
+    ]
+  },
+  "voice.robot.magger": {
+    "sounds": [
+      "mobs:voice/robot/magger"
+    ]
+  },
+  "voice.robot.make": {
+    "sounds": [
+      "mobs:voice/robot/make"
+    ]
+  },
+  "voice.robot.mallard": {
+    "sounds": [
+      "mobs:voice/robot/mallard"
+    ]
+  },
+  "voice.robot.manier": {
+    "sounds": [
+      "mobs:voice/robot/manier"
+    ]
+  },
+  "voice.robot.many": {
+    "sounds": [
+      "mobs:voice/robot/many"
+    ]
+  },
+  "voice.robot.marble": {
+    "sounds": [
+      "mobs:voice/robot/marble"
+    ]
+  },
+  "voice.robot.me": {
+    "sounds": [
+      "mobs:voice/robot/me"
+    ]
+  },
+  "voice.robot.membrane": {
+    "sounds": [
+      "mobs:voice/robot/membrane"
+    ]
+  },
+  "voice.robot.mine": {
+    "sounds": [
+      "mobs:voice/robot/mine"
+    ]
+  },
+  "voice.robot.miner": {
+    "sounds": [
+      "mobs:voice/robot/miner"
+    ]
+  },
+  "voice.robot.mob": {
+    "sounds": [
+      "mobs:voice/robot/mob"
+    ]
+  },
+  "voice.robot.mobs": {
+    "sounds": [
+      "mobs:voice/robot/mobs"
+    ]
+  },
+  "voice.robot.moldy": {
+    "sounds": [
+      "mobs:voice/robot/moldy"
+    ]
+  },
+  "voice.robot.monkey": {
+    "sounds": [
+      "mobs:voice/robot/monkey"
+    ]
+  },
+  "voice.robot.monster": {
+    "sounds": [
+      "mobs:voice/robot/monster"
+    ]
+  },
+  "voice.robot.monsters": {
+    "sounds": [
+      "mobs:voice/robot/monsters"
+    ]
+  },
+  "voice.robot.more": {
+    "sounds": [
+      "mobs:voice/robot/more"
+    ]
+  },
+  "voice.robot.morning": {
+    "sounds": [
+      "mobs:voice/robot/morning"
+    ]
+  },
+  "voice.robot.moss": {
+    "sounds": [
+      "mobs:voice/robot/moss"
+    ]
+  },
+  "voice.robot.mud": {
+    "sounds": [
+      "mobs:voice/robot/mud"
+    ]
+  },
+  "voice.robot.my": {
+    "sounds": [
+      "mobs:voice/robot/my"
+    ]
+  },
+  "voice.robot.necklace": {
+    "sounds": [
+      "mobs:voice/robot/necklace"
+    ]
+  },
+  "voice.robot.need": {
+    "sounds": [
+      "mobs:voice/robot/need"
+    ]
+  },
+  "voice.robot.netherite": {
+    "sounds": [
+      "mobs:voice/robot/netherite"
+    ]
+  },
+  "voice.robot.never": {
+    "sounds": [
+      "mobs:voice/robot/never"
+    ]
+  },
+  "voice.robot.new": {
+    "sounds": [
+      "mobs:voice/robot/new"
+    ]
+  },
+  "voice.robot.next": {
+    "sounds": [
+      "mobs:voice/robot/next"
+    ]
+  },
+  "voice.robot.nice": {
+    "sounds": [
+      "mobs:voice/robot/nice"
+    ]
+  },
+  "voice.robot.night": {
+    "sounds": [
+      "mobs:voice/robot/night"
+    ]
+  },
+  "voice.robot.no": {
+    "sounds": [
+      "mobs:voice/robot/no"
+    ]
+  },
+  "voice.robot.not": {
+    "sounds": [
+      "mobs:voice/robot/not"
+    ]
+  },
+  "voice.robot.now": {
+    "sounds": [
+      "mobs:voice/robot/now"
+    ]
+  },
+  "voice.robot.obsidian": {
+    "sounds": [
+      "mobs:voice/robot/obsidian"
+    ]
+  },
+  "voice.robot.of": {
+    "sounds": [
+      "mobs:voice/robot/of"
+    ]
+  },
+  "voice.robot.off": {
+    "sounds": [
+      "mobs:voice/robot/off"
+    ]
+  },
+  "voice.robot.ok": {
+    "sounds": [
+      "mobs:voice/robot/ok"
+    ]
+  },
+  "voice.robot.okay": {
+    "sounds": [
+      "mobs:voice/robot/okay"
+    ]
+  },
+  "voice.robot.old": {
+    "sounds": [
+      "mobs:voice/robot/old"
+    ]
+  },
+  "voice.robot.on": {
+    "sounds": [
+      "mobs:voice/robot/on"
+    ]
+  },
+  "voice.robot.one": {
+    "sounds": [
+      "mobs:voice/robot/one"
+    ]
+  },
+  "voice.robot.only": {
+    "sounds": [
+      "mobs:voice/robot/only"
+    ]
+  },
+  "voice.robot.oops": {
+    "sounds": [
+      "mobs:voice/robot/oops"
+    ]
+  },
+  "voice.robot.open": {
+    "sounds": [
+      "mobs:voice/robot/open"
+    ]
+  },
+  "voice.robot.or": {
+    "sounds": [
+      "mobs:voice/robot/or"
+    ]
+  },
+  "voice.robot.orb": {
+    "sounds": [
+      "mobs:voice/robot/orb"
+    ]
+  },
+  "voice.robot.our": {
+    "sounds": [
+      "mobs:voice/robot/our"
+    ]
+  },
+  "voice.robot.out": {
+    "sounds": [
+      "mobs:voice/robot/out"
+    ]
+  },
+  "voice.robot.over": {
+    "sounds": [
+      "mobs:voice/robot/over"
+    ]
+  },
+  "voice.robot.palm": {
+    "sounds": [
+      "mobs:voice/robot/palm"
+    ]
+  },
+  "voice.robot.paradox": {
+    "sounds": [
+      "mobs:voice/robot/paradox"
+    ]
+  },
+  "voice.robot.paralite": {
+    "sounds": [
+      "mobs:voice/robot/paralite"
+    ]
+  },
+  "voice.robot.parsalock": {
+    "sounds": [
+      "mobs:voice/robot/parsalock"
+    ]
+  },
+  "voice.robot.party": {
+    "sounds": [
+      "mobs:voice/robot/party"
+    ]
+  },
+  "voice.robot.peg": {
+    "sounds": [
+      "mobs:voice/robot/peg"
+    ]
+  },
+  "voice.robot.pickaxe": {
+    "sounds": [
+      "mobs:voice/robot/pickaxe"
+    ]
+  },
+  "voice.robot.pig": {
+    "sounds": [
+      "mobs:voice/robot/pig"
+    ]
+  },
+  "voice.robot.pink": {
+    "sounds": [
+      "mobs:voice/robot/pink"
+    ]
+  },
+  "voice.robot.pirate": {
+    "sounds": [
+      "mobs:voice/robot/pirate"
+    ]
+  },
+  "voice.robot.pirelite": {
+    "sounds": [
+      "mobs:voice/robot/pirelite"
+    ]
+  },
+  "voice.robot.piston": {
+    "sounds": [
+      "mobs:voice/robot/piston"
+    ]
+  },
+  "voice.robot.play": {
+    "sounds": [
+      "mobs:voice/robot/play"
+    ]
+  },
+  "voice.robot.player": {
+    "sounds": [
+      "mobs:voice/robot/player"
+    ]
+  },
+  "voice.robot.players": {
+    "sounds": [
+      "mobs:voice/robot/players"
+    ]
+  },
+  "voice.robot.please": {
+    "sounds": [
+      "mobs:voice/robot/please"
+    ]
+  },
+  "voice.robot.poisonous": {
+    "sounds": [
+      "mobs:voice/robot/poisonous"
+    ]
+  },
+  "voice.robot.primary": {
+    "sounds": [
+      "mobs:voice/robot/primary"
+    ]
+  },
+  "voice.robot.prime": {
+    "sounds": [
+      "mobs:voice/robot/prime"
+    ]
+  },
+  "voice.robot.prism": {
+    "sounds": [
+      "mobs:voice/robot/prism"
+    ]
+  },
+  "voice.robot.put": {
+    "sounds": [
+      "mobs:voice/robot/put"
+    ]
+  },
+  "voice.robot.queen": {
+    "sounds": [
+      "mobs:voice/robot/queen"
+    ]
+  },
+  "voice.robot.quick": {
+    "sounds": [
+      "mobs:voice/robot/quick"
+    ]
+  },
+  "voice.robot.quickly": {
+    "sounds": [
+      "mobs:voice/robot/quickly"
+    ]
+  },
+  "voice.robot.ready": {
+    "sounds": [
+      "mobs:voice/robot/ready"
+    ]
+  },
+  "voice.robot.red": {
+    "sounds": [
+      "mobs:voice/robot/red"
+    ]
+  },
+  "voice.robot.redstone": {
+    "sounds": [
+      "mobs:voice/robot/redstone"
+    ]
+  },
+  "voice.robot.restart": {
+    "sounds": [
+      "mobs:voice/robot/restart"
+    ]
+  },
+  "voice.robot.rift": {
+    "sounds": [
+      "mobs:voice/robot/rift"
+    ]
+  },
+  "voice.robot.right": {
+    "sounds": [
+      "mobs:voice/robot/right"
+    ]
+  },
+  "voice.robot.run": {
+    "sounds": [
+      "mobs:voice/robot/run"
+    ]
+  },
+  "voice.robot.sad": {
+    "sounds": [
+      "mobs:voice/robot/sad"
+    ]
+  },
+  "voice.robot.safe": {
+    "sounds": [
+      "mobs:voice/robot/safe"
+    ]
+  },
+  "voice.robot.same": {
+    "sounds": [
+      "mobs:voice/robot/same"
+    ]
+  },
+  "voice.robot.sarmoo": {
+    "sounds": [
+      "mobs:voice/robot/sarmoo"
+    ]
+  },
+  "voice.robot.say": {
+    "sounds": [
+      "mobs:voice/robot/say"
+    ]
+  },
+  "voice.robot.scared": {
+    "sounds": [
+      "mobs:voice/robot/scared"
+    ]
+  },
+  "voice.robot.scary": {
+    "sounds": [
+      "mobs:voice/robot/scary"
+    ]
+  },
+  "voice.robot.scorched": {
+    "sounds": [
+      "mobs:voice/robot/scorched"
+    ]
+  },
+  "voice.robot.scrap": {
+    "sounds": [
+      "mobs:voice/robot/scrap"
+    ]
+  },
+  "voice.robot.sculk": {
+    "sounds": [
+      "mobs:voice/robot/sculk"
+    ]
+  },
+  "voice.robot.sea": {
+    "sounds": [
+      "mobs:voice/robot/sea"
+    ]
+  },
+  "voice.robot.second": {
+    "sounds": [
+      "mobs:voice/robot/second"
+    ]
+  },
+  "voice.robot.see": {
+    "sounds": [
+      "mobs:voice/robot/see"
+    ]
+  },
+  "voice.robot.seeker": {
+    "sounds": [
+      "mobs:voice/robot/seeker"
+    ]
+  },
+  "voice.robot.server": {
+    "sounds": [
+      "mobs:voice/robot/server"
+    ]
+  },
+  "voice.robot.set": {
+    "sounds": [
+      "mobs:voice/robot/set"
+    ]
+  },
+  "voice.robot.shard": {
+    "sounds": [
+      "mobs:voice/robot/shard"
+    ]
+  },
+  "voice.robot.she": {
+    "sounds": [
+      "mobs:voice/robot/she"
+    ]
+  },
+  "voice.robot.shield": {
+    "sounds": [
+      "mobs:voice/robot/shield"
+    ]
+  },
+  "voice.robot.shovel": {
+    "sounds": [
+      "mobs:voice/robot/shovel"
+    ]
+  },
+  "voice.robot.sifter": {
+    "sounds": [
+      "mobs:voice/robot/sifter"
+    ]
+  },
+  "voice.robot.silly": {
+    "sounds": [
+      "mobs:voice/robot/silly"
+    ]
+  },
+  "voice.robot.simphtomer": {
+    "sounds": [
+      "mobs:voice/robot/simphtomer"
+    ]
+  },
+  "voice.robot.skeleton": {
+    "sounds": [
+      "mobs:voice/robot/skeleton"
+    ]
+  },
+  "voice.robot.slate": {
+    "sounds": [
+      "mobs:voice/robot/slate"
+    ]
+  },
+  "voice.robot.sleep": {
+    "sounds": [
+      "mobs:voice/robot/sleep"
+    ]
+  },
+  "voice.robot.slime": {
+    "sounds": [
+      "mobs:voice/robot/slime"
+    ]
+  },
+  "voice.robot.slow": {
+    "sounds": [
+      "mobs:voice/robot/slow"
+    ]
+  },
+  "voice.robot.small": {
+    "sounds": [
+      "mobs:voice/robot/small"
+    ]
+  },
+  "voice.robot.sniffer": {
+    "sounds": [
+      "mobs:voice/robot/sniffer"
+    ]
+  },
+  "voice.robot.so": {
+    "sounds": [
+      "mobs:voice/robot/so"
+    ]
+  },
+  "voice.robot.soil": {
+    "sounds": [
+      "mobs:voice/robot/soil"
+    ]
+  },
+  "voice.robot.some": {
+    "sounds": [
+      "mobs:voice/robot/some"
+    ]
+  },
+  "voice.robot.someone": {
+    "sounds": [
+      "mobs:voice/robot/someone"
+    ]
+  },
+  "voice.robot.soon": {
+    "sounds": [
+      "mobs:voice/robot/soon"
+    ]
+  },
+  "voice.robot.sorry": {
+    "sounds": [
+      "mobs:voice/robot/sorry"
+    ]
+  },
+  "voice.robot.soul": {
+    "sounds": [
+      "mobs:voice/robot/soul"
+    ]
+  },
+  "voice.robot.sound": {
+    "sounds": [
+      "mobs:voice/robot/sound"
+    ]
+  },
+  "voice.robot.speak": {
+    "sounds": [
+      "mobs:voice/robot/speak"
+    ]
+  },
+  "voice.robot.spear": {
+    "sounds": [
+      "mobs:voice/robot/spear"
+    ]
+  },
+  "voice.robot.spider": {
+    "sounds": [
+      "mobs:voice/robot/spider"
+    ]
+  },
+  "voice.robot.spike": {
+    "sounds": [
+      "mobs:voice/robot/spike"
+    ]
+  },
+  "voice.robot.spikes": {
+    "sounds": [
+      "mobs:voice/robot/spikes"
+    ]
+  },
+  "voice.robot.squog": {
+    "sounds": [
+      "mobs:voice/robot/squog"
+    ]
+  },
+  "voice.robot.staff": {
+    "sounds": [
+      "mobs:voice/robot/staff"
+    ]
+  },
+  "voice.robot.star": {
+    "sounds": [
+      "mobs:voice/robot/star"
+    ]
+  },
+  "voice.robot.stars": {
+    "sounds": [
+      "mobs:voice/robot/stars"
+    ]
+  },
+  "voice.robot.start": {
+    "sounds": [
+      "mobs:voice/robot/start"
+    ]
+  },
+  "voice.robot.started": {
+    "sounds": [
+      "mobs:voice/robot/started"
+    ]
+  },
+  "voice.robot.stay": {
+    "sounds": [
+      "mobs:voice/robot/stay"
+    ]
+  },
+  "voice.robot.stone": {
+    "sounds": [
+      "mobs:voice/robot/stone"
+    ]
+  },
+  "voice.robot.stop": {
+    "sounds": [
+      "mobs:voice/robot/stop"
+    ]
+  },
+  "voice.robot.stray": {
+    "sounds": [
+      "mobs:voice/robot/stray"
+    ]
+  },
+  "voice.robot.strong": {
+    "sounds": [
+      "mobs:voice/robot/strong"
+    ]
+  },
+  "voice.robot.sulter": {
+    "sounds": [
+      "mobs:voice/robot/sulter"
+    ]
+  },
+  "voice.robot.summoner": {
+    "sounds": [
+      "mobs:voice/robot/summoner"
+    ]
+  },
+  "voice.robot.swim": {
+    "sounds": [
+      "mobs:voice/robot/swim"
+    ]
+  },
+  "voice.robot.sword": {
+    "sounds": [
+      "mobs:voice/robot/sword"
+    ]
+  },
+  "voice.robot.take": {
+    "sounds": [
+      "mobs:voice/robot/take"
+    ]
+  },
+  "voice.robot.talk": {
+    "sounds": [
+      "mobs:voice/robot/talk"
+    ]
+  },
+  "voice.robot.team": {
+    "sounds": [
+      "mobs:voice/robot/team"
+    ]
+  },
+  "voice.robot.tell": {
+    "sounds": [
+      "mobs:voice/robot/tell"
+    ]
+  },
+  "voice.robot.template": {
+    "sounds": [
+      "mobs:voice/robot/template"
+    ]
+  },
+  "voice.robot.ten": {
+    "sounds": [
+      "mobs:voice/robot/ten"
+    ]
+  },
+  "voice.robot.tentacle": {
+    "sounds": [
+      "mobs:voice/robot/tentacle"
+    ]
+  },
+  "voice.robot.thank": {
+    "sounds": [
+      "mobs:voice/robot/thank"
+    ]
+  },
+  "voice.robot.thanks": {
+    "sounds": [
+      "mobs:voice/robot/thanks"
+    ]
+  },
+  "voice.robot.that": {
+    "sounds": [
+      "mobs:voice/robot/that"
+    ]
+  },
+  "voice.robot.thats": {
+    "sounds": [
+      "mobs:voice/robot/thats"
+    ]
+  },
+  "voice.robot.the": {
+    "sounds": [
+      "mobs:voice/robot/the"
+    ]
+  },
+  "voice.robot.them": {
+    "sounds": [
+      "mobs:voice/robot/them"
+    ]
+  },
+  "voice.robot.then": {
+    "sounds": [
+      "mobs:voice/robot/then"
+    ]
+  },
+  "voice.robot.there": {
+    "sounds": [
+      "mobs:voice/robot/there"
+    ]
+  },
+  "voice.robot.these": {
+    "sounds": [
+      "mobs:voice/robot/these"
+    ]
+  },
+  "voice.robot.they": {
+    "sounds": [
+      "mobs:voice/robot/they"
+    ]
+  },
+  "voice.robot.think": {
+    "sounds": [
+      "mobs:voice/robot/think"
+    ]
+  },
+  "voice.robot.this": {
+    "sounds": [
+      "mobs:voice/robot/this"
+    ]
+  },
+  "voice.robot.those": {
+    "sounds": [
+      "mobs:voice/robot/those"
+    ]
+  },
+  "voice.robot.three": {
+    "sounds": [
+      "mobs:voice/robot/three"
+    ]
+  },
+  "voice.robot.throwing": {
+    "sounds": [
+      "mobs:voice/robot/throwing"
+    ]
+  },
+  "voice.robot.time": {
+    "sounds": [
+      "mobs:voice/robot/time"
+    ]
+  },
+  "voice.robot.tired": {
+    "sounds": [
+      "mobs:voice/robot/tired"
+    ]
+  },
+  "voice.robot.to": {
+    "sounds": [
+      "mobs:voice/robot/to"
+    ]
+  },
+  "voice.robot.today": {
+    "sounds": [
+      "mobs:voice/robot/today"
+    ]
+  },
+  "voice.robot.tomorrow": {
+    "sounds": [
+      "mobs:voice/robot/tomorrow"
+    ]
+  },
+  "voice.robot.too": {
+    "sounds": [
+      "mobs:voice/robot/too"
+    ]
+  },
+  "voice.robot.tooth": {
+    "sounds": [
+      "mobs:voice/robot/tooth"
+    ]
+  },
+  "voice.robot.totem": {
+    "sounds": [
+      "mobs:voice/robot/totem"
+    ]
+  },
+  "voice.robot.trap": {
+    "sounds": [
+      "mobs:voice/robot/trap"
+    ]
+  },
+  "voice.robot.tropical": {
+    "sounds": [
+      "mobs:voice/robot/tropical"
+    ]
+  },
+  "voice.robot.tuff": {
+    "sounds": [
+      "mobs:voice/robot/tuff"
+    ]
+  },
+  "voice.robot.twisted": {
+    "sounds": [
+      "mobs:voice/robot/twisted"
+    ]
+  },
+  "voice.robot.two": {
+    "sounds": [
+      "mobs:voice/robot/two"
+    ]
+  },
+  "voice.robot.under": {
+    "sounds": [
+      "mobs:voice/robot/under"
+    ]
+  },
+  "voice.robot.up": {
+    "sounds": [
+      "mobs:voice/robot/up"
+    ]
+  },
+  "voice.robot.upgrade": {
+    "sounds": [
+      "mobs:voice/robot/upgrade"
+    ]
+  },
+  "voice.robot.urchin": {
+    "sounds": [
+      "mobs:voice/robot/urchin"
+    ]
+  },
+  "voice.robot.us": {
+    "sounds": [
+      "mobs:voice/robot/us"
+    ]
+  },
+  "voice.robot.use": {
+    "sounds": [
+      "mobs:voice/robot/use"
+    ]
+  },
+  "voice.robot.very": {
+    "sounds": [
+      "mobs:voice/robot/very"
+    ]
+  },
+  "voice.robot.village": {
+    "sounds": [
+      "mobs:voice/robot/village"
+    ]
+  },
+  "voice.robot.villager": {
+    "sounds": [
+      "mobs:voice/robot/villager"
+    ]
+  },
+  "voice.robot.voice": {
+    "sounds": [
+      "mobs:voice/robot/voice"
+    ]
+  },
+  "voice.robot.wait": {
+    "sounds": [
+      "mobs:voice/robot/wait"
+    ]
+  },
+  "voice.robot.wake": {
+    "sounds": [
+      "mobs:voice/robot/wake"
+    ]
+  },
+  "voice.robot.walk": {
+    "sounds": [
+      "mobs:voice/robot/walk"
+    ]
+  },
+  "voice.robot.want": {
+    "sounds": [
+      "mobs:voice/robot/want"
+    ]
+  },
+  "voice.robot.warning": {
+    "sounds": [
+      "mobs:voice/robot/warning"
+    ]
+  },
+  "voice.robot.warped": {
+    "sounds": [
+      "mobs:voice/robot/warped"
+    ]
+  },
+  "voice.robot.warrior": {
+    "sounds": [
+      "mobs:voice/robot/warrior"
+    ]
+  },
+  "voice.robot.was": {
+    "sounds": [
+      "mobs:voice/robot/was"
+    ]
+  },
+  "voice.robot.watch": {
+    "sounds": [
+      "mobs:voice/robot/watch"
+    ]
+  },
+  "voice.robot.water": {
+    "sounds": [
+      "mobs:voice/robot/water"
+    ]
+  },
+  "voice.robot.we": {
+    "sounds": [
+      "mobs:voice/robot/we"
+    ]
+  },
+  "voice.robot.weak": {
+    "sounds": [
+      "mobs:voice/robot/weak"
+    ]
+  },
+  "voice.robot.welcome": {
+    "sounds": [
+      "mobs:voice/robot/welcome"
+    ]
+  },
+  "voice.robot.went": {
+    "sounds": [
+      "mobs:voice/robot/went"
+    ]
+  },
+  "voice.robot.what": {
+    "sounds": [
+      "mobs:voice/robot/what"
+    ]
+  },
+  "voice.robot.whats": {
+    "sounds": [
+      "mobs:voice/robot/whats"
+    ]
+  },
+  "voice.robot.when": {
+    "sounds": [
+      "mobs:voice/robot/when"
+    ]
+  },
+  "voice.robot.where": {
+    "sounds": [
+      "mobs:voice/robot/where"
+    ]
+  },
+  "voice.robot.which": {
+    "sounds": [
+      "mobs:voice/robot/which"
+    ]
+  },
+  "voice.robot.who": {
+    "sounds": [
+      "mobs:voice/robot/who"
+    ]
+  },
+  "voice.robot.whoa": {
+    "sounds": [
+      "mobs:voice/robot/whoa"
+    ]
+  },
+  "voice.robot.why": {
+    "sounds": [
+      "mobs:voice/robot/why"
+    ]
+  },
+  "voice.robot.wicked": {
+    "sounds": [
+      "mobs:voice/robot/wicked"
+    ]
+  },
+  "voice.robot.wielder": {
+    "sounds": [
+      "mobs:voice/robot/wielder"
+    ]
+  },
+  "voice.robot.will": {
+    "sounds": [
+      "mobs:voice/robot/will"
+    ]
+  },
+  "voice.robot.win": {
+    "sounds": [
+      "mobs:voice/robot/win"
+    ]
+  },
+  "voice.robot.with": {
+    "sounds": [
+      "mobs:voice/robot/with"
+    ]
+  },
+  "voice.robot.wont": {
+    "sounds": [
+      "mobs:voice/robot/wont"
+    ]
+  },
+  "voice.robot.world": {
+    "sounds": [
+      "mobs:voice/robot/world"
+    ]
+  },
+  "voice.robot.would": {
+    "sounds": [
+      "mobs:voice/robot/would"
+    ]
+  },
+  "voice.robot.wow": {
+    "sounds": [
+      "mobs:voice/robot/wow"
+    ]
+  },
+  "voice.robot.yay": {
+    "sounds": [
+      "mobs:voice/robot/yay"
+    ]
+  },
+  "voice.robot.yellow": {
+    "sounds": [
+      "mobs:voice/robot/yellow"
+    ]
+  },
+  "voice.robot.yes": {
+    "sounds": [
+      "mobs:voice/robot/yes"
+    ]
+  },
+  "voice.robot.you": {
+    "sounds": [
+      "mobs:voice/robot/you"
+    ]
+  },
+  "voice.robot.your": {
+    "sounds": [
+      "mobs:voice/robot/your"
+    ]
+  },
+  "voice.robot.zombie": {
+    "sounds": [
+      "mobs:voice/robot/zombie"
     ]
   }
 }

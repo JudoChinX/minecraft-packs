@@ -7,6 +7,26 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.46.0] - 2026-12-07
+
+The mobs pack's 40th batch: the Voice Box says real words.
+
+### Added
+
+- `mobs` pack: the Voice Box's word clips, 429 words in four voices (girl, boy, robot, alien), 1716 files under `assets/mobs/sounds/voice/<voice>/<word>.ogg`, about 8.7 MB. Synthesized offline with Piper (`en_US-arctic-medium`, CMU ARCTIC speakers slt and bdl), fine-tuned from a base model trained on Hi-Fi TTS by Evelina Bakhturina, Vitaly Lavrukhin, Boris Ginsburg and Yang Zhang (NVIDIA, https://www.openslr.org/109/, CC BY 4.0); modified renderings.
+- `mobs` pack: `assets/mobs/sounds/voice/CREDITS.txt`, the voices' credits and the CMU ARCTIC licence notice.
+
+### Changed
+
+- `mobs` pack: `assets/mobs/sounds.json` registers each word clip as `mobs:voice.<voice>.<word>`. Every other existing model, texture and item is unchanged, and so is the pack icon.
+- NOTICE: the voice clips' licences.
+
+### Removed
+
+- `mobs` pack: the 16 babble clips of 0.43.0 (`assets/mobs/sounds/voice/<voice>_<n>.ogg`).
+
+minecraft-ref: c91ac8410b07c6380bee868adf368988093e93b4
+
 ## [0.45.0] - 2026-12-06
 
 The mobs pack's 39th batch: the Endersent redrawn after Daxton's picture.

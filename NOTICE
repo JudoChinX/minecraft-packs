@@ -33,5 +33,15 @@ project's own palm slab and palm planks models. Since 0.26.0 its tripwire
 blockstate likewise names only the vanilla minecraft:block/tripwire_* models
 and this project's own spike trap models.
 
+Since 0.46.0 the mobs pack also carries the Voice Box's word clips
+(packs/mobs/files/assets/mobs/sounds/voice/). They are not Mojang's and not
+this project's own: they are modified renderings of a synthetic voice, Piper's
+en_US-arctic-medium (speakers slt and bdl of the CMU ARCTIC speech databases,
+Carnegie Mellon University, under the CMU ARCTIC licence), fine-tuned from a
+base model trained on Hi-Fi TTS (Bakhturina, Lavrukhin, Ginsburg and Zhang,
+NVIDIA, https://www.openslr.org/109/, CC BY 4.0). Neither the MIT License nor
+Mojang's terms cover them; their credits and the CMU ARCTIC notice ship beside
+them in the pack, in assets/mobs/sounds/voice/CREDITS.txt.
+
 NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR
 MICROSOFT.

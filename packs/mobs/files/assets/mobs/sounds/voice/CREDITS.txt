@@ -1,0 +1,32 @@
+Voice Box word clips (assets/mobs/sounds/voice/)
+
+These clips are modified renderings (resampled, trimmed, pitch-shifted, filtered and compressed) of a synthetic voice.
+
+Voice model: Piper en_US-arctic-medium (https://huggingface.co/rhasspy/piper-voices), speakers slt and bdl of the
+CMU ARCTIC speech databases, Carnegie Mellon University, http://www.festvox.org/cmu_arctic/
+Fine-tuned from Piper's hifi_tts_92 base, trained on Hi-Fi TTS by Evelina Bakhturina, Vitaly Lavrukhin, Boris Ginsburg
+and Yang Zhang (NVIDIA), https://www.openslr.org/109/, licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Speech engine: piper-tts 1.9.0 (GPL-3.0-or-later; no engine code is in this pack).
+
+CMU ARCTIC licence:
+
+                     Carnegie Mellon University
+                        Copyright (c) 2004
+                        All Rights Reserved.
+
+Permission to use, copy, modify, and licence this software and its
+documentation for any purpose, is hereby granted without fee,
+subject to the following conditions:
+ 1. The code must retain the above copyright notice, this list of
+    conditions and the following disclaimer.
+ 2. Any modifications must be clearly marked as such.
+ 3. Original authors' names are not deleted.
+
+THE AUTHORS OF THIS WORK DISCLAIM ALL WARRANTIES WITH REGARD TO
+THIS SOFTWARE, INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY
+AND FITNESS, IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY
+SPECIAL, INDIRECT OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN
+AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION,
+ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
+THIS SOFTWARE.
