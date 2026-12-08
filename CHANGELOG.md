@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.46.1] - 2026-12-07
+
+minecraft-ref: 5a07dcc26942b52d6947b630d47ce8ac5aa313c1
+
+### Changed
+
+- New model Test Moves, drawn by Daxton.
+
 ## [0.46.0] - 2026-12-07
 
 The mobs pack's 40th batch: the Voice Box says real words.
