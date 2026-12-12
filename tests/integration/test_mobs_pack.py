@@ -103,6 +103,12 @@ _ITEMS = (
     'paradox_shard',
     'restart_shard',
     'voice_template_level_1',
+    'nebula_crown',
+    'nebula_crown_fragment',
+    'nebula_fist',
+    'nebula_shard',
+    'paragoo_prism',
+    'paragoo_sword',
 )
 _MODELS = (
     'blob',
@@ -191,6 +197,11 @@ _MODELS = (
     'built_cyclopethic',
     'upl_redstone_golem_minecraft',
     'upl_skeleton_warrior',
+    'corrupted',
+    'duality_paracock',
+    'nebula',
+    'paracock',
+    'paradox',
 )
 _BLOCKS = (
     'moldy_oak_planks',

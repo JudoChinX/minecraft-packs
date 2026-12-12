@@ -9,34 +9,6 @@
       },
       "then_run": {
         "sequence": [
-          {
-            "if_true": {
-              "biome_is": "paradox:the_rift",
-              "type": "minecraft:biome"
-            },
-            "then_run": {
-              "if_true": "minecraft:on_floor",
-              "then_run": {
-                "if_true": "minecraft:not_underwater",
-                "then_run": {
-                  "if_true": {
-                    "max_threshold": 10,
-                    "min_threshold": 0.3,
-                    "noise": "minecraft:surface",
-                    "type": "minecraft:noise_threshold"
-                  },
-                  "then_run": {
-                    "result_state": "minecraft:moss_block",
-                    "type": "minecraft:block"
-                  },
-                  "type": "minecraft:condition"
-                },
-                "type": "minecraft:condition"
-              },
-              "type": "minecraft:condition"
-            },
-            "type": "minecraft:condition"
-          },
           "minecraft:overworld/surface"
         ],
         "type": "minecraft:sequence"

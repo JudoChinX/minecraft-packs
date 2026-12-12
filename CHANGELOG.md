@@ -7,6 +7,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.47.0] - 2026-12-12
+
+The mobs pack's batches 42 and 43 (shipped together): the Paradox Rift's four new mobs and the ten Rift blocks' own sounds, then the Nebula, its crown and the Paragoo Sword; and the Rift data pack without its green moss patches.
+
+### Added
+
+- `mobs` pack: five more mobs as BetterModel 3.5.0 display models — the Paracock, the Duality Paracock (the Paracock's colours inverted), the Paradox, the Corrupted and the Nebula; and six items, the Nebula Crown (`mobs:nebula_crown`), the Nebula Crown Fragment (`mobs:nebula_crown_fragment`), the Nebula Fist (`mobs:nebula_fist`), the Nebula Shard (`mobs:nebula_shard`), the Paragoo Prism (`mobs:paragoo_prism`) and the Paragoo Sword (`mobs:paragoo_sword`), all original art.
+- `mobs` pack: the Nebula Crown's worn look, `assets/mobs/equipment/nebula_crown.json` and `assets/mobs/textures/entity/equipment/humanoid/nebula_crown.png`.
+- `mobs` pack: a place and a break sound for each of the ten Paradox Rift blocks (paradox moss, fire mud, warped moss, rift stone, slate, tuff, basalt, marble, soil and gravel), `assets/mobs/sounds/block/<block>/place.ogg` and `break.ogg`: original procedural synthesis, no third-party audio.
+
+### Changed
+
+- `mobs` pack: `assets/mobs/sounds.json` gains the twenty `mobs:block.<block>.place|break` events. Every other existing model, texture and item is unchanged, and so is the pack icon.
+- `rift` data pack: the surface rule no longer lays patches of moss block on the east half (`paradox:the_rift`), so chunks generated from this version on have none (minecraft/ideas#46); existing chunks keep theirs. The live server still loads `rift-0.38.0.zip` until its `DATAPACKS` entry is moved to this release, a separate step.
+
+minecraft-ref: d83491cc12c42f400c07d3d5b97f15ebe5ccdf54
+
 ## [0.46.2] - 2026-12-07
 
 minecraft-ref: 65c102f08b39d9e29eb2bb0fa7e8e80bedf9ba6a

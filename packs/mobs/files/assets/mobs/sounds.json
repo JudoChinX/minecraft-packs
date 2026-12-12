@@ -1,4 +1,104 @@
 {
+  "block.fire_mud.break": {
+    "sounds": [
+      "mobs:block/fire_mud/break"
+    ]
+  },
+  "block.fire_mud.place": {
+    "sounds": [
+      "mobs:block/fire_mud/place"
+    ]
+  },
+  "block.paradox_moss.break": {
+    "sounds": [
+      "mobs:block/paradox_moss/break"
+    ]
+  },
+  "block.paradox_moss.place": {
+    "sounds": [
+      "mobs:block/paradox_moss/place"
+    ]
+  },
+  "block.rift_basalt.break": {
+    "sounds": [
+      "mobs:block/rift_basalt/break"
+    ]
+  },
+  "block.rift_basalt.place": {
+    "sounds": [
+      "mobs:block/rift_basalt/place"
+    ]
+  },
+  "block.rift_gravel.break": {
+    "sounds": [
+      "mobs:block/rift_gravel/break"
+    ]
+  },
+  "block.rift_gravel.place": {
+    "sounds": [
+      "mobs:block/rift_gravel/place"
+    ]
+  },
+  "block.rift_marble.break": {
+    "sounds": [
+      "mobs:block/rift_marble/break"
+    ]
+  },
+  "block.rift_marble.place": {
+    "sounds": [
+      "mobs:block/rift_marble/place"
+    ]
+  },
+  "block.rift_slate.break": {
+    "sounds": [
+      "mobs:block/rift_slate/break"
+    ]
+  },
+  "block.rift_slate.place": {
+    "sounds": [
+      "mobs:block/rift_slate/place"
+    ]
+  },
+  "block.rift_soil.break": {
+    "sounds": [
+      "mobs:block/rift_soil/break"
+    ]
+  },
+  "block.rift_soil.place": {
+    "sounds": [
+      "mobs:block/rift_soil/place"
+    ]
+  },
+  "block.rift_stone.break": {
+    "sounds": [
+      "mobs:block/rift_stone/break"
+    ]
+  },
+  "block.rift_stone.place": {
+    "sounds": [
+      "mobs:block/rift_stone/place"
+    ]
+  },
+  "block.rift_tuff.break": {
+    "sounds": [
+      "mobs:block/rift_tuff/break"
+    ]
+  },
+  "block.rift_tuff.place": {
+    "sounds": [
+      "mobs:block/rift_tuff/place"
+    ]
+  },
+  "block.warped_moss.break": {
+    "sounds": [
+      "mobs:block/warped_moss/break"
+    ]
+  },
+  "block.warped_moss.place": {
+    "sounds": [
+      "mobs:block/warped_moss/place"
+    ]
+  },
   "voice.alien.a": {
     "sounds": [
       "mobs:voice/alien/a"
