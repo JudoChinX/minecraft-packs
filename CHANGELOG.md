@@ -22,7 +22,7 @@ The mobs pack's batches 42 and 43 (shipped together): the Paradox Rift's four ne
 - `mobs` pack: `assets/mobs/sounds.json` gains the twenty `mobs:block.<block>.place|break` events. Every other existing model, texture and item is unchanged, and so is the pack icon.
 - `rift` data pack: the surface rule no longer lays patches of moss block on the east half (`paradox:the_rift`), so chunks generated from this version on have none (minecraft/ideas#46); existing chunks keep theirs. The live server still loads `rift-0.38.0.zip` until its `DATAPACKS` entry is moved to this release, a separate step.
 
-minecraft-ref: d83491cc12c42f400c07d3d5b97f15ebe5ccdf54
+minecraft-ref: 3b7120ae9f52ecefe1ef4b61a9e003c3777f3b66
 
 ## [0.46.2] - 2026-12-07
 
