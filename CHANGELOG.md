@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.47.2] - 2026-12-12
+
+minecraft-ref: 0c5aa34fcde6667203d83544d36a74b288cf3662
+
+### Changed
+
+- New structure Abandoned Pillager Camp, built by Daxton.
+
 ## [0.47.1] - 2026-12-12
 
 minecraft-ref: c1a39525025660342ef9984818fa72d458a36675
