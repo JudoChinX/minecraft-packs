@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.47.5] - 2026-12-12
+
+minecraft-ref: 7750191f6dcf3779dfc8ddc8880dd035e684697a
+
+### Changed
+
+- New structure Mud Ruin, built by Daxton.
+
 ## [0.47.4] - 2026-12-12
 
 minecraft-ref: 46b36e5fd85a8b0b0cf1a17bafe1f9ffc42357da
