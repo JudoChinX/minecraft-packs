@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.47.4] - 2026-12-12
+
+minecraft-ref: 46b36e5fd85a8b0b0cf1a17bafe1f9ffc42357da
+
+### Changed
+
+- Undid v0.47.3.
+
 ## [0.47.3] - 2026-12-12
 
 minecraft-ref: d810c90fff4a0f4a5e8d707712e3ae94821c7d7e
