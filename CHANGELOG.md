@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.47.1] - 2026-12-12
+
+minecraft-ref: c1a39525025660342ef9984818fa72d458a36675
+
+### Changed
+
+- New burner skin, painted by Daxton.
+
 ## [0.47.0] - 2026-12-12
 
 The mobs pack's batches 42 and 43 (shipped together): the Paradox Rift's four new mobs and the ten Rift blocks' own sounds, then the Nebula, its crown and the Paragoo Sword; and the Rift data pack without its green moss patches.
