@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.48.1] - 2026-12-13
+
+minecraft-ref: 445736c482a46c96c1570d7913b0c1114369f952
+
+### Changed
+
+- New Nebula skin, painted by Daxton.
+
 ## [0.48.0] - 2026-12-13
 
 The mobs pack's 44th batch: the Licker, and the Nebula redrawn.
