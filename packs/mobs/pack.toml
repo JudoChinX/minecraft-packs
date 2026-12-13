@@ -11,11 +11,11 @@
 # Anemone (pink, blue, yellow and red), the Frilled Anemone, the Mallard Duck, the Crab (blue, green and
 # red), the Scorched, the Illadator, the Sword Illadator, the Sea Urchin, the Paradox Seeker, the Hunter, the Sulter,
 # the Archer, the Prime Illusioner, the Manier, the Blub, the Dark Dip Blub, the Dip Blub, the Crystallized Enderman,
-# the Endersent, the Corrupted, the Duality Paracock, the Nebula and the Paracock; nineteen item models (assets/mobs/):
-# Jello, the Harmonizer Tentacle, the Cooked Harmonizer Tentacle, the Tropical Slime, the Orb of Dominance, the Ancient
-# Callings, the Cutlass, the Peg Leg, the Crocofang Tooth, the Throwing Knife, the Coconut, the Redstone Golem Head and
-# its glowing-eyes twin, the Wicked Geomancer's Necklace, the Banana, the Illager Crown (also worn, through
-# assets/mobs/equipment/), the Junk Axe, the Sand Dust, and the Moldy Oak Planks (a block model,
+# the Endersent, the Corrupted, the Duality Paracock, the Nebula, the Paracock and the Licker; nineteen item models
+# (assets/mobs/): Jello, the Harmonizer Tentacle, the Cooked Harmonizer Tentacle, the Tropical Slime, the Orb of
+# Dominance, the Ancient Callings, the Cutlass, the Peg Leg, the Crocofang Tooth, the Throwing Knife, the Coconut, the
+# Redstone Golem Head and its glowing-eyes twin, the Wicked Geomancer's Necklace, the Banana, the Illager Crown (also
+# worn, through assets/mobs/equipment/), the Junk Axe, the Sand Dust, and the Moldy Oak Planks (a block model,
 # assets/mobs/models/block/); the items atlas (assets/minecraft/atlases/items.json), which gives the illagers' and the
 # pirates' heads the client's own pillager texture and the Hopping Pig the client's own pig texture by name, so the pack
 # ships no Mojang pixels; the mushroom stem's blockstate (assets/minecraft/blockstates/mushroom_stem.json), vanilla's

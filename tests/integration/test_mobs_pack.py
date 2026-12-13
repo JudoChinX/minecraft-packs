@@ -202,6 +202,7 @@ _MODELS = (
     'nebula',
     'paracock',
     'paradox',
+    'licker',
 )
 _BLOCKS = (
     'moldy_oak_planks',

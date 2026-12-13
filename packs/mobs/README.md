@@ -66,6 +66,7 @@ Every custom mob look on the server this repository serves, as one resource pack
   original voice clips (boy, girl, robot and alien, four each, in `assets/mobs/sounds/voice/`).
 - **Daxton's 43rd batch**, from the same pipeline: the Corrupted, the Duality Paracock, the Nebula, the Paracock and
   the Paradox.
+- **Daxton's 44th batch**, from the same pipeline: the Licker, and the Nebula redrawn (crystal crown, plated shoulders).
 - **The Paradox Rift rework** (0.36.0), from the same pipeline: the Prime Illusioner, and the Paradox Pickaxe, Prism and Prism Shard items.
 - **The Iceologer's look** (0.37.0), from the same pipeline: the Iceologer redrawn with its own original face (glowing red eyes in an ice-blue ring), no longer the illager face.
 - **The Paradox Rift refinement** (0.38.0), from the same pipeline: the Manier, and the Paradox Moss, Fire Mud and Warped

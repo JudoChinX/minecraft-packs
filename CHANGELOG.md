@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.48.0] - 2026-12-13
+
+The mobs pack's 44th batch: the Licker, and the Nebula redrawn.
+
+### Added
+
+- `mobs` pack: the Licker as a BetterModel 3.5.0 display model.
+
+### Changed
+
+- `mobs` pack: the Nebula redrawn closer to its reference picture, a tall crystal crown with wings, plated shoulders, icicles and floating fists. `nebula_body_1.json`, `nebula_crown_1.json`, `nebula_fist_l_1.json`, `nebula_fist_r_1.json`, `nebula_head_1.json`, `nebula_icicles_back_1.json`, `nebula_icicles_front_1.json`, `nebula_nebula.png` and the Nebula Fist's `nebula_fist.png` change, and `nebula_crown_wing_l`, `nebula_crown_wing_r`, `nebula_shoulder_l` and `nebula_shoulder_r` (item and model files) are added. Every other existing model, texture and item is unchanged, and so is the pack icon.
+
+minecraft-ref: e3001889567e61b2f6d7a1f31b03e853f3ccdcc1
+
 ## [0.47.5] - 2026-12-12
 
 minecraft-ref: 7750191f6dcf3779dfc8ddc8880dd035e684697a
