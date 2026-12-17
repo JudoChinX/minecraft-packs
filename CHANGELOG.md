@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.48.2] - 2026-12-17
+
+minecraft-ref: 2a8eb1b8a4dcd55ae303ecf1903d7dcdaaefcc53
+
+### Changed
+
+- New structure Magma Geyser, built by Daxton.
+
 ## [0.48.1] - 2026-12-13
 
 minecraft-ref: 445736c482a46c96c1570d7913b0c1114369f952
