@@ -195,8 +195,6 @@ _MODELS = (
     'endersent',
     'built_arcnoze',
     'built_cyclopethic',
-    'upl_redstone_golem_minecraft',
-    'upl_skeleton_warrior',
     'corrupted',
     'duality_paracock',
     'nebula',
@@ -204,6 +202,8 @@ _MODELS = (
     'paradox',
     'licker',
 )
+# Uploaded models are whatever files sit in built-mobs/ (uploads come and go through a web page), never a fixed list.
+_UPLOADS = tuple(sorted(path.stem for path in (REPO_ROOT / 'built-mobs').glob('upl_*.bbmodel')))
 _BLOCKS = (
     'moldy_oak_planks',
     'fertilized_sand',
@@ -524,6 +524,22 @@ def test_tripwire_draws_the_trap_only_when_disarmed() -> None:
 def test_every_mob_has_display_models(model: str) -> None:
     """Test BetterModel's output carries item definitions for every mob."""
     assert list((_ASSETS / 'bettermodel' / 'items' / 'model').glob(f'{model}_*.json'))
+
+
+@pytest.mark.parametrize('model', _UPLOADS)
+def test_every_upload_has_display_models(model: str) -> None:
+    """Test BetterModel's output carries item definitions for every uploaded model in ``built-mobs/``."""
+    assert list((_ASSETS / 'bettermodel' / 'items' / 'model').glob(f'{model}_*.json'))
+
+
+def test_every_upload_display_model_belongs_to_an_upload() -> None:
+    """Test every ``upl_`` model BetterModel's item files name is a ``built-mobs/`` upload, so a half-removed upload fails."""
+    orphans = [
+        path.name
+        for path in sorted((_ASSETS / 'bettermodel' / 'items' / 'model').glob('upl_*.json'))
+        if not any(path.name.startswith(f'{model}_') for model in _UPLOADS)
+    ]
+    assert not orphans
 
 
 def test_every_reference_resolves() -> None:
