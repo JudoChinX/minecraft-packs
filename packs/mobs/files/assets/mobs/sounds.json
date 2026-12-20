@@ -99,11 +99,6 @@
       "mobs:block/warped_moss/place"
     ]
   },
-  "rec.test_p3": {
-    "sounds": [
-      "mobs:rec/test_p3"
-    ]
-  },
   "voice.alien.a": {
     "sounds": [
       "mobs:voice/alien/a"
