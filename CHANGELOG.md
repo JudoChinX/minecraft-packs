@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.48.6] - 2026-12-20
+
+minecraft-ref: dd31c360a07088b70ef29ea932a3b79626024416
+
+### Changed
+
+- New model Test P3 B, drawn by Daxton.
+
 ## [0.48.5] - 2026-12-20
 
 minecraft-ref: 85dd71bd84efc7d67b7980816ebd8228fd716a85
