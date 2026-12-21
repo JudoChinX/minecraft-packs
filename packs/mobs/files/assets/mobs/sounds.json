@@ -99,6 +99,11 @@
       "mobs:block/warped_moss/place"
     ]
   },
+  "rec.corrupted": {
+    "sounds": [
+      "mobs:rec/corrupted"
+    ]
+  },
   "rec.duality_paracock": {
     "sounds": [
       "mobs:rec/duality_paracock"
