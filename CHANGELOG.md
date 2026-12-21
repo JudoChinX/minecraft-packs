@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.48.12] - 2026-12-21
+
+minecraft-ref: eb17762d966b76f5fa80be0658ab70ccc4a70412
+
+### Changed
+
+- New sound Duality Paracock, recorded by Daxton.
+
 ## [0.48.11] - 2026-12-21
 
 minecraft-ref: f2bf43f02a51b913ec4cd90831a3230128e9cd7a
