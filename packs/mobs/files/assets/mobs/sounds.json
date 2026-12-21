@@ -109,6 +109,11 @@
       "mobs:rec/paracock"
     ]
   },
+  "rec.paradox": {
+    "sounds": [
+      "mobs:rec/paradox"
+    ]
+  },
   "voice.alien.a": {
     "sounds": [
       "mobs:voice/alien/a"

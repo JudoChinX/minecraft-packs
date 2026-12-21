@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.48.13] - 2026-12-21
+
+minecraft-ref: 4c438e58ac4ca12405a0fd2d56a4ad23a73a6566
+
+### Changed
+
+- New sound Paradox, recorded by Daxton.
+
 ## [0.48.12] - 2026-12-21
 
 minecraft-ref: eb17762d966b76f5fa80be0658ab70ccc4a70412
