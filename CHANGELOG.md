@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.48.11] - 2026-12-21
+
+minecraft-ref: f2bf43f02a51b913ec4cd90831a3230128e9cd7a
+
+### Changed
+
+- New sound Paracock, made by Daxton.
+
 ## [0.48.10] - 2026-12-20
 
 minecraft-ref: 610093a3f5375def11bc5046babfb99cc86e41f1
