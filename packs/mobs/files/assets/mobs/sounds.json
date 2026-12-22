@@ -119,6 +119,11 @@
       "mobs:rec/paradox"
     ]
   },
+  "rec.test_ac_beep": {
+    "sounds": [
+      "mobs:rec/test_ac_beep"
+    ]
+  },
   "voice.alien.a": {
     "sounds": [
       "mobs:voice/alien/a"

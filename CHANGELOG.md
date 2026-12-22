@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.48.15] - 2026-12-21
+
+minecraft-ref: ee517fe7631a87d8d31e4c866d187e84ea95947e
+
+### Changed
+
+- New sound Test Ac Beep, recorded by Daxton.
+
 ## [0.48.14] - 2026-12-21
 
 minecraft-ref: 3b8ee5e09df2cdbc112dc5ee8b79fce3884b0ba1
