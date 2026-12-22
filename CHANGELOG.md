@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.48.16] - 2026-12-21
+
+minecraft-ref: 6cfee3f839bdbf8ff6d9fb94abf992dab5faaed1
+
+### Changed
+
+- New sound Test Ac Tone, recorded by Daxton.
+
 ## [0.48.15] - 2026-12-21
 
 minecraft-ref: ee517fe7631a87d8d31e4c866d187e84ea95947e
