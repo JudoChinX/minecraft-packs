@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.48.17] - 2026-12-21
+
+minecraft-ref: 2d352f4715e49b0ca6ba6ee82302e1361adb67e1
+
+### Changed
+
+- Removed sound Test Ac Beep.
+
 ## [0.48.16] - 2026-12-21
 
 minecraft-ref: 6cfee3f839bdbf8ff6d9fb94abf992dab5faaed1
