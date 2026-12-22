@@ -119,11 +119,6 @@
       "mobs:rec/paradox"
     ]
   },
-  "rec.test_ac_beep": {
-    "sounds": [
-      "mobs:rec/test_ac_beep"
-    ]
-  },
   "rec.test_ac_tone": {
     "sounds": [
       "mobs:rec/test_ac_tone"
