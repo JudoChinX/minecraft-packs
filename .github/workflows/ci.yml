@@ -61,7 +61,9 @@ jobs:
         run: yamllint .
 
       - name: pip-audit
-        run: pip-audit -r requirements.txt
+        # GHSA-rr9w-vmjp-9cg9 (CVE-2026-137940): Pillow ImageMath, no fixed version yet; nothing here uses ImageMath.
+        # Remove the ignore and bump Pillow when a fix ships (fleet/tickets#913).
+        run: pip-audit -r requirements.txt --ignore-vuln GHSA-rr9w-vmjp-9cg9
 
       - name: pytest
         run: pytest
