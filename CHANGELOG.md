@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.49.1] - 2026-12-23
+
+minecraft-ref: b0fa0ed2bcc89755ccc09a82f0fb913717f786a0
+
+### Changed
+
+- New structure Test P2, built by Daxton.
+
 ## [0.49.0] - 2026-12-23
 
 The mobs pack's 45th batch: Daxton's own sounds for his built mobs. The plugin plays a built mob's own recorded sounds (`voice.own`), and flying mobs' charge works; no model, texture, item or sound file in the pack changes.
