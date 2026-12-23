@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.49.3] - 2026-12-23
+
+minecraft-ref: f372c112636caed6e6b89571af4c7e289dd1cfe6
+
+### Changed
+
+- New mob endergraw, Daxton's idea.
+
 ## [0.49.2] - 2026-12-23
 
 minecraft-ref: f9ecb0d97ad09f9e91c4f839566e9a10bb2924f6
