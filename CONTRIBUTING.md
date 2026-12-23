@@ -166,7 +166,7 @@ CI runs automatically on every push and pull request. The following checks must 
 | Code quality | `pylint minecraft_packs/ tests/` |
 | Security scan | `bandit -r minecraft_packs/ -lll` |
 | YAML | `yamllint .` |
-| Dependency audit | `pip-audit -r requirements.txt` |
+| Dependency audit | `pip-audit -r requirements.txt`, on `main` and pull requests, not on a tag |
 | Test suite | `pytest` (95% coverage required) |
 | Reproducible build | every pack built twice with `--check`; fails unless each zip matches its `expected.sha1` |
 

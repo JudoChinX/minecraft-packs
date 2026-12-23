@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- CI builds the packs beside the tests, not after them, and audits the dependencies on `main` and pull requests, not on a tag. A release still needs both the tests and the reproducible build.
+
 ## [0.49.4] - 2026-12-23
 
 minecraft-ref: 941d3c5016689d432b33c40250a7d1a04ca9df22
