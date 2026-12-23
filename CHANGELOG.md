@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.49.4] - 2026-12-23
+
+minecraft-ref: 941d3c5016689d432b33c40250a7d1a04ca9df22
+
+### Changed
+
+- New mob arcnoze, Daxton's idea.
+
 ## [0.49.3] - 2026-12-23
 
 minecraft-ref: f372c112636caed6e6b89571af4c7e289dd1cfe6

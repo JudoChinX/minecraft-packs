@@ -1,6 +1,25 @@
 {
  "abilities": [
   {
+   "cooldown": 100,
+   "effect": {
+    "amplifier": 0,
+    "effect": "slowness",
+    "seconds": 4
+   },
+   "kind": "cast",
+   "range_max": 16,
+   "range_min": 2
+  },
+  {
+   "cooldown": 600,
+   "damage": 7,
+   "kind": "charge",
+   "range_max": 10,
+   "range_min": 4,
+   "speed": 1.2
+  },
+  {
    "cooldown": 50,
    "damage": 4,
    "kind": "projectile",
