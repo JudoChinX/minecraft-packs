@@ -7,9 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [0.51.0] - 2026-12-24
+## [0.52.0] - 2026-12-24
 
-minecraft-ref: 538505d9e86fc8650f18442dee955a1b4295fcbb
+minecraft-ref: 7d338b12a28240d95812b478f4a376ce873fc145
 
 The Snowlands, patches of paradox snow and black willows across the Paradox Rift (the mobs pack's 47th batch): its blocks, the paradox snow mat, the Paradox Polar Bear, and the biome itself.
 
@@ -24,6 +24,21 @@ The Snowlands, patches of paradox snow and black willows across the Paradox Rift
 ### Changed
 
 - `mobs` pack: `assets/minecraft/blockstates/brown_mushroom_block.json` draws the eleven new states, and `assets/mobs/sounds.json` names the new sounds. Every other existing model, texture and item is unchanged, and so is the pack icon.
+
+## [0.51.0] - 2026-12-24
+
+The mobs pack's 48th batch: the Dip Blub, the Dark Dip Blub, the Magger, the Wicked Magger, the Paradox and Corrupted redrawn to Daxton's pictures.
+
+### Changed
+
+- `mobs` pack: the six models have new original bodies on painted sheets. The Magger's, the Wicked Magger's, the Paradox's and Corrupted's flat colour sheets are gone, and so is Corrupted's `head` model, now drawn by its `hood` and `jaw`.
+- `mobs` pack: every other model, texture and item is unchanged, and so is the pack icon.
+
+### Added
+
+- `mobs` pack: the `tail` and `lure` models of the Dip Blub and the Dark Dip Blub.
+
+minecraft-ref: be829c106ba73c3411893f7b9d32987eb3425dc0
 
 ## [0.50.0] - 2026-12-24
 
