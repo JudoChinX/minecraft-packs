@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/carpet",
+  "textures": {
+    "wool": "minecraft:block/paradox_snow_mat"
+  }
+}

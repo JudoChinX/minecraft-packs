@@ -7,8 +7,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.50.0] - 2026-12-24
+
+minecraft-ref: 43e68a36f3c51e4285766ff6226bc7f746ea1f74
+
+The Snowlands, patches of paradox snow and black willows across the Paradox Rift (the mobs pack's 47th batch): its blocks, the paradox snow mat, the Paradox Polar Bear, and the biome itself.
+
+### Added
+
+- `rift` pack: the biome `paradox:snowlands` ("The Snowlands"): a pale lavender sky, lavender fog, pale purple water and drifting snowflakes, no rain or snow, no spawns and no features. The dimension never generates it; the Mobs plugin's one-time pass writes it into stored chunks, and once it has, every later pack must keep it.
+- `mobs` pack: the Paradox Polar Bear as a BetterModel 3.5.0 display model; and two items, the Paradox Polar Bear Hide (`mobs:paradox_polar_bear_hide`) and the Cooked Paradox Polar Bear Hide (`mobs:cooked_paradox_polar_bear_hide`).
+- `mobs` pack: seven blocks, the Paradox Snow Block, the Black Willow Log, Wood, Planks and Leaves, and the Stripped Black Willow Log and Wood, all original art. They are eleven borrowed brown mushroom block states, since each log has one for every axis, each with an item definition in `assets/mobs/items/`.
+- `mobs` pack: a place and a break sound for each of those seven blocks, `assets/mobs/sounds/block/<block>/place.ogg` and `break.ogg`: original procedural synthesis, no third-party audio.
+- `mobs` pack: the paradox snow mat, the first block whose own vanilla model file the pack replaces. **Every orange carpet on the server now looks like paradox snow and is called "Paradox Snow Mat"**, wherever it is placed: `assets/minecraft/models/block/orange_carpet.json`, `assets/minecraft/textures/block/paradox_snow_mat.png` (original art) and `assets/minecraft/lang/en_us.json` (that one name). Orange wool is unchanged.
+
 ### Changed
 
+- `mobs` pack: `assets/minecraft/blockstates/brown_mushroom_block.json` draws the eleven new states, and `assets/mobs/sounds.json` names the new sounds. Every other existing model, texture and item is unchanged, and so is the pack icon.
 - CI builds the packs beside the tests, not after them, and audits the dependencies on `main` and pull requests, not on a tag. A release still needs both the tests and the reproducible build.
 
 ## [0.49.4] - 2026-12-23

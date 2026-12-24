@@ -31,7 +31,9 @@ minecraft:block/mushroom_block_inside and this project's own palm log and
 fertilized sand models, and its petrified oak slab blockstate names only this
 project's own palm slab and palm planks models. Since 0.26.0 its tripwire
 blockstate likewise names only the vanilla minecraft:block/tripwire_* models
-and this project's own spike trap models.
+and this project's own spike trap models. Since 0.50.0 its orange carpet
+model names the vanilla block model minecraft:block/carpet and this project's
+own paradox snow mat texture, which is original art.
 
 Since 0.46.0 the mobs pack also carries the Voice Box's word clips
 (packs/mobs/files/assets/mobs/sounds/voice/). They are not Mojang's and not

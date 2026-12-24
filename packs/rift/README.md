@@ -8,7 +8,7 @@ from vanilla blocks.
 |---|---|---|---|---|
 | `paradox:the_rift` ("The Paradox Rift") | grass tinted red (`#b8323c`) (the moss-block patches stopped in chunks generated from v0.47.0, minecraft/ideas#46) | sparse oak and dark oak with light-cyan leaves (`#7fe6e6`), red short grass; fire-mud puddles (about 1 chunk in 2) and warped clumps (about 1 in 3) | purple sky (`#5b2a86`), plum fog (`#7a3a6e`), mauve water (`#9a2f6a`), crimson spores | the surface, down to about y -37 |
 | `paradox:the_rift_west` ("The Paradox Rift") | as the east | as the east | yellow-orange sky (`#e8a030`), pale amber fog (`#f0b868`), amber water (`#d08a2a`), crimson spores | the surface west of x 0, by the Mobs plugin's one-time repaint; never in the dimension's biome source |
-| `paradox:snowlands` ("The Snowlands") | paradox snow, by the Mobs plugin's pass | black willows, by the same pass; the biome itself lists no features | pale lavender sky (`#c6b8ec`), lavender fog (`#d9cdf2`), pale purple water (`#a48fd8`), snowflakes; no rain or snow | one region of the surface, by the Mobs plugin's repaint; never in the dimension's biome source |
+| `paradox:snowlands` ("The Snowlands") | paradox snow, by the Mobs plugin's pass | black willows, by the same pass; the biome itself lists no features | pale lavender sky (`#c6b8ec`), lavender fog (`#d9cdf2`), pale purple water (`#a48fd8`), snowflakes; no rain or snow | 58 patches of the surface, by the Mobs plugin's repaint; never in the dimension's biome source |
 | `paradox:primary_cave` | deepslate, with blobs of tuff and smooth basalt | none | dark teal fog (`#0f2a2e`), warped spores | `depth` 0.8 and more: everything from about y -37 down to the floor |
 
 - **The dimension type** reaches from **y -416 to 320** (`min_y` -416, `height` 736, `logical_height`
@@ -76,5 +76,6 @@ A biome's colours and spawns are registry data and change every chunk at the nex
 biome a chunk holds is stored at generation. The Mobs plugin's one-time repaint
 (`mobs rift biomes apply`) rewrites the stored biome of the surface west of x 0 to
 `paradox:the_rift_west`. **Once repainted, every later pack must keep `paradox:the_rift_west`, and a pack
-rollback needs `mobs rift biomes revert` first.** The same holds for
-`paradox:snowlands` once the Snowlands pass has run.
+rollback needs `mobs rift biomes revert` first.** In the same way, once the
+Snowlands pass has run, every later pack must keep `paradox:snowlands`, and a rollback to a pack without it needs
+`mobs rift snowlands revert` run to its end first (before `biomes revert`, when both are undone).

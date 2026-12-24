@@ -110,6 +110,8 @@ _ITEMS = (
     'nebula_shard',
     'paragoo_prism',
     'paragoo_sword',
+    'cooked_paradox_polar_bear_hide',
+    'paradox_polar_bear_hide',
 )
 _MODELS = (
     'blob',
@@ -202,6 +204,7 @@ _MODELS = (
     'paracock',
     'paradox',
     'licker',
+    'paradox_polar_bear',
 )
 # Uploaded models are whatever files sit in built-mobs/ (uploads come and go through a web page), never a fixed list.
 _UPLOADS = tuple(sorted(path.stem for path in (REPO_ROOT / 'built-mobs').glob('upl_*.bbmodel')))
@@ -231,6 +234,17 @@ _BLOCKS = (
     'item_box',
     'parsalock',
     'voice_box',
+    'black_willow_leaves',
+    'black_willow_log',
+    'black_willow_log_x',
+    'black_willow_log_z',
+    'black_willow_planks',
+    'black_willow_wood',
+    'paradox_snow_block',
+    'stripped_black_willow_log',
+    'stripped_black_willow_log_x',
+    'stripped_black_willow_log_z',
+    'stripped_black_willow_wood',
 )
 _BORROWED = {
     'moldy_oak_planks': 'mushroom_stem',
@@ -336,7 +350,7 @@ _SNOWLANDS = {
 }
 # A Snowlands log lying along x or z: its upright log, whose two textures it wears.
 _LYING_LOGS = {f'{log}_{axis}': log for log in ('black_willow_log', 'stripped_black_willow_log') for axis in ('x', 'z')}
-# The one vanilla block drawn anew (0.50.0): the orange carpet is the paradox snow mat, everywhere on the server.
+# The one vanilla block model file the pack replaces (0.50.0): the orange carpet is the paradox snow mat, everywhere.
 _RESKIN = (
     'minecraft/lang/en_us.json',
     'minecraft/models/block/orange_carpet.json',

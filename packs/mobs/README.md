@@ -67,6 +67,9 @@ Every custom mob look on the server this repository serves, as one resource pack
 - **Daxton's 43rd batch**, from the same pipeline: the Corrupted, the Duality Paracock, the Nebula, the Paracock and
   the Paradox.
 - **Daxton's 44th batch**, from the same pipeline: the Licker, and the Nebula redrawn (crystal crown, plated shoulders).
+- **Daxton's 47th batch** (0.50.0, the Snowlands), from the same pipeline: the Paradox Polar Bear, its raw and cooked
+  hides, the Paradox Snow Block and the six Black Willow blocks (borrowed brown mushroom block states), their sounds,
+  and the paradox snow mat (below).
 - **The Paradox Rift rework** (0.36.0), from the same pipeline: the Prime Illusioner, and the Paradox Pickaxe, Prism and Prism Shard items.
 - **The Iceologer's look** (0.37.0), from the same pipeline: the Iceologer redrawn with its own original face (glowing red eyes in an ice-blue ring), no longer the illager face.
 - **The Paradox Rift refinement** (0.38.0), from the same pipeline: the Manier, and the Paradox Moss, Fire Mud and Warped
@@ -92,9 +95,9 @@ Every custom mob look on the server this repository serves, as one resource pack
   placed block is drawn through `assets/minecraft/blockstates/mushroom_stem.json` (below).
 
 Since 0.6.0 the Enchanter is the 3D model, and the pack no longer recolours the Illusioner: it holds no
-`assets/minecraft/` texture, and its build downloads nothing from Mojang. Its files under `assets/minecraft/` are the
+vanilla texture, and its build downloads nothing from Mojang. Its files under `assets/minecraft/` are the
 items atlas below and, since 0.10.0, the mushroom stem's blockstate (since 0.13.0 also the brown and red mushroom
-blocks' and the petrified oak slab's; since 0.26.0 the tripwire's; below), all JSON files. The recolour lives on, unchanged, in the separate [`enchanter`](../enchanter/) pack. The
+blocks' and the petrified oak slab's; since 0.26.0 the tripwire's; below), all JSON files; and, since 0.50.0, the paradox snow mat's three files (below), one of them an original PNG. The recolour lives on, unchanged, in the separate [`enchanter`](../enchanter/) pack. The
 pack's icon, `files/pack.png`, is a front view of the Enchanter model's head and hat, drawn from that model and its
 texture.
 
@@ -145,6 +148,17 @@ Since 0.29.0 the Paradox Rift's four ores are mushroom-block states too, placed 
 mushroom stem's, one of the red and one of the brown mushroom block's. A multipart's parts add up, so each of the
 three files narrows vanilla's face parts with an `OR` that leaves the ore states out, and draws each ore state as
 `mobs:block/<ore>_ore` alone. Every other state still draws as vanilla, and the all-faces-`false` state as before.
+
+Since 0.50.0 the Snowlands' seven blocks are eleven more brown mushroom block states, drawn the same way: the Black
+Willow Log and the Stripped Black Willow Log take one state for each axis they can lie along. The Mobs plugin places them.
+
+## The paradox snow mat
+
+Since 0.50.0 the orange carpet is the paradox snow mat, the first block whose own vanilla model file the pack replaces.
+`models/block/orange_carpet.json` is a `minecraft:block/carpet` with the pack's own
+`textures/block/paradox_snow_mat.png` (the Paradox Snow Block's texture), and `lang/en_us.json` renames the block
+"Paradox Snow Mat". This reaches **every** orange carpet on the server, not only those in the Rift. Orange wool keeps
+its look and name.
 
 ## Licensing
 

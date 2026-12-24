@@ -1,4 +1,44 @@
 {
+  "block.black_willow_leaves.break": {
+    "sounds": [
+      "mobs:block/black_willow_leaves/break"
+    ]
+  },
+  "block.black_willow_leaves.place": {
+    "sounds": [
+      "mobs:block/black_willow_leaves/place"
+    ]
+  },
+  "block.black_willow_log.break": {
+    "sounds": [
+      "mobs:block/black_willow_log/break"
+    ]
+  },
+  "block.black_willow_log.place": {
+    "sounds": [
+      "mobs:block/black_willow_log/place"
+    ]
+  },
+  "block.black_willow_planks.break": {
+    "sounds": [
+      "mobs:block/black_willow_planks/break"
+    ]
+  },
+  "block.black_willow_planks.place": {
+    "sounds": [
+      "mobs:block/black_willow_planks/place"
+    ]
+  },
+  "block.black_willow_wood.break": {
+    "sounds": [
+      "mobs:block/black_willow_wood/break"
+    ]
+  },
+  "block.black_willow_wood.place": {
+    "sounds": [
+      "mobs:block/black_willow_wood/place"
+    ]
+  },
   "block.fire_mud.break": {
     "sounds": [
       "mobs:block/fire_mud/break"
@@ -17,6 +57,16 @@
   "block.paradox_moss.place": {
     "sounds": [
       "mobs:block/paradox_moss/place"
+    ]
+  },
+  "block.paradox_snow_block.break": {
+    "sounds": [
+      "mobs:block/paradox_snow_block/break"
+    ]
+  },
+  "block.paradox_snow_block.place": {
+    "sounds": [
+      "mobs:block/paradox_snow_block/place"
     ]
   },
   "block.rift_basalt.break": {
@@ -87,6 +137,26 @@
   "block.rift_tuff.place": {
     "sounds": [
       "mobs:block/rift_tuff/place"
+    ]
+  },
+  "block.stripped_black_willow_log.break": {
+    "sounds": [
+      "mobs:block/stripped_black_willow_log/break"
+    ]
+  },
+  "block.stripped_black_willow_log.place": {
+    "sounds": [
+      "mobs:block/stripped_black_willow_log/place"
+    ]
+  },
+  "block.stripped_black_willow_wood.break": {
+    "sounds": [
+      "mobs:block/stripped_black_willow_wood/break"
+    ]
+  },
+  "block.stripped_black_willow_wood.place": {
+    "sounds": [
+      "mobs:block/stripped_black_willow_wood/place"
     ]
   },
   "block.warped_moss.break": {
