@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.51.0] - 2026-12-24
 
-minecraft-ref: 43e68a36f3c51e4285766ff6226bc7f746ea1f74
+minecraft-ref: 538505d9e86fc8650f18442dee955a1b4295fcbb
 
 The Snowlands, patches of paradox snow and black willows across the Paradox Rift (the mobs pack's 47th batch): its blocks, the paradox snow mat, the Paradox Polar Bear, and the biome itself.
 
@@ -24,7 +24,19 @@ The Snowlands, patches of paradox snow and black willows across the Paradox Rift
 ### Changed
 
 - `mobs` pack: `assets/minecraft/blockstates/brown_mushroom_block.json` draws the eleven new states, and `assets/mobs/sounds.json` names the new sounds. Every other existing model, texture and item is unchanged, and so is the pack icon.
+
+## [0.50.0] - 2026-12-24
+
+The mobs pack's 46th batch: the Manier, the Paragoo Prism and the Paragoo Sword redrawn to Daxton's pictures.
+
+### Changed
+
+- `mobs` pack: the Manier has a new original body, three segments on six legs under a crest of leaves, in place of the hooded illager with a staff. Its old bones, colour sheet and stand-in face (`bettermodel:item/manier_illager_face`) are gone.
+- `mobs` pack: the Paragoo Prism (`mobs:paragoo_prism`) and the Paragoo Sword (`mobs:paragoo_sword`) have new original textures; the sword's is now 32 x 32.
+- `mobs` pack: the items atlas, `assets/minecraft/atlases/items.json`, drops the Manier's `minecraft:entity/illager/pillager` entry. Every other model, texture and item is unchanged, and so is the pack icon.
 - CI builds the packs beside the tests, not after them, and audits the dependencies on `main` and pull requests, not on a tag. A release still needs both the tests and the reproducible build.
+
+minecraft-ref: 9c865f0b7a1561292b404a1282365e869d4f893d
 
 ## [0.49.4] - 2026-12-23
 

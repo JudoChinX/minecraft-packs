@@ -67,6 +67,8 @@ Every custom mob look on the server this repository serves, as one resource pack
 - **Daxton's 43rd batch**, from the same pipeline: the Corrupted, the Duality Paracock, the Nebula, the Paracock and
   the Paradox.
 - **Daxton's 44th batch**, from the same pipeline: the Licker, and the Nebula redrawn (crystal crown, plated shoulders).
+- **Daxton's 46th batch** (0.50.0), from the same pipeline: the Manier redrawn on an original body of its own (three body
+  segments, six legs and a leaf crest), no longer the illager face, and the Paragoo Prism and Paragoo Sword redrawn.
 - **Daxton's 47th batch** (0.51.0, the Snowlands), from the same pipeline: the Paradox Polar Bear, its raw and cooked
   hides, the Paradox Snow Block and the six Black Willow blocks (borrowed brown mushroom block states), their sounds,
   and the paradox snow mat (below).
