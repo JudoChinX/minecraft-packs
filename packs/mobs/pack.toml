@@ -23,7 +23,7 @@
 # all-faces-off state drawn as the Moldy Oak Planks; since 0.13.0 the brown and red mushroom blocks' blockstates the
 # same way for the Palm Log and Fertilized Sand, and the petrified oak slab's, every state drawn as the Palm Slab or
 # (its double) the Palm Planks; since 0.26.0 the tripwire's (assets/minecraft/blockstates/tripwire.json), vanilla's
-# variants narrowed to disarmed=false, with the disarmed states drawn as the Spike Trap, open or shut; since 0.50.0
+# variants narrowed to disarmed=false, with the disarmed states drawn as the Spike Trap, open or shut; since 0.51.0
 # the orange carpet's model, texture and English name (assets/minecraft/models, textures and lang), drawn as the paradox
 # snow mat, original art; and pack.png, a
 # front view of the Enchanter model's head and hat drawn from that model and its texture. The Illusioner recolour that

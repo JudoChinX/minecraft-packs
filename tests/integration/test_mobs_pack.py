@@ -333,7 +333,7 @@ _VOICE_BOX = {
     'item_box': _faces('east', 'west'),
     'parsalock': _faces('north', 'south'),
 }
-# The Snowlands (0.50.0, mobs batch 47): eleven more brown states, after the Voice Box batch's. The Mobs plugin's console
+# The Snowlands (0.51.0, mobs batch 47): eleven more brown states, after the Voice Box batch's. The Mobs plugin's console
 # pass and its players place them, so they are pinned here. A log has one state an axis; the two woods have one.
 _SNOWLANDS = {
     'paradox_snow_block': _faces('east', 'north'),
@@ -350,7 +350,7 @@ _SNOWLANDS = {
 }
 # A Snowlands log lying along x or z: its upright log, whose two textures it wears.
 _LYING_LOGS = {f'{log}_{axis}': log for log in ('black_willow_log', 'stripped_black_willow_log') for axis in ('x', 'z')}
-# The one vanilla block model file the pack replaces (0.50.0): the orange carpet is the paradox snow mat, everywhere.
+# The one vanilla block model file the pack replaces (0.51.0): the orange carpet is the paradox snow mat, everywhere.
 _RESKIN = (
     'minecraft/lang/en_us.json',
     'minecraft/models/block/orange_carpet.json',
