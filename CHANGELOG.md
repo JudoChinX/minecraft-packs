@@ -7,6 +7,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.51.0] - 2026-12-24
+
+The mobs pack's 48th batch: the Dip Blub, the Dark Dip Blub, the Magger, the Wicked Magger, the Paradox and Corrupted redrawn to Daxton's pictures.
+
+### Changed
+
+- `mobs` pack: the six models have new original bodies on painted sheets. The Magger's, the Wicked Magger's, the Paradox's and Corrupted's flat colour sheets are gone, and so is Corrupted's `head` model, now drawn by its `hood` and `jaw`.
+- `mobs` pack: every other model, texture and item is unchanged, and so is the pack icon.
+
+### Added
+
+- `mobs` pack: the `tail` and `lure` models of the Dip Blub and the Dark Dip Blub.
+
+minecraft-ref: be829c106ba73c3411893f7b9d32987eb3425dc0
+
 ## [0.50.0] - 2026-12-24
 
 The mobs pack's 46th batch: the Manier, the Paragoo Prism and the Paragoo Sword redrawn to Daxton's pictures.
