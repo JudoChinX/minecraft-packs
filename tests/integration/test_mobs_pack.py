@@ -3,7 +3,8 @@
 The pack is its files alone, with no vanilla source to download, and every mob's models and items resolve to files that
 exist. Its files under ``assets/minecraft/`` are the items atlas, which only names the client's own illager and pig
 textures, and the blockstate of each borrowed block (and of the tripwire, whose disarmed state draws the Spike Trap),
-which only names the client's own block models and the pack's own.
+which only names the client's own block models and the pack's own; and the orange carpet's model, name and texture, drawn
+as the paradox snow mat.
 """
 
 import itertools
@@ -242,8 +243,13 @@ _FULL_OF = {full: slab for slab, (full, _) in _SLABS.items()}
 # The borrowed tripwire state (mobs 25): vanilla's tripwire, its disarmed variants drawn as the Spike Trap, open or shut.
 _TRIPWIRE = ('tripwire', ('spike_trap', 'spike_trap_shut'))
 # A borrowed block drawn as a column: its end texture (mobs 11's palm log, ringed ends; mobs 37's Voice Box, its
-# speaker top).
-_COLUMNS = {'palm_log': 'palm_log_top', 'voice_box': 'voice_box_top'}
+# speaker top; mobs 47's two upright willow logs).
+_COLUMNS = {
+    'palm_log': 'palm_log_top',
+    'voice_box': 'voice_box_top',
+    'black_willow_log': 'black_willow_log_top',
+    'stripped_black_willow_log': 'stripped_black_willow_log_top',
+}
 # A borrowed block drawn with its own top and bottom (mobs 37's Item Box, a crate with a slot on top).
 _BOTTOM_TOP = ('item_box',)
 _FACES = ('north', 'east', 'south', 'west', 'up', 'down')
@@ -313,6 +319,29 @@ _VOICE_BOX = {
     'item_box': _faces('east', 'west'),
     'parsalock': _faces('north', 'south'),
 }
+# The Snowlands (0.50.0, mobs batch 47): eleven more brown states, after the Voice Box batch's. The Mobs plugin's console
+# pass and its players place them, so they are pinned here. A log has one state an axis; the two woods have one.
+_SNOWLANDS = {
+    'paradox_snow_block': _faces('east', 'north'),
+    'black_willow_log_x': _faces('east', 'south'),
+    'black_willow_log': _faces('north', 'west'),
+    'black_willow_log_z': _faces('down', 'east', 'north'),
+    'stripped_black_willow_log_x': _faces('down', 'east', 'south'),
+    'stripped_black_willow_log': _faces('down', 'east', 'west'),
+    'stripped_black_willow_log_z': _faces('down', 'north', 'south'),
+    'black_willow_wood': _faces('down', 'north', 'west'),
+    'stripped_black_willow_wood': _faces('down', 'south', 'west'),
+    'black_willow_planks': _faces('east', 'up', 'west'),
+    'black_willow_leaves': _faces('north', 'south', 'up'),
+}
+# A Snowlands log lying along x or z: its upright log, whose two textures it wears.
+_LYING_LOGS = {f'{log}_{axis}': log for log in ('black_willow_log', 'stripped_black_willow_log') for axis in ('x', 'z')}
+# The one vanilla block drawn anew (0.50.0): the orange carpet is the paradox snow mat, everywhere on the server.
+_RESKIN = (
+    'minecraft/lang/en_us.json',
+    'minecraft/models/block/orange_carpet.json',
+    'minecraft/textures/block/paradox_snow_mat.png',
+)
 _REFERENCE = re.compile(r'^(bettermodel|mobs):([a-z0-9_/]+)$')
 _ATLAS = _ASSETS / 'minecraft' / 'atlases' / 'items.json'
 _VANILLA_TEXTURE = re.compile(r'^minecraft:entity/(illager|pig)/[a-z0-9_]+$')
@@ -328,7 +357,8 @@ def test_mobs_recolours_nothing() -> None:
     """Test the pack takes nothing from the client jar: no Illusioner recolour, so the build downloads nothing for it.
 
     The files it may hold under ``assets/minecraft/`` are the items atlas, each borrowed block's blockstate and the
-    tripwire's: JSON naming vanilla textures and block models, no pixels.
+    tripwire's, JSON naming vanilla textures and block models, and the paradox snow mat's three: the orange carpet's
+    model, its one name, and the mat's own PNG, original art and the only pixels.
     """
     assert _MOBS.vanilla is None
     assert not _MOBS.textures
@@ -339,7 +369,10 @@ def test_mobs_recolours_nothing() -> None:
     allowed = ['minecraft/atlases/items.json'] + [f'minecraft/blockstates/{base}.json' for base in _BORROWED.values()]
     allowed += [f'minecraft/blockstates/{base}.json' for _, base in _SLABS.values()]
     allowed.append(f'minecraft/blockstates/{_TRIPWIRE[0]}.json')
+    allowed += _RESKIN
     assert shipped == sorted(allowed)
+    lang = json.loads((_ASSETS / 'minecraft' / 'lang' / 'en_us.json').read_text())
+    assert lang == {'block.minecraft.orange_carpet': 'Paradox Snow Mat'}
 
 
 def test_atlas_only_maps_illager_and_pig_textures_onto_the_packs_own_sprites() -> None:
@@ -400,6 +433,12 @@ def test_block_item_resolves(block: str) -> None:
     if block in _COLUMNS:
         assert model['parent'] == 'minecraft:block/cube_column'
         assert model['textures'] == {'end': f'mobs:block/{_COLUMNS[block]}', 'side': f'mobs:block/{block}'}
+        assert (_ASSETS / 'mobs' / 'textures' / 'block' / f'{_COLUMNS[block]}.png').read_bytes().startswith(b'\x89PNG')
+    elif block in _LYING_LOGS:
+        texture = _LYING_LOGS[block]
+        assert model['parent'] == 'minecraft:block/cube_column_horizontal'
+        assert model['textures'] == {'end': f'mobs:block/{texture}_top', 'side': f'mobs:block/{texture}'}
+        assert (_ASSETS / 'mobs' / 'textures' / 'block' / f'{texture}_top.png').read_bytes().startswith(b'\x89PNG')
     elif block in _SLABS:
         texture = _SLABS[block][0]
         assert model['parent'] == 'minecraft:block/slab'
@@ -464,7 +503,7 @@ def test_borrowed_blockstate_draws_the_block_only_in_its_state(block: str) -> No
     if base == 'brown_mushroom_block':
         ores |= {
             _state_key(faces): f'mobs:block/{name}'
-            for name, faces in {**_SURFACE, **_ROCK, **_BUSH, **_SHARD, **_VOICE_BOX}.items()
+            for name, faces in {**_SURFACE, **_ROCK, **_BUSH, **_SHARD, **_VOICE_BOX, **_SNOWLANDS}.items()
         }
     vanilla = {f'minecraft:block/{base}', 'minecraft:block/mushroom_block_inside'}
     assert {part['apply']['model'] for part in parts} == vanilla | {ours} | set(ores.values())

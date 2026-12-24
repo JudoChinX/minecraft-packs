@@ -91,8 +91,8 @@ def test_rift_dimension_type_height() -> None:
 
 
 def test_rift_biomes_have_no_carvers() -> None:
-    """Test neither biome lists a carver: a vanilla cave carver would fill the deep stone with lava."""
-    for biome in ('the_rift', 'the_rift_west', 'primary_cave'):
+    """Test no biome lists a carver: a vanilla cave carver would fill the deep stone with lava."""
+    for biome in ('the_rift', 'the_rift_west', 'snowlands', 'primary_cave'):
         assert not _read(f'worldgen/biome/{biome}.json')['carvers'], biome
 
 
@@ -295,6 +295,40 @@ def test_rift_surface_biomes_spawn_nothing() -> None:
     for biome in _SURFACE:
         spawns = _read(f'worldgen/biome/{biome}.json')['attributes']['minecraft:gameplay/natural_mob_spawns']
         assert spawns['argument']['spawns_by_category'] == {}, biome
+
+
+def test_snowlands_is_stored_only() -> None:
+    """Test the dimension never generates the Snowlands: only the Mobs plugin's repaint stores it in a chunk."""
+    assert (_DATA / 'worldgen/biome/snowlands.json').is_file()
+    assert 'paradox:snowlands' not in _strings(_read('dimension/rift.json'))
+
+
+def test_snowlands_is_dry_and_warm() -> None:
+    """Test it never rains or freezes there: no vanilla snow layer or ice may cover the paradox snow (D8 A)."""
+    snowlands = _read('worldgen/biome/snowlands.json')
+
+    assert snowlands['has_precipitation'] is False
+    assert snowlands['temperature'] == 0.8
+
+
+def test_snowlands_spawns_nothing_and_has_no_features() -> None:
+    """Test the biome adds no spawn and no feature: the Mobs plugin places its trees and spawns its mobs."""
+    snowlands = _read('worldgen/biome/snowlands.json')
+    spawns = snowlands['attributes']['minecraft:gameplay/natural_mob_spawns']
+
+    assert spawns == {'argument': {'spawn_costs': {}, 'spawns_by_category': {}}, 'modifier': 'overlay'}
+    assert snowlands['features'] == [[]] * 11
+
+
+def test_snowlands_colours() -> None:
+    """Test the pale lavender sky, lavender fog, pale purple water and drifting snowflakes."""
+    snowlands = _read('worldgen/biome/snowlands.json')
+
+    assert snowlands['effects'] == {'foliage_color': '#7fe6e6', 'grass_color': '#b8323c', 'water_color': '#a48fd8'}
+    assert snowlands['attributes']['minecraft:visual/sky_color'] == '#c6b8ec'
+    assert snowlands['attributes']['minecraft:visual/fog_color'] == '#d9cdf2'
+    particles = snowlands['attributes']['minecraft:visual/ambient_particles']['argument']
+    assert particles == [{'particle': {'type': 'minecraft:snowflake'}, 'probability': 0.01}]
 
 
 def test_rift_primary_cave_spawns_only_the_maniers_carrier() -> None:
