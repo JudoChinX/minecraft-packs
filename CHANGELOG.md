@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [0.52.0] - 2026-12-24
 
-minecraft-ref: aa1d83982351348d322b63e805fa4ee6ece60a55
+minecraft-ref: 98b34e39b678d225415195111127076dcdea1ecc
 
 The Snowlands, patches of paradox snow and black willows across the Paradox Rift (the mobs pack's 47th batch): its blocks, the paradox snow mat, the Paradox Polar Bear, and the biome itself.
 
