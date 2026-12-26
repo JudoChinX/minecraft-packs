@@ -356,6 +356,10 @@ _RESKIN = (
     'minecraft/models/block/orange_carpet.json',
     'minecraft/textures/block/paradox_snow_mat.png',
 )
+# The block sets: whole families of blocks that are data in JudoChinX/minecraft (blocksets/*.json). sync_to_packs.py writes
+# this file beside the pack: each borrowed state's base and faces, and the vanilla block each shaped piece borrows whole.
+_SETS_FILE = REPO_ROOT / 'packs' / 'mobs' / 'blocksets.json'
+_SETS = json.loads(_SETS_FILE.read_text()) if _SETS_FILE.is_file() else {'states': {}, 'pieces': {}}
 _REFERENCE = re.compile(r'^(bettermodel|mobs):([a-z0-9_/]+)$')
 _ATLAS = _ASSETS / 'minecraft' / 'atlases' / 'items.json'
 _VANILLA_TEXTURE = re.compile(r'^minecraft:entity/(illager|pig)/[a-z0-9_]+$')
@@ -384,6 +388,7 @@ def test_mobs_recolours_nothing() -> None:
     allowed += [f'minecraft/blockstates/{base}.json' for _, base in _SLABS.values()]
     allowed.append(f'minecraft/blockstates/{_TRIPWIRE[0]}.json')
     allowed += _RESKIN
+    allowed += [f'minecraft/blockstates/{vanilla}.json' for vanilla in _SETS['pieces'].values()]
     assert shipped == sorted(allowed)
     lang = json.loads((_ASSETS / 'minecraft' / 'lang' / 'en_us.json').read_text())
     assert lang == {'block.minecraft.orange_carpet': 'Paradox Snow Mat'}
@@ -519,6 +524,11 @@ def test_borrowed_blockstate_draws_the_block_only_in_its_state(block: str) -> No
             _state_key(faces): f'mobs:block/{name}'
             for name, faces in {**_SURFACE, **_ROCK, **_BUSH, **_SHARD, **_VOICE_BOX, **_SNOWLANDS}.items()
         }
+    ores |= {
+        _state_key(state['faces']): f'mobs:block/{row}'
+        for row, state in _SETS['states'].items()
+        if state['base'] == base
+    }
     vanilla = {f'minecraft:block/{base}', 'minecraft:block/mushroom_block_inside'}
     assert {part['apply']['model'] for part in parts} == vanilla | {ours} | set(ores.values())
     assert [part['apply']['model'] for part in parts[-1 - len(ores) :]] == [ours, *ores.values()]
@@ -552,6 +562,18 @@ def test_borrowed_slab_draws_every_state_as_ours(slab: str) -> None:
     }
     top = json.loads((_ASSETS / 'mobs' / 'models' / 'block' / f'{slab}_top.json').read_text())
     assert top['parent'] == 'minecraft:block/slab_top'
+
+
+def test_every_block_set_piece_draws_only_its_own_models() -> None:
+    """Test each vanilla block a set borrows whole names only the pack's models of that piece, and that its item exists."""
+    for block, vanilla in _SETS['pieces'].items():
+        blockstate = (_ASSETS / 'minecraft' / 'blockstates' / f'{vanilla}.json').read_text()
+        models = set(re.findall(r'"model": "([^"]+)"', blockstate))
+        assert models
+        for model in models:
+            assert model.startswith(f'mobs:block/{block}')
+            assert (_ASSETS / 'mobs' / 'models' / f'{model.removeprefix("mobs:")}.json').is_file()
+        assert (_ASSETS / 'mobs' / 'items' / f'{block}.json').is_file()
 
 
 def test_tripwire_draws_the_trap_only_when_disarmed() -> None:
