@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_top_right_open",
+  "textures": {
+    "bottom": "mobs:block/limeclover_door_bottom",
+    "top": "mobs:block/limeclover_door_top"
+  }
+}

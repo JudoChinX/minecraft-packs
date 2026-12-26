@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "end": "mobs:block/limeclover_log_top",
+    "side": "mobs:block/limeclover_log"
+  }
+}

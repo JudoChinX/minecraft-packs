@@ -1,0 +1,58 @@
+{
+  "states": {
+    "limeclover_log_x": {
+      "base": "brown_mushroom_block",
+      "faces": {
+        "down": "true",
+        "east": "true",
+        "north": "true",
+        "south": "false",
+        "up": "true",
+        "west": "true"
+      }
+    },
+    "limeclover_log": {
+      "base": "brown_mushroom_block",
+      "faces": {
+        "down": "true",
+        "east": "true",
+        "north": "false",
+        "south": "true",
+        "up": "true",
+        "west": "true"
+      }
+    },
+    "limeclover_log_z": {
+      "base": "brown_mushroom_block",
+      "faces": {
+        "down": "true",
+        "east": "false",
+        "north": "true",
+        "south": "true",
+        "up": "true",
+        "west": "true"
+      }
+    },
+    "limeclover_wood": {
+      "base": "brown_mushroom_block",
+      "faces": {
+        "down": "false",
+        "east": "true",
+        "north": "false",
+        "south": "true",
+        "up": "false",
+        "west": "true"
+      }
+    }
+  },
+  "pieces": {
+    "limeclover_planks": "waxed_weathered_cut_copper",
+    "limeclover_leaves": "waxed_weathered_copper_grate",
+    "limeclover_stairs": "waxed_weathered_cut_copper_stairs",
+    "limeclover_slab": "waxed_weathered_cut_copper_slab",
+    "limeclover_door": "waxed_weathered_copper_door",
+    "limeclover_trapdoor": "waxed_weathered_copper_trapdoor",
+    "limeclover_fence": "mangrove_fence",
+    "limeclover_fence_gate": "mangrove_fence_gate"
+  }
+}

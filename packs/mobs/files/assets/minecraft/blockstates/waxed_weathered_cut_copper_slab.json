@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "mobs:block/limeclover_slab"
+    },
+    "type=double": {
+      "model": "mobs:block/limeclover_slab_double"
+    },
+    "type=top": {
+      "model": "mobs:block/limeclover_slab_top"
+    }
+  }
+}

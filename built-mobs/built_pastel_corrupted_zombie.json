@@ -1,0 +1,49 @@
+{
+ "abilities": [],
+ "acts_like": "zombie",
+ "burns_by_day": true,
+ "drops": [
+  {
+   "chance": 1,
+   "item": "mobs:pastel_membrane",
+   "looting": 1,
+   "max": 1,
+   "min": 1,
+   "player_kill_only": true
+  },
+  {
+   "chance": 0.67,
+   "item": "minecraft:rotten_flesh",
+   "max": 2,
+   "min": 1
+  }
+ ],
+ "id": "built_pastel_corrupted_zombie",
+ "look": {
+  "model": "pastel_zombie"
+ },
+ "name": "Pastel Corrupted Zombie",
+ "spawn": {
+  "menu": {
+   "page": "builds",
+   "sections": [
+    "paradox-rift"
+   ]
+  },
+  "menu_cap": 3,
+  "natural": {
+   "biomes": [
+    "pastel_estate"
+   ],
+   "cap": 4,
+   "night_only": true,
+   "rarity": "common"
+  }
+ },
+ "stats": {
+  "attack": 4.5,
+  "hearts": 30,
+  "speed": "normal"
+ },
+ "version": 2
+}

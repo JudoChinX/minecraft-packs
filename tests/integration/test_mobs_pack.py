@@ -118,6 +118,13 @@ _ITEMS = (
     'heart_of_monstrosity',
     'paradox_skull',
     'totem_of_ender',
+    'pastel_beacon',
+    'pastel_green_bush',
+    'pastel_green_leaf_litter',
+    'pastel_membrane',
+    'pastel_purple_bush',
+    'pastel_red_bush',
+    'pastel_red_leaf_litter',
 )
 _MODELS = (
     'blob',
@@ -219,6 +226,8 @@ _MODELS = (
     'paradox_golem',
     'paradox_skeleton',
     'paradox_zombie',
+    'pastel_skeleton',
+    'pastel_zombie',
 )
 # Uploaded models are whatever files sit in built-mobs/ (uploads come and go through a web page), never a fixed list.
 _UPLOADS = tuple(sorted(path.stem for path in (REPO_ROOT / 'built-mobs').glob('upl_*.bbmodel')))
@@ -260,6 +269,8 @@ _BLOCKS = (
     'stripped_black_willow_log_z',
     'stripped_black_willow_wood',
     'paradox_block',
+    'limeclover_log_x',
+    'limeclover_log_z',
 )
 _BORROWED = {
     'moldy_oak_planks': 'mushroom_stem',
@@ -368,12 +379,16 @@ _SNOWLANDS = {
 _PARADOX = {'paradox_block': _faces('north', 'south', 'west')}
 # A Snowlands log lying along x or z: its upright log, whose two textures it wears.
 _LYING_LOGS = {f'{log}_{axis}': log for log in ('black_willow_log', 'stripped_black_willow_log') for axis in ('x', 'z')}
-# The one vanilla block model file the pack replaces (0.52.0): the orange carpet is the paradox snow mat, everywhere.
+# The vanilla files the pack replaces outside a borrowed block: the orange carpet is the paradox snow mat, everywhere
+# (0.52.0), and three ages of the standing mangrove propagule are the Pastel Estate's bushes.
 _RESKIN = (
     'minecraft/lang/en_us.json',
     'minecraft/models/block/orange_carpet.json',
     'minecraft/textures/block/paradox_snow_mat.png',
+    'minecraft/blockstates/mangrove_propagule.json',
 )
+# The Pastel Estate's bushes: a standing mangrove propagule of each of these ages.
+_BUSHES = {'1': 'pastel_green_bush', '2': 'pastel_red_bush', '3': 'pastel_purple_bush'}
 # The block sets: whole families of blocks that are data in JudoChinX/minecraft (blocksets/*.json). sync_to_packs.py writes
 # this file beside the pack: each borrowed state's base and faces, and the vanilla block each shaped piece borrows whole.
 # A sign is two vanilla blocks (`walls` has the one on a wall), its board is a picture of the pack's own under the name the
@@ -381,6 +396,7 @@ _RESKIN = (
 _SETS_FILE = REPO_ROOT / 'packs' / 'mobs' / 'blocksets.json'
 _SETS = json.loads(_SETS_FILE.read_text()) if _SETS_FILE.is_file() else {}
 _SETS = {'states': {}, 'pieces': {}, 'walls': {}, 'lang': {}, 'textures': []} | _SETS
+_LYING_LOGS |= {row: row[:-2] for row in _SETS['states'] if row.endswith(('_log_x', '_log_z'))}
 _REFERENCE = re.compile(r'^(bettermodel|mobs):([a-z0-9_/]+)$')
 _ATLAS = _ASSETS / 'minecraft' / 'atlases' / 'items.json'
 _VANILLA_TEXTURE = re.compile(r'^minecraft:entity/(illager|pig)/[a-z0-9_]+$')
@@ -598,6 +614,22 @@ def test_every_block_set_piece_draws_only_its_own_models() -> None:
             assert model.startswith(f'mobs:block/{block}')
             assert (_ASSETS / 'mobs' / 'models' / f'{model.removeprefix("mobs:")}.json').is_file()
         assert (_ASSETS / 'mobs' / 'items' / f'{block}.json').is_file()
+
+
+def test_propagule_draws_three_bushes() -> None:
+    """Test a standing mangrove propagule of age 1, 2 or 3 is a pastel bush, and every other one is still vanilla's."""
+    path = _ASSETS / 'minecraft' / 'blockstates' / 'mangrove_propagule.json'
+    variants = json.loads(path.read_text())['variants']
+    assert len(variants) == 10
+    for age, hanging in itertools.product('01234', ('true', 'false')):
+        model = variants[f'age={age},hanging={hanging}']['model']
+        if hanging == 'true':
+            assert model == f'minecraft:block/mangrove_propagule_hanging_{age}'
+        elif age in _BUSHES:
+            assert model == f'mobs:block/{_BUSHES[age]}'
+            assert (_ASSETS / 'mobs' / 'models' / 'block' / f'{_BUSHES[age]}.json').is_file()
+        else:
+            assert model == 'minecraft:block/mangrove_propagule'
 
 
 def test_tripwire_draws_the_trap_only_when_disarmed() -> None:

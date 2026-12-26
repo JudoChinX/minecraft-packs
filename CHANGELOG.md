@@ -7,9 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+The Pastel Estate: a biome of the Paradox Rift, its Limeclover wood, its bushes and its two mobs.
+
 ### Added
 
 - `rift` pack: the biome `paradox:pastel_estate` ("The Pastel Estate"): pastel green grass, a pale blue sky, pink fog and mint water, no rain or snow, no spawns and no features. The dimension never generates it; the Mobs plugin's pass writes it into stored chunks, and once it has, every later pack must keep it.
+- `mobs` pack: two more mobs as BetterModel 3.5.0 display models, the Pastel Skeleton and the Pastel Zombie.
+- `mobs` pack: the Limeclover wood set. Its log, in all three directions, and its wood are borrowed brown mushroom block states. Its planks, leaves, stairs, slab, door and trapdoor borrow waxed weathered copper (cut copper, the grate, the cut stairs and slab, the door and the trapdoor), and its fence and gate the mangrove ones, so those vanilla blocks look like Limeclover everywhere.
+- `mobs` pack: the Pastel Beacon, the green and red pastel leaf litter, and the green, red and purple pastel bushes. The bushes are standing mangrove propagules of ages 1, 2 and 3; a propagule of age 0 or 4, and every hanging one, still looks like vanilla's.
+- `mobs` pack: the Pastel Membrane, the two mobs' drop.
+- `built-mobs.zip`: `built_pastel_corrupted_skeleton.json` and `built_pastel_corrupted_zombie.json`. They use fields that only a Mobs jar with the Pastel Estate knows, so that jar goes live first.
+
+### Changed
+
+- `mobs` pack: `assets/minecraft/blockstates/brown_mushroom_block.json` draws the new borrowed states. Every other existing model, texture and item is unchanged, and so is the pack icon.
 
 ## [0.53.1] - 2026-12-26
 
