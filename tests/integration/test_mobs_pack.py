@@ -358,8 +358,11 @@ _RESKIN = (
 )
 # The block sets: whole families of blocks that are data in JudoChinX/minecraft (blocksets/*.json). sync_to_packs.py writes
 # this file beside the pack: each borrowed state's base and faces, and the vanilla block each shaped piece borrows whole.
+# A sign is two vanilla blocks (`walls` has the one on a wall), its board is a picture of the pack's own under the name the
+# client looks for (`textures`), and its editing screen reads its name from the language file (`lang`).
 _SETS_FILE = REPO_ROOT / 'packs' / 'mobs' / 'blocksets.json'
-_SETS = json.loads(_SETS_FILE.read_text()) if _SETS_FILE.is_file() else {'states': {}, 'pieces': {}}
+_SETS = json.loads(_SETS_FILE.read_text()) if _SETS_FILE.is_file() else {}
+_SETS = {'states': {}, 'pieces': {}, 'walls': {}, 'lang': {}, 'textures': []} | _SETS
 _REFERENCE = re.compile(r'^(bettermodel|mobs):([a-z0-9_/]+)$')
 _ATLAS = _ASSETS / 'minecraft' / 'atlases' / 'items.json'
 _VANILLA_TEXTURE = re.compile(r'^minecraft:entity/(illager|pig)/[a-z0-9_]+$')
@@ -376,7 +379,8 @@ def test_mobs_recolours_nothing() -> None:
 
     The files it may hold under ``assets/minecraft/`` are the items atlas, each borrowed block's blockstate and the
     tripwire's, JSON naming vanilla textures and block models, and the paradox snow mat's three: the orange carpet's
-    model, its one name, and the mat's own PNG, original art and the only pixels.
+    model, its one name, and the mat's own PNG, original art. A block set adds its pieces' blockstates and, for its signs,
+    their names and original boards; no other pixels.
     """
     assert _MOBS.vanilla is None
     assert not _MOBS.textures
@@ -388,10 +392,11 @@ def test_mobs_recolours_nothing() -> None:
     allowed += [f'minecraft/blockstates/{base}.json' for _, base in _SLABS.values()]
     allowed.append(f'minecraft/blockstates/{_TRIPWIRE[0]}.json')
     allowed += _RESKIN
-    allowed += [f'minecraft/blockstates/{vanilla}.json' for vanilla in _SETS['pieces'].values()]
+    allowed += [f'minecraft/blockstates/{vanilla}.json' for vanilla in [*_SETS['pieces'].values(), *_SETS['walls']]]
+    allowed += _SETS['textures']
     assert shipped == sorted(allowed)
     lang = json.loads((_ASSETS / 'minecraft' / 'lang' / 'en_us.json').read_text())
-    assert lang == {'block.minecraft.orange_carpet': 'Paradox Snow Mat'}
+    assert lang == {'block.minecraft.orange_carpet': 'Paradox Snow Mat'} | _SETS['lang']
 
 
 def test_atlas_only_maps_illager_and_pig_textures_onto_the_packs_own_sprites() -> None:
@@ -566,7 +571,8 @@ def test_borrowed_slab_draws_every_state_as_ours(slab: str) -> None:
 
 def test_every_block_set_piece_draws_only_its_own_models() -> None:
     """Test each vanilla block a set borrows whole names only the pack's models of that piece, and that its item exists."""
-    for block, vanilla in _SETS['pieces'].items():
+    pieces = [*_SETS['pieces'].items(), *((block, vanilla) for vanilla, block in _SETS['walls'].items())]
+    for block, vanilla in pieces:
         blockstate = (_ASSETS / 'minecraft' / 'blockstates' / f'{vanilla}.json').read_text()
         models = set(re.findall(r'"model": "([^"]+)"', blockstate))
         assert models
