@@ -1,0 +1,39 @@
+{
+ "abilities": [
+  {
+   "chance": 0.5,
+   "cooldown": 60,
+   "distance_max": 32,
+   "distance_min": 8,
+   "kind": "blink"
+  }
+ ],
+ "acts_like": "skeleton",
+ "id": "built_corrupted_skeleton",
+ "look": {
+  "model": "corrupted_skeleton"
+ },
+ "name": "Corrupted Skeleton",
+ "spawn": {
+  "menu": {
+   "page": "builds",
+   "sections": [
+    "paradox-rift"
+   ]
+  },
+  "menu_cap": 5,
+  "natural": {
+   "biomes": [
+    "rift"
+   ],
+   "cap": 4,
+   "rarity": "common"
+  }
+ },
+ "stats": {
+  "attack": 2,
+  "hearts": 10,
+  "speed": "normal"
+ },
+ "version": 2
+}

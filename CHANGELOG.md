@@ -11,6 +11,38 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - `rift` pack: the biome `paradox:pastel_estate` ("The Pastel Estate"): pastel green grass, a pale blue sky, pink fog and mint water, no rain or snow, no spawns and no features. The dimension never generates it; the Mobs plugin's pass writes it into stored chunks, and once it has, every later pack must keep it.
 
+## [0.53.1] - 2026-12-26
+
+The six data-only mobs of 0.53.0, whose models shipped without the files that define them.
+
+### Added
+
+- `built-mobs.zip`: the Corrupted Skeleton, the Ender Jellopeeth, the Enderknight, the Monstrosity of Ender, the Paradox Skeleton and the Paradox Zombie.
+
+### Changed
+
+- `built-mobs.zip`: the Manier is also in the menu's Paradox Rift section.
+- The `mobs` resource pack itself is unchanged.
+
+minecraft-ref: 6f7ce8d541c32273c454e5ec291082395bd58244
+
+## [0.53.0] - 2026-12-26
+
+The mobs pack's 49th, 50th and 51st batches in one release: the Paradox Zombie and Skeleton, the hamlet's Adventurer and Paradox Golem, and the Monstrosity of Ender with its mobs and items; and more detailed textures for the Rift's blocks and gear and the plain items.
+
+### Added
+
+- `mobs` pack: eight more mobs as BetterModel 3.5.0 display models: the Adventurer, the Corrupted Skeleton, the Ender Jellopeeth, the Enderknight, the Monstrosity of Ender, the Paradox Golem, the Paradox Skeleton and the Paradox Zombie.
+- `mobs` pack: six items, the Ender Bomb (`mobs:ender_bomb`, display only), the Ender Fragment (`mobs:ender_fragment`), the Ender Pickaxe (`mobs:ender_pickaxe`), the Heart of Monstrosity (`mobs:heart_of_monstrosity`), the Paradox Skull (`mobs:paradox_skull`) and the Totem of Ender (`mobs:totem_of_ender`), all original art.
+- `mobs` pack: the Paradox Block (`mobs:paradox_block`), one more borrowed brown mushroom block state, original art.
+
+### Changed
+
+- `mobs` pack: 98 textures redrawn with more detail, all original art, under the same names: fifteen Rift blocks and ores, the four Rift armors as worn, and 75 items, from the Rift's tools, armor, ingots and raw ores to food and mob drops.
+- `mobs` pack: `assets/minecraft/blockstates/brown_mushroom_block.json` draws the Paradox Block's state. Every other existing model, texture and item is unchanged, and so is the pack icon.
+
+minecraft-ref: 6f7ce8d541c32273c454e5ec291082395bd58244
+
 ## [0.52.0] - 2026-12-24
 
 minecraft-ref: 98b34e39b678d225415195111127076dcdea1ecc
