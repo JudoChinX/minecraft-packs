@@ -92,7 +92,7 @@ def test_rift_dimension_type_height() -> None:
 
 def test_rift_biomes_have_no_carvers() -> None:
     """Test no biome lists a carver: a vanilla cave carver would fill the deep stone with lava."""
-    for biome in ('the_rift', 'the_rift_west', 'snowlands', 'primary_cave'):
+    for biome in ('the_rift', 'the_rift_west', 'snowlands', 'pastel_estate', 'primary_cave'):
         assert not _read(f'worldgen/biome/{biome}.json')['carvers'], biome
 
 
@@ -329,6 +329,39 @@ def test_snowlands_colours() -> None:
     assert snowlands['attributes']['minecraft:visual/fog_color'] == '#d9cdf2'
     particles = snowlands['attributes']['minecraft:visual/ambient_particles']['argument']
     assert particles == [{'particle': {'type': 'minecraft:snowflake'}, 'probability': 0.01}]
+
+
+def test_pastel_estate_is_stored_only() -> None:
+    """Test the dimension never generates the Pastel Estate: only the Mobs plugin's pass stores it in a chunk."""
+    assert (_DATA / 'worldgen/biome/pastel_estate.json').is_file()
+    assert 'paradox:pastel_estate' not in _strings(_read('dimension/rift.json'))
+
+
+def test_pastel_estate_is_dry_and_warm() -> None:
+    """Test it never rains or freezes there: no snow layer or ice may cover the grass and the bushes."""
+    estate = _read('worldgen/biome/pastel_estate.json')
+
+    assert estate['has_precipitation'] is False
+    assert estate['temperature'] == 0.8
+
+
+def test_pastel_estate_spawns_nothing_and_has_no_features() -> None:
+    """Test the biome adds no spawn and no feature: the Mobs plugin places its trees and spawns its mobs."""
+    estate = _read('worldgen/biome/pastel_estate.json')
+    spawns = estate['attributes']['minecraft:gameplay/natural_mob_spawns']
+
+    assert spawns == {'argument': {'spawn_costs': {}, 'spawns_by_category': {}}, 'modifier': 'overlay'}
+    assert estate['features'] == [[]] * 11
+
+
+def test_pastel_estate_colours() -> None:
+    """Test the pastel green grass, lime leaves, pale blue sky, pink fog and mint water, and that nothing drifts."""
+    estate = _read('worldgen/biome/pastel_estate.json')
+
+    assert estate['effects'] == {'foliage_color': '#a4ec5e', 'grass_color': '#b9f2a0', 'water_color': '#a8dcd8'}
+    assert estate['attributes']['minecraft:visual/sky_color'] == '#cfe6ff'
+    assert estate['attributes']['minecraft:visual/fog_color'] == '#f6e4f2'
+    assert 'minecraft:visual/ambient_particles' not in estate['attributes']
 
 
 def test_rift_primary_cave_spawns_only_the_maniers_carrier() -> None:

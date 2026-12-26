@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- `rift` pack: the biome `paradox:pastel_estate` ("The Pastel Estate"): pastel green grass, a pale blue sky, pink fog and mint water, no rain or snow, no spawns and no features. The dimension never generates it; the Mobs plugin's pass writes it into stored chunks, and once it has, every later pack must keep it.
+
 ## [0.52.0] - 2026-12-24
 
 minecraft-ref: 98b34e39b678d225415195111127076dcdea1ecc
