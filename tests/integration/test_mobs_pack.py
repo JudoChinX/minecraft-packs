@@ -112,6 +112,12 @@ _ITEMS = (
     'paragoo_sword',
     'cooked_paradox_polar_bear_hide',
     'paradox_polar_bear_hide',
+    'ender_bomb',
+    'ender_fragment',
+    'ender_pickaxe',
+    'heart_of_monstrosity',
+    'paradox_skull',
+    'totem_of_ender',
 )
 _MODELS = (
     'blob',
@@ -205,6 +211,14 @@ _MODELS = (
     'paradox',
     'licker',
     'paradox_polar_bear',
+    'adventurer',
+    'corrupted_skeleton',
+    'ender_jellopeeth',
+    'enderknight',
+    'monstrosity_of_ender',
+    'paradox_golem',
+    'paradox_skeleton',
+    'paradox_zombie',
 )
 # Uploaded models are whatever files sit in built-mobs/ (uploads come and go through a web page), never a fixed list.
 _UPLOADS = tuple(sorted(path.stem for path in (REPO_ROOT / 'built-mobs').glob('upl_*.bbmodel')))
@@ -245,6 +259,7 @@ _BLOCKS = (
     'stripped_black_willow_log_x',
     'stripped_black_willow_log_z',
     'stripped_black_willow_wood',
+    'paradox_block',
 )
 _BORROWED = {
     'moldy_oak_planks': 'mushroom_stem',
@@ -348,6 +363,9 @@ _SNOWLANDS = {
     'black_willow_planks': _faces('east', 'up', 'west'),
     'black_willow_leaves': _faces('north', 'south', 'up'),
 }
+# The Paradox Block (0.53.0, mobs batch 50): one more brown state, after the Snowlands'. Players and the hamlet's golem use
+# it, so it is pinned here.
+_PARADOX = {'paradox_block': _faces('north', 'south', 'west')}
 # A Snowlands log lying along x or z: its upright log, whose two textures it wears.
 _LYING_LOGS = {f'{log}_{axis}': log for log in ('black_willow_log', 'stripped_black_willow_log') for axis in ('x', 'z')}
 # The one vanilla block model file the pack replaces (0.52.0): the orange carpet is the paradox snow mat, everywhere.
@@ -527,7 +545,7 @@ def test_borrowed_blockstate_draws_the_block_only_in_its_state(block: str) -> No
     if base == 'brown_mushroom_block':
         ores |= {
             _state_key(faces): f'mobs:block/{name}'
-            for name, faces in {**_SURFACE, **_ROCK, **_BUSH, **_SHARD, **_VOICE_BOX, **_SNOWLANDS}.items()
+            for name, faces in {**_SURFACE, **_ROCK, **_BUSH, **_SHARD, **_VOICE_BOX, **_SNOWLANDS, **_PARADOX}.items()
         }
     ores |= {
         _state_key(state['faces']): f'mobs:block/{row}'
