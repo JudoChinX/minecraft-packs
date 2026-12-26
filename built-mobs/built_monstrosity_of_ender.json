@@ -1,0 +1,120 @@
+{
+ "abilities": [
+  {
+   "cooldown": 300,
+   "helpers": true,
+   "kind": "summon",
+   "max_alive": 4,
+   "mob": [
+    "built_enderknight",
+    "built_ender_jellopeeth"
+   ],
+   "scale": 1,
+   "when": "always"
+  },
+  {
+   "cooldown": 200,
+   "damage": 8,
+   "height": 5,
+   "kind": "leap",
+   "knockback": 1.2,
+   "radius": 5
+  },
+  {
+   "breaks_blocks": true,
+   "cooldown": 240,
+   "count": 3,
+   "damage": 6,
+   "kind": "rolling_bomb",
+   "radius": 2.5,
+   "seconds": 10,
+   "teleports": true
+  }
+ ],
+ "acts_like": "zombie",
+ "boss_bar": {
+  "colour": "purple",
+  "title": "Monstrosity of Ender"
+ },
+ "drops": [
+  {
+   "chance": 1,
+   "item": "mobs:heart_of_monstrosity",
+   "max": 1,
+   "min": 1
+  }
+ ],
+ "id": "built_monstrosity_of_ender",
+ "look": {
+  "model": "monstrosity_of_ender"
+ },
+ "name": "Monstrosity of Ender",
+ "phases": [
+  {
+   "abilities": [
+    {
+     "cooldown": 300,
+     "helpers": true,
+     "kind": "summon",
+     "max_alive": 4,
+     "mob": [
+      "built_enderknight",
+      "built_ender_jellopeeth"
+     ],
+     "scale": 1,
+     "when": "always"
+    },
+    {
+     "cooldown": 200,
+     "damage": 8,
+     "height": 5,
+     "kind": "leap",
+     "knockback": 1.2,
+     "radius": 5
+    },
+    {
+     "breaks_blocks": true,
+     "cooldown": 240,
+     "count": 3,
+     "damage": 6,
+     "kind": "rolling_bomb",
+     "radius": 2.5,
+     "seconds": 10,
+     "teleports": true
+    },
+    {
+     "cooldown": 300,
+     "damage": 4,
+     "hold": 20,
+     "kind": "pull",
+     "radius": 20
+    }
+   ],
+   "below_health": 0.5
+  }
+ ],
+ "spawn": {
+  "menu": {
+   "page": "builds",
+   "sections": [
+    "paradox-rift"
+   ]
+  },
+  "menu_cap": 1,
+  "natural": {
+   "biomes": [
+    "rift"
+   ],
+   "cap": 1,
+   "rarity": "boss"
+  }
+ },
+ "stats": {
+  "attack": 5,
+  "hearts": 1000,
+  "knockback_resistance": 1,
+  "scale": 2.5,
+  "speed": "normal"
+ },
+ "version": 2
+}

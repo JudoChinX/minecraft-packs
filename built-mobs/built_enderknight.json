@@ -1,0 +1,52 @@
+{
+ "abilities": [
+  {
+   "chance": 0.5,
+   "cooldown": 100,
+   "direction": "toward",
+   "distance_max": 32,
+   "distance_min": 5,
+   "kind": "blink",
+   "when": "always"
+  },
+  {
+   "cooldown": 400,
+   "kind": "summon",
+   "max_alive": 2,
+   "mob": "enderman",
+   "scale": 1,
+   "when": "always"
+  }
+ ],
+ "acts_like": "zombie",
+ "drops": [
+  {
+   "chance": 0.5,
+   "item": "mobs:totem_of_ender",
+   "looting": 1,
+   "max": 1,
+   "min": 1
+  }
+ ],
+ "id": "built_enderknight",
+ "look": {
+  "model": "enderknight"
+ },
+ "name": "Enderknight",
+ "spawn": {
+  "menu": {
+   "page": "builds",
+   "sections": [
+    "paradox-rift"
+   ]
+  },
+  "menu_cap": 5
+ },
+ "stats": {
+  "attack": 3,
+  "hearts": 30,
+  "scale": 1.6,
+  "speed": "normal"
+ },
+ "version": 2
+}

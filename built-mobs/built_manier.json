@@ -27,6 +27,9 @@
  "spawn": {
   "menu": {
    "page": "even_more",
+   "sections": [
+    "paradox-rift"
+   ],
    "slot": 19
   },
   "menu_cap": 3

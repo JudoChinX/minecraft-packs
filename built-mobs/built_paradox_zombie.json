@@ -1,0 +1,54 @@
+{
+ "abilities": [
+  {
+   "amplifier": 0,
+   "effect": "poison",
+   "kind": "effect_on_hit",
+   "seconds": 5
+  }
+ ],
+ "acts_like": "zombie",
+ "drops": [
+  {
+   "chance": 0.5,
+   "item": "paradox_skull",
+   "looting": 1,
+   "max": 1,
+   "min": 1
+  }
+ ],
+ "id": "built_paradox_zombie",
+ "items": {
+  "paradox_skull": {
+   "kind": "decorative",
+   "look": "paradox_skull",
+   "name": "Paradox Skull"
+  }
+ },
+ "look": {
+  "model": "paradox_zombie"
+ },
+ "name": "Paradox Zombie",
+ "spawn": {
+  "menu": {
+   "page": "builds",
+   "sections": [
+    "paradox-rift"
+   ]
+  },
+  "menu_cap": 5,
+  "natural": {
+   "biomes": [
+    "rift"
+   ],
+   "cap": 4,
+   "rarity": "common"
+  }
+ },
+ "stats": {
+  "attack": 2,
+  "hearts": 10,
+  "speed": "normal"
+ },
+ "version": 2
+}

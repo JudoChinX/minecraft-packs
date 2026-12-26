@@ -7,6 +7,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.53.1] - 2026-12-26
+
+The six data-only mobs of 0.53.0, whose models shipped without the files that define them.
+
+### Added
+
+- `built-mobs.zip`: the Corrupted Skeleton, the Ender Jellopeeth, the Enderknight, the Monstrosity of Ender, the Paradox Skeleton and the Paradox Zombie.
+
+### Changed
+
+- `built-mobs.zip`: the Manier is also in the menu's Paradox Rift section.
+- The `mobs` resource pack itself is unchanged.
+
+minecraft-ref: 6f7ce8d541c32273c454e5ec291082395bd58244
+
 ## [0.53.0] - 2026-12-26
 
 The mobs pack's 49th, 50th and 51st batches in one release: the Paradox Zombie and Skeleton, the hamlet's Adventurer and Paradox Golem, and the Monstrosity of Ender with its mobs and items; and more detailed textures for the Rift's blocks and gear and the plain items.
