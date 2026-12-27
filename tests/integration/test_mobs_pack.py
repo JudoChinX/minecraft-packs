@@ -118,6 +118,10 @@ _ITEMS = (
     'heart_of_monstrosity',
     'paradox_skull',
     'totem_of_ender',
+    'scoava_jelly',
+    'scoavar_slice',
+    'scoaver_chestplate',
+    'scoaver_projectile',
 )
 _MODELS = (
     'blob',
@@ -219,6 +223,12 @@ _MODELS = (
     'paradox_golem',
     'paradox_skeleton',
     'paradox_zombie',
+    'scoava',
+    'scoava_sentinel',
+    'scoavar',
+    'scoavar_sentinel',
+    'scoaver',
+    'scoaver_sentinel',
 )
 # Uploaded models are whatever files sit in built-mobs/ (uploads come and go through a web page), never a fixed list.
 _UPLOADS = tuple(sorted(path.stem for path in (REPO_ROOT / 'built-mobs').glob('upl_*.bbmodel')))

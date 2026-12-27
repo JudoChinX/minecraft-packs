@@ -7,6 +7,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.54.0] - 2026-12-27
+
+The Scoavers, six floating mobs of the Paradox Rift's ravines, and the Paradox Golem in its new look.
+
+### Added
+
+- `mobs` pack: six more mobs as BetterModel 3.5.0 display models: the Scoaver, the Scoava, the Scoavar and the Sentinel of each.
+- `mobs` pack: four items: the Scoaver Projectile (`mobs:scoaver_projectile`), the Scoaver Chestplate (`mobs:scoaver_chestplate`, also worn, through `assets/mobs/equipment/scoaver_chestplate.json`), the Scoava Jelly (`mobs:scoava_jelly`) and the Scoavar Slice (`mobs:scoavar_slice`).
+
+### Changed
+
+- `mobs` pack: the Paradox Golem is redrawn: a pastel red and a pastel blue half, two-colored eyes, a claw on one arm and a hand on the other.
+
+minecraft-ref: f61f3dfac6c76247184d77faaae7f444f31fcdf7
+
 ## [0.53.1] - 2026-12-26
 
 The six data-only mobs of 0.53.0, whose models shipped without the files that define them.

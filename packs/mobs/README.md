@@ -74,6 +74,8 @@ Every custom mob look on the server this repository serves, as one resource pack
   and the paradox snow mat (below).
 - **Daxton's 49th to 51st batches** (0.53.0), from the same pipeline: the Adventurer, the Corrupted Skeleton, the Ender Jellopeeth, the
   Enderknight, the Monstrosity of Ender, the Paradox Golem, the Paradox Skeleton and the Paradox Zombie.
+- **Daxton's 52nd and 53rd batches** (0.54.0), from the same pipeline: the Paradox Golem redrawn in two pastel halves
+  with a claw, the Scoaver, the Scoava, the Scoavar and the Sentinel of each, and their four items.
 - **The Paradox Rift rework** (0.36.0), from the same pipeline: the Prime Illusioner, and the Paradox Pickaxe, Prism and Prism Shard items.
 - **The Iceologer's look** (0.37.0), from the same pipeline: the Iceologer redrawn with its own original face (glowing red eyes in an ice-blue ring), no longer the illager face.
 - **The Paradox Rift refinement** (0.38.0), from the same pipeline: the Manier, and the Paradox Moss, Fire Mud and Warped
