@@ -112,7 +112,7 @@
     "chunk_surface_level": "minecraft:overworld/chunk_surface_level",
     "continents": "paradox:ring_west",
     "depth": "minecraft:overworld/depth",
-    "erosion": "minecraft:overworld/erosion",
+    "erosion": "paradox:ring_wastes",
     "final_density": "minecraft:overworld/final_density",
     "ridges": "minecraft:overworld/ridges",
     "temperature": "paradox:ring_desert",

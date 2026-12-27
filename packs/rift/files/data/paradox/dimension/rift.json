@@ -15,7 +15,7 @@
             ],
             "erosion": [
               -2.0,
-              2.0
+              0.0
             ],
             "humidity": [
               -2.0,
@@ -45,7 +45,7 @@
             ],
             "erosion": [
               -2.0,
-              2.0
+              0.0
             ],
             "humidity": [
               -2.0,
@@ -75,7 +75,7 @@
             ],
             "erosion": [
               -2.0,
-              2.0
+              0.0
             ],
             "humidity": [
               -2.0,
@@ -83,7 +83,7 @@
             ],
             "offset": 0.0,
             "temperature": [
-              0.0,
+              0.00015,
               2.0
             ],
             "weirdness": [
@@ -105,11 +105,41 @@
             ],
             "erosion": [
               -2.0,
+              0.0
+            ],
+            "humidity": [
+              0.00015,
+              2.0
+            ],
+            "offset": 0.0,
+            "temperature": [
+              -2.0,
+              0.0
+            ],
+            "weirdness": [
+              -2.0,
+              2.0
+            ]
+          }
+        },
+        {
+          "biome": "paradox:paradox_wastes",
+          "parameters": {
+            "continentalness": [
+              -2.0,
+              2.0
+            ],
+            "depth": [
+              -2.0,
+              0.8
+            ],
+            "erosion": [
+              0.00015,
               2.0
             ],
             "humidity": [
-              0.0,
-              2.0
+              -2.0,
+              0.0
             ],
             "offset": 0.0,
             "temperature": [
