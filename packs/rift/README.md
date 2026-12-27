@@ -8,7 +8,8 @@ from vanilla blocks.
 |---|---|---|---|---|
 | `paradox:the_rift` ("The Paradox Rift") | grass tinted red (`#b8323c`) (the moss-block patches stopped in chunks generated from v0.47.0, minecraft/ideas#46) | sparse oak and dark oak with light-cyan leaves (`#7fe6e6`), red short grass; fire-mud puddles (about 1 chunk in 2) and warped clumps (about 1 in 3) | purple sky (`#5b2a86`), plum fog (`#7a3a6e`), mauve water (`#9a2f6a`), crimson spores | the surface, down to about y -37; in the new land, east of x 0 |
 | `paradox:the_rift_west` ("The Paradox Rift") | as the east | as the east | yellow-orange sky (`#e8a030`), pale amber fog (`#f0b868`), amber water (`#d08a2a`), crimson spores | the surface west of x 0: in the old land by the Mobs plugin's one-time repaint, in the new land by the biome source |
-| `paradox:magma_desert`, `paradox:duality_jungle` | as `the_rift` until their own ground is in | as `the_rift` | as `the_rift` | patches of the new land only, see *The new land* |
+| `paradox:magma_desert` ("The Magma Desert") | the Rift's, until rift sand and paradox magma are in the surface rule | none | burnt orange sky (`#c8562a`), light orange fog (`#e08a4a`), ooze for water (`#e2542a`, `#8a2f16` seen from inside it), ash | patches of the new land, see *The new land* |
+| `paradox:duality_jungle` ("The Duality Jungle") | the Rift's, until duality soil is in the surface rule | `paradox:duality_trees`, an empty placeholder until the trees are in | violet sky (`#6a5fa8`), pale gray violet fog (`#b9b4cf`), ooze for water, white ash | patches of the new land, see *The new land* |
 | `paradox:snowlands` ("The Snowlands") | paradox snow, by the Mobs plugin's pass | black willows, by the same pass; the biome itself lists no features | pale lavender sky (`#c6b8ec`), lavender fog (`#d9cdf2`), pale purple water (`#a48fd8`), snowflakes; no rain or snow | 58 patches of the surface, by the Mobs plugin's repaint; never in the dimension's biome source |
 | `paradox:primary_cave` | deepslate, with blobs of tuff and smooth basalt | none | dark teal fog (`#0f2a2e`), warped spores | `depth` 0.8 and more: everything from about y -37 down to the floor |
 
@@ -54,15 +55,15 @@ from vanilla blocks.
 
 | Ore | Feature | Height | Vein size, per chunk | Biomes |
 |---|---|---|---|---|
-| eatherite | `paradox:eatherite_ore` | y -64 to 100 | 6, ×6 | both |
-| pirelite | `paradox:pirelite_ore`, and `paradox:pirelite_ore_lava` (6 more tries a chunk, kept only within 2 blocks of lava or magma) | y -100 to 0 | 4, ×3 | both |
-| paralite | `paradox:paralite_ore` | y -200 to -40 | 3, ×2 | both |
+| eatherite | `paradox:eatherite_ore` | y -64 to 100 | 6, ×6 | all |
+| pirelite | `paradox:pirelite_ore`, and `paradox:pirelite_ore_lava` (6 more tries a chunk, kept only within 2 blocks of lava or magma) | y -100 to 0 | 4, ×3 | all |
+| paralite | `paradox:paralite_ore` | y -200 to -40 | 3, ×2 | all |
 | abyslite | `paradox:abyslite_ore`, half hidden: a vein block next to air is discarded at even odds; it also replaces tuff, the Primary Cave's rock below about y -250 | y -400 to -120 | 3, one vein in 5 chunks | the Primary Cave only |
 
 - **`paradox:chests/ancient_ruin`** is the loot table of the chests in the Rift's ancient ruins (placed
   by the Mobs plugin). It draws vanilla's ancient-city chest table once; the plugin adds the Rift's own
   items to it as the chest is opened.
-- **Mob spawns:** the surface spawns nothing new (no surface biome lists a spawn). The Primary Cave lists only
+- **Mob spawns:** the surface, the new land's too, spawns nothing new (no surface biome lists a spawn). The Primary Cave lists only
   zombies (count 1 to 2, weight 100, one `spawn_costs` entry: charge 0.7, energy budget 0.4) and vanilla's bats. The Mobs
   plugin turns each zombie into a Manier (at most 4 within 64 blocks of a player); without Mobs, plain zombies spawn.
 - **The surface blocks:** the surface rule, `paradox:fire_mud` and `paradox:warped_clump` still name `grass_block`, `mud`

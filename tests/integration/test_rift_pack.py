@@ -18,6 +18,7 @@ _RIFT = load_pack(REPO_ROOT / 'packs' / 'rift')
 _DATA = _RIFT.files_dir / 'data' / 'paradox'
 _REFERENCE = re.compile(r'^paradox:([a-z0-9_/]+)$')
 _ORES = ('eatherite', 'pirelite', 'paralite', 'abyslite')
+_RING = ('magma_desert', 'duality_jungle')
 _ORE_TARGETS = ['minecraft:stone_ore_replaceables', 'minecraft:deepslate_ore_replaceables']
 
 
@@ -95,7 +96,7 @@ def test_rift_dimension_type_height() -> None:
 
 def test_rift_biomes_have_no_carvers() -> None:
     """Test no biome lists a carver: a vanilla cave carver would fill the deep stone with lava."""
-    for biome in ('the_rift', 'the_rift_west', 'snowlands', 'primary_cave'):
+    for biome in ('the_rift', 'the_rift_west', 'snowlands', 'primary_cave', *_RING):
         assert not _read(f'worldgen/biome/{biome}.json')['carvers'], biome
 
 
@@ -217,12 +218,13 @@ def test_rift_features_keep_overworld_y_bands() -> None:
 
 
 def test_rift_shared_features_keep_one_order() -> None:
-    """Test the features both biomes list come in the same order in each step (no feature-order cycle)."""
-    the_rift = _read('worldgen/biome/the_rift.json')['features']
-    primary_cave = _read('worldgen/biome/primary_cave.json')['features']
-    for step_rift, step_cave in zip(the_rift, primary_cave, strict=True):
-        shared = set(step_rift) & set(step_cave)
-        assert [f for f in step_rift if f in shared] == [f for f in step_cave if f in shared]
+    """Test the features any two biomes list come in the same order in each step (no feature-order cycle)."""
+    biomes = ('the_rift', 'the_rift_west', 'primary_cave', *_RING)
+    features = [_read(f'worldgen/biome/{biome}.json')['features'] for biome in biomes]
+    for one, other in itertools.combinations(features, 2):
+        for step_one, step_other in zip(one, other, strict=True):
+            shared = set(step_one) & set(step_other)
+            assert [f for f in step_one if f in shared] == [f for f in step_other if f in shared]
 
 
 def test_rift_surface_feature_rarity() -> None:
@@ -300,8 +302,8 @@ def test_rift_west_biome_is_the_east_in_yellow_orange() -> None:
 
 
 def test_rift_surface_biomes_spawn_nothing() -> None:
-    """Test neither surface biome lists a spawn; the Primary Cave keeps its own."""
-    for biome in _SURFACE:
+    """Test no surface biome lists a spawn; the Primary Cave keeps its own."""
+    for biome in (*_SURFACE, *_RING):
         spawns = _read(f'worldgen/biome/{biome}.json')['attributes']['minecraft:gameplay/natural_mob_spawns']
         assert spawns['argument']['spawns_by_category'] == {}, biome
 
@@ -551,3 +553,57 @@ def test_ring_noises_are_in_the_26_3_form() -> None:
     for noise in (ring, edge):
         assert set(noise) <= {'base_amplitude', 'base_octave', 'octave_count'}
         assert 0.9 < noise['base_amplitude'] < 1
+
+
+def test_ring_biomes_keep_the_rifts_ores() -> None:
+    """Test both biomes list the Rift's own ore step, item by item, and nothing in any step but that and the plants'."""
+    ores = _read('worldgen/biome/the_rift.json')['features'][6]
+    for biome in _RING:
+        features = _read(f'worldgen/biome/{biome}.json')['features']
+        assert features[6] == ores, biome
+        assert len(features) == 11
+        assert not [step for index, step in enumerate(features) if step and index not in {6, 9}], biome
+
+
+def test_magma_desert_grows_nothing() -> None:
+    """Test the desert has no plant, tree or fire mud, and the jungle its own trees alone."""
+    assert _read('worldgen/biome/magma_desert.json')['features'][9] == []
+    assert _read('worldgen/biome/duality_jungle.json')['features'][9] == ['paradox:duality_trees']
+
+
+@pytest.mark.parametrize(
+    ('biome', 'sky', 'fog', 'particle', 'probability'),
+    [
+        ('magma_desert', '#c8562a', '#e08a4a', 'minecraft:ash', 0.01),
+        ('duality_jungle', '#6a5fa8', '#b9b4cf', 'minecraft:white_ash', 0.005),
+    ],
+)
+def test_ring_colours(biome: str, sky: str, fog: str, particle: str, probability: float) -> None:
+    """Test each biome's sky, fog and drifting ash, the ooze for water, and the Rift's own grass, leaves and weather."""
+    the_rift = _read('worldgen/biome/the_rift.json')
+    ring = _read(f'worldgen/biome/{biome}.json')
+    attributes = ring['attributes']
+
+    assert attributes['minecraft:visual/sky_color'] == sky
+    assert attributes['minecraft:visual/fog_color'] == fog
+    assert attributes['minecraft:visual/water_fog_color'] == '#8a2f16'
+    assert attributes['minecraft:visual/ambient_particles'] == {
+        'argument': [{'particle': {'type': particle}, 'probability': probability}],
+        'modifier': 'append',
+    }
+    assert ring['effects'] == {**the_rift['effects'], 'water_color': '#e2542a'}
+    for key in ('temperature', 'downfall', 'has_precipitation'):
+        assert ring[key] == the_rift[key], key
+
+
+@pytest.mark.xfail(
+    strict=True, reason="the Rift's ooze (fleet/tickets#1038) is not merged yet; this mark goes when it is"
+)
+def test_ring_water_is_the_rifts() -> None:
+    """Test a river keeps its color across a biome's edge: the water of both biomes is the Rift's."""
+    the_rift = _read('worldgen/biome/the_rift.json')
+    for biome in _RING:
+        ring = _read(f'worldgen/biome/{biome}.json')
+        assert ring['effects']['water_color'] == the_rift['effects']['water_color'], biome
+        water_fog = 'minecraft:visual/water_fog_color'
+        assert ring['attributes'][water_fog] == the_rift['attributes'][water_fog], biome

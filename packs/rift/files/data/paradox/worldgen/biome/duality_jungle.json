@@ -11,22 +11,23 @@
       "argument": [
         {
           "particle": {
-            "type": "minecraft:crimson_spore"
+            "type": "minecraft:white_ash"
           },
-          "probability": 0.01
+          "probability": 0.005
         }
       ],
       "modifier": "append"
     },
-    "minecraft:visual/fog_color": "#7a3a6e",
-    "minecraft:visual/sky_color": "#5b2a86"
+    "minecraft:visual/fog_color": "#b9b4cf",
+    "minecraft:visual/sky_color": "#6a5fa8",
+    "minecraft:visual/water_fog_color": "#8a2f16"
   },
   "carvers": [],
   "downfall": 0.4,
   "effects": {
     "foliage_color": "#7fe6e6",
     "grass_color": "#b8323c",
-    "water_color": "#9a2f6a"
+    "water_color": "#e2542a"
   },
   "features": [
     [],
@@ -69,11 +70,7 @@
     [],
     [],
     [
-      "paradox:fire_mud",
-      "paradox:warped_clump",
-      "minecraft:trees_plains",
-      "paradox:sparse_dark_oak",
-      "minecraft:patch_grass_plain"
+      "paradox:duality_trees"
     ],
     []
   ],
