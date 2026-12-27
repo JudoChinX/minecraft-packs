@@ -21,17 +21,17 @@
   "right": {
     "left": {
       "axis": "z",
-      "from_coordinate": -585,
+      "from_coordinate": 119,
       "from_value": 1.0,
-      "to_coordinate": -568,
+      "to_coordinate": 136,
       "to_value": -1.0,
       "type": "minecraft:gradient"
     },
     "right": {
       "axis": "z",
-      "from_coordinate": -393,
+      "from_coordinate": 311,
       "from_value": -1.0,
-      "to_coordinate": -376,
+      "to_coordinate": 328,
       "to_value": 1.0,
       "type": "minecraft:gradient"
     },
