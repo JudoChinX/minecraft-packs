@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- `rift`: the land past the old border, blocks -1008 to 1007, has two biomes of its own, the Magma Desert (`paradox:magma_desert`) and the Duality Jungle (`paradox:duality_jungle`), chosen by place, with a strip of plain Rift along the old border and a square kept free for a castle. The west's yellow-orange sky now generates there by itself.
+
+### Changed
+
+- `rift`: three channels of the noise router that only the biome source reads are the pack's own. Terrain, and every chunk that exists, stays as it is.
+
 ## [0.53.1] - 2026-12-26
 
 The six data-only mobs of 0.53.0, whose models shipped without the files that define them.

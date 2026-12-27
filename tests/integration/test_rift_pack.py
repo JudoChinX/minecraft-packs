@@ -1,7 +1,10 @@
 """Tests pinning the shipped rift data pack: its kind, format, references, and the Rift's worldgen numbers."""
 
+import itertools
 import json
 import re
+from collections.abc import Callable
+from functools import cache
 from pathlib import Path
 from typing import Any
 
@@ -106,7 +109,13 @@ def test_rift_noise_settings_widened() -> None:
     assert dimension['generator']['settings'] == 'paradox:rift'
     assert dimension['type'] == 'paradox:rift'
     biomes = {entry['biome'] for entry in dimension['generator']['biome_source']['biomes']}
-    assert biomes == {'paradox:the_rift', 'paradox:primary_cave'}
+    assert biomes == {
+        'paradox:the_rift',
+        'paradox:the_rift_west',
+        'paradox:magma_desert',
+        'paradox:duality_jungle',
+        'paradox:primary_cave',
+    }
 
 
 def test_rift_ore_features_place_the_four_states() -> None:
@@ -345,3 +354,200 @@ def test_rift_primary_cave_spawns_only_the_maniers_carrier() -> None:
     assert by_cat['ambient'] == [{'count': 8, 'type': 'minecraft:bat', 'weight': 10}]
     assert spawns['argument']['spawn_costs'] == {'minecraft:zombie': {'charge': 0.7, 'energy_budget': 0.4}}
     assert spawns['modifier'] == 'overlay'
+
+
+# The bigger Rift (minecraft docs/superpowers/plans/2026-12-26-paradox-rift-ring.md): the old land is blocks -1008 to
+# 1007 on both axes, and everything the pack adds lies past it.
+_OLD_LOW, _OLD_HIGH = -1008, 1007
+_CLIMATE = ('temperature', 'humidity', 'continentalness', 'depth', 'erosion', 'weirdness')
+_ROUTER_FIELDS = ('temperature', 'vegetation', 'continents')
+_OPERATORS: dict[str, Callable[[float, float], float]] = {
+    'minecraft:add': lambda a, b: a + b,
+    'minecraft:sub': lambda a, b: a - b,
+    'minecraft:mul': lambda a, b: a * b,
+    'minecraft:div': lambda a, b: a / b,
+    'minecraft:min': min,
+    'minecraft:max': max,
+}
+
+
+def _gradient(function: dict[str, Any], at: int) -> float:
+    """A clamped minecraft:gradient at a coordinate on its axis."""
+    start, end = function['from_coordinate'], function['to_coordinate']
+    share = min(1.0, max(0.0, (at - start) / (end - start)))
+    return function['from_value'] + share * (function['to_value'] - function['from_value'])
+
+
+@cache
+def _ring_function(name: str) -> Any:
+    """A density function of the pack, or a channel of its router; read once, as the tests ask for thousands of columns."""
+    if name in _ROUTER_FIELDS:
+        return _read('worldgen/noise_settings/rift.json')['noise_router'][name]
+    return _read(f'worldgen/density_function/{name.removeprefix("paradox:")}.json')
+
+
+def _density(function: Any, x: int, z: int, noises: dict[str, float]) -> float:
+    """One of the ring's density functions at block x, 64, z, each noise a constant; an unknown type is a KeyError."""
+    while isinstance(function, str):
+        function = _ring_function(function)
+    if isinstance(function, int | float):
+        value = float(function)
+    elif function['type'] == 'minecraft:gradient':
+        value = _gradient(function, {'x': x, 'z': z}[function['axis']])
+    elif function['type'] == 'minecraft:distance_to_point':
+        assert (function['metric'], function['point']) == ('chebyshev', [0, 0, 0])
+        value = max(abs(x), abs(z), 64)
+    elif function['type'] == 'minecraft:noise':
+        assert function['y_scale'] == 0
+        value = noises[function['noise']]
+    elif function['type'] == 'minecraft:clamp':
+        value = min(function['max'], max(function['min'], _density(function['input'], x, z, noises)))
+    else:
+        left, right = (_density(function[side], x, z, noises) for side in ('left', 'right'))
+        value = _OPERATORS[function['type']](left, right)
+    return value
+
+
+def _ring(x: int, z: int, ring: float, edge: float) -> tuple[float, float]:
+    """The router's temperature and vegetation at a column: above 0 is the Magma Desert, and the Duality Jungle."""
+    noises = {'paradox:ring': ring, 'paradox:ring_edge': edge}
+    return _density('temperature', x, z, noises), _density('vegetation', x, z, noises)
+
+
+def _castle() -> tuple[int, int, int, int]:
+    """The square kept free for the castle, a copy of the Mobs plugin's: x0, z0, x1, z1, both ends inside."""
+    lines = (_RIFT.directory / 'CASTLE_SQUARE').read_text(encoding='utf-8').splitlines()
+    (line,) = [line for line in lines if line and not line.startswith('#')]
+    x0, z0, x1, z1 = map(int, line.split('\t'))
+    return x0, z0, x1, z1
+
+
+def _biomes_at(point: dict[str, float]) -> list[str]:
+    """Every biome of the dimension whose climate box holds a point."""
+    biomes = _read('dimension/rift.json')['generator']['biome_source']['biomes']
+    return [
+        entry['biome']
+        for entry in biomes
+        if all(entry['parameters'][axis][0] <= value <= entry['parameters'][axis][1] for axis, value in point.items())
+    ]
+
+
+def test_ring_biomes_tile_the_climate() -> None:
+    """Test every corner and midpoint of the climate box is in one biome, but desert and jungle at once in none."""
+    values = {axis: (-2.0, -1.0, 1.0, 2.0) for axis in _CLIMATE} | {'depth': (-2.0, 0.0, 0.7, 0.9, 2.0)}
+    for point in itertools.product(*values.values()):
+        climate = dict(zip(_CLIMATE, point, strict=True))
+        both = climate['temperature'] > 0 and climate['humidity'] > 0 and climate['depth'] < 0.8
+        assert len(_biomes_at(climate)) == (0 if both else 1), climate
+    biomes = _read('dimension/rift.json')['generator']['biome_source']['biomes']
+    assert {entry['parameters']['offset'] for entry in biomes} == {0.0}
+
+
+@pytest.mark.parametrize(
+    ('biome', 'climate'),
+    [
+        ('the_rift', (-1.0, -1.0, -1.0, 0.0)),
+        ('the_rift_west', (-1.0, -1.0, 1.0, 0.0)),
+        ('magma_desert', (1.0, -1.0, 1.0, 0.0)),
+        ('magma_desert', (1.0, -1.0, -1.0, 0.0)),
+        ('duality_jungle', (-1.0, 1.0, 1.0, 0.0)),
+        ('duality_jungle', (-1.0, 1.0, -1.0, 0.0)),
+        ('primary_cave', (1.0, -1.0, 1.0, 1.0)),
+        ('primary_cave', (-1.0, 1.0, -1.0, 1.0)),
+    ],
+)
+def test_ring_channels_name_their_biome(biome: str, climate: tuple[float, ...]) -> None:
+    """Test which biome temperature, humidity, continentalness and depth choose."""
+    assert _biomes_at(dict(zip(_CLIMATE, climate, strict=False))) == [f'paradox:{biome}']
+
+
+def test_ring_replaces_only_three_channels() -> None:
+    """Test terrain, caves, water and veins stay vanilla's: the router's three unused channels alone are the pack's."""
+    settings = _read('worldgen/noise_settings/rift.json')
+    router = settings.pop('noise_router')
+
+    assert {field: router.pop(field) for field in _ROUTER_FIELDS} == {
+        'temperature': 'paradox:ring_desert',
+        'vegetation': 'paradox:ring_jungle',
+        'continents': 'paradox:ring_west',
+    }
+    kept = ('chunk_surface_level', 'depth', 'erosion', 'final_density', 'ridges')
+    assert router == {field: f'minecraft:overworld/{field}' for field in kept}
+    assert settings['noise'] == {'min_y': -416, 'height': 736}
+    assert (settings['default_block'], settings['default_fluid']) == ('minecraft:stone', 'minecraft:water')
+    assert settings.pop('material_rule') == 'paradox:rift'
+    assert not [value for value in _strings(settings) if value.startswith('paradox:')]
+    channels = {key for target in settings['spawn_target'] for key in target}
+    assert all(key.startswith('minecraft:overworld/') for key in channels)
+
+
+def test_ring_leaves_the_old_land_and_the_belt_alone() -> None:
+    """Test no block of the old land's edge, nor of the 64 past it, can be desert or jungle, whatever the noises say."""
+    for along in range(_OLD_LOW - 64, _OLD_HIGH + 65):
+        for across in (_OLD_LOW - 64, _OLD_LOW, _OLD_HIGH, _OLD_HIGH + 64):
+            for ring in (-1.0, 1.0):
+                assert max(_ring(along, across, ring, -1.0)) < 0, (along, across)
+                assert max(_ring(across, along, ring, -1.0)) < 0, (across, along)
+    for x, z, ring, edge in itertools.product((-1008, -500, 0, 1007), (-1008, 3, 1007), (-1, 0, 1), (-5, -1, 0, 1, 5)):
+        assert max(_ring(x, z, ring, edge)) < 0, (x, z, ring, edge)
+
+
+def test_ring_starts_within_200_blocks() -> None:
+    """Test the plain belt is 64 blocks wide at its narrowest and 200 at its widest, on all four sides."""
+    x0, z0, x1, z1 = _castle()
+    at = next(v for v in (0, 500, -500) if not (x0 - 40 < v < x1 + 40 or z0 - 40 < v < z1 + 40))
+    for edge, last in ((-1.0, 65), (-9.0, 65), (1.0, 200), (9.0, 200)):
+        high, low = _OLD_HIGH + last, _OLD_LOW - last + 1
+        for x, z in ((high, at), (at, high), (low, at), (at, low)):
+            assert max(_ring(x, z, 1.0, edge)) < 0, (x, z, edge)
+        for x, z in ((high + 1, at), (at, high + 1), (low - 1, at), (at, low - 1)):
+            assert _ring(x, z, 1.0, edge)[0] > 0, (x, z, edge)
+            assert _ring(x, z, -1.0, edge)[1] > 0, (x, z, edge)
+
+
+def test_ring_is_never_desert_and_jungle_at_once() -> None:
+    """Test one noise decides both, with plain Rift between them, everywhere past the belt."""
+    seen = set()
+    for step, edge in itertools.product(range(-40, 41), (-1.0, 0.0, 1.0)):
+        for x, z in ((1300, 0), (-1499, 1499), (0, -1220), (1009, 1300)):
+            desert, jungle = _ring(x, z, step / 20, edge)
+            assert min(desert, jungle) < 0, (x, z, step)
+            assert max(abs(desert), abs(jungle)) <= 1
+            seen.add((desert > 0, jungle > 0))
+    assert seen == {(True, False), (False, True), (False, False)}
+
+
+def test_ring_west_splits_at_zero() -> None:
+    """Test the Rift's own biome takes the west's sky up to x -4 and the east's from x 0 (a biome cell is 4 blocks)."""
+    for x in range(-1500, 1500, 4):
+        west = _density('paradox:ring_west', x, 0, {})
+        assert (west > 0) == (x < 0), x
+        assert west != 0, x
+
+
+def test_castle_square_is_the_plugins() -> None:
+    """Test the castle's square is 160 a side and whole chunks, and the function keeps it and 16 blocks round it free."""
+    x0, z0, x1, z1 = _castle()
+
+    assert (x1 - x0 + 1, z1 - z0 + 1) == (160, 160)
+    assert (x0 % 16, z0 % 16) == (0, 0)
+    free = [
+        (x, z)
+        for x in range(x0 - 40, x1 + 41)
+        for z in range(z0 - 40, z1 + 41)
+        if _density('paradox:ring_castle', x, z, {}) < 0
+    ]
+    assert (free[0], free[-1], len(free)) == ((x0 - 16, z0 - 16), (x1 + 16, z1 + 16), 192 * 192)
+    for x, z, ring in itertools.product(range(x0 - 16, x1 + 17, 8), range(z0 - 16, z1 + 17, 8), (-1.0, 1.0)):
+        assert max(_ring(x, z, ring, -1.0)) < 0, (x, z)
+
+
+def test_ring_noises_are_in_the_26_3_form() -> None:
+    """Test the ring's noises name a base octave, not the first_octave of older guides, which 26.3 does not load."""
+    ring, edge = (_read(f'worldgen/noise/{name}.json') for name in ('ring', 'ring_edge'))
+
+    assert (ring['base_octave'], ring['octave_count']) == (-9, 2)
+    assert (edge['base_octave'], edge.get('octave_count', 1)) == (-7, 1)
+    for noise in (ring, edge):
+        assert set(noise) <= {'base_amplitude', 'base_octave', 'octave_count'}
+        assert 0.9 < noise['base_amplitude'] < 1

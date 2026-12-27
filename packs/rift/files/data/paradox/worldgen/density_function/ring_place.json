@@ -1,0 +1,39 @@
+{
+  "left": {
+    "left": {
+      "left": {
+        "left": {
+          "metric": "chebyshev",
+          "point": [
+            0,
+            0,
+            0
+          ],
+          "type": "minecraft:distance_to_point"
+        },
+        "right": 1140.0,
+        "type": "minecraft:sub"
+      },
+      "right": {
+        "left": 67.5,
+        "right": {
+          "input": {
+            "noise": "paradox:ring_edge",
+            "type": "minecraft:noise",
+            "xz_scale": 1.0,
+            "y_scale": 0.0
+          },
+          "max": 1.0,
+          "min": -1.0,
+          "type": "minecraft:clamp"
+        },
+        "type": "minecraft:mul"
+      },
+      "type": "minecraft:sub"
+    },
+    "right": 32.0,
+    "type": "minecraft:div"
+  },
+  "right": "paradox:ring_castle",
+  "type": "minecraft:min"
+}

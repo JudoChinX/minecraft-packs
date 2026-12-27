@@ -6,8 +6,9 @@ from vanilla blocks.
 
 | Biome | Ground | Plants and features | Sky, fog, water | Where |
 |---|---|---|---|---|
-| `paradox:the_rift` ("The Paradox Rift") | grass tinted red (`#b8323c`) (the moss-block patches stopped in chunks generated from v0.47.0, minecraft/ideas#46) | sparse oak and dark oak with light-cyan leaves (`#7fe6e6`), red short grass; fire-mud puddles (about 1 chunk in 2) and warped clumps (about 1 in 3) | purple sky (`#5b2a86`), plum fog (`#7a3a6e`), mauve water (`#9a2f6a`), crimson spores | the surface, down to about y -37 |
-| `paradox:the_rift_west` ("The Paradox Rift") | as the east | as the east | yellow-orange sky (`#e8a030`), pale amber fog (`#f0b868`), amber water (`#d08a2a`), crimson spores | the surface west of x 0, by the Mobs plugin's one-time repaint; never in the dimension's biome source |
+| `paradox:the_rift` ("The Paradox Rift") | grass tinted red (`#b8323c`) (the moss-block patches stopped in chunks generated from v0.47.0, minecraft/ideas#46) | sparse oak and dark oak with light-cyan leaves (`#7fe6e6`), red short grass; fire-mud puddles (about 1 chunk in 2) and warped clumps (about 1 in 3) | purple sky (`#5b2a86`), plum fog (`#7a3a6e`), mauve water (`#9a2f6a`), crimson spores | the surface, down to about y -37; in the new land, east of x 0 |
+| `paradox:the_rift_west` ("The Paradox Rift") | as the east | as the east | yellow-orange sky (`#e8a030`), pale amber fog (`#f0b868`), amber water (`#d08a2a`), crimson spores | the surface west of x 0: in the old land by the Mobs plugin's one-time repaint, in the new land by the biome source |
+| `paradox:magma_desert`, `paradox:duality_jungle` | as `the_rift` until their own ground is in | as `the_rift` | as `the_rift` | patches of the new land only, see *The new land* |
 | `paradox:snowlands` ("The Snowlands") | paradox snow, by the Mobs plugin's pass | black willows, by the same pass; the biome itself lists no features | pale lavender sky (`#c6b8ec`), lavender fog (`#d9cdf2`), pale purple water (`#a48fd8`), snowflakes; no rain or snow | 58 patches of the surface, by the Mobs plugin's repaint; never in the dimension's biome source |
 | `paradox:primary_cave` | deepslate, with blobs of tuff and smooth basalt | none | dark teal fog (`#0f2a2e`), warped spores | `depth` 0.8 and more: everything from about y -37 down to the floor |
 
@@ -15,9 +16,18 @@ from vanilla blocks.
   736). It is the overworld's in everything else: skylight, day and night, beds work, respawn anchors
   do not (`minecraft:gameplay/respawn_anchor_works` false, as the overworld), raids cannot start, and a
   Nether portal spawns no piglins.
+- **The new land, "the ring":** the world border goes from 2,000 to 3,000 blocks across, and the biome source
+  chooses by place. The old land is blocks -1008 to 1007 on both axes; a strip of 64 to 200 blocks past it is
+  always the plain Rift, and only beyond that can the Magma Desert (`ring_desert`) and the Duality Jungle
+  (`ring_jungle`) be. One noise (`paradox:ring`) decides both, high for one and low for the other, so they never
+  touch. `ring_west` gives the Rift's own biome its west sky up to x -1. A square of 160 x 160 blocks,
+  and 16 round it, stays plain Rift for a castle (`ring_castle`): [`CASTLE_SQUARE`](CASTLE_SQUARE) is a copy of
+  the Mobs plugin's `rift/castle_square.txt`, and the four gradients of `ring_castle` must follow it.
 - **Terrain shape is vanilla's.** `noise_settings/rift.json` is the vanilla overworld's noise settings
-  with only `noise.min_y` and `noise.height` widened to match the dimension type and `material_rule`
-  changed to `paradox:rift`. A dimension must have its own noise settings to use its own surface rule
+  with `noise.min_y` and `noise.height` widened to match the dimension type, `material_rule` changed to
+  `paradox:rift`, and three fields of the `noise_router`, `temperature`, `vegetation` and `continents`, changed
+  to the ring's functions: only the biome source reads those three. Vanilla's functions of the same names are untouched, since
+  terrain and water read them. A dimension must have its own noise settings to use its own surface rule
   and height. Those noise settings are numbers and references to vanilla density functions, taken from
   the 26.3 generated data published by
   [misode/mcmeta](https://github.com/misode/mcmeta/tree/26.3-data-json). No other vanilla file is copied.

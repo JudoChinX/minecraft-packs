@@ -7,6 +7,36 @@
           "parameters": {
             "continentalness": [
               -2.0,
+              0.0
+            ],
+            "depth": [
+              -2.0,
+              0.8
+            ],
+            "erosion": [
+              -2.0,
+              2.0
+            ],
+            "humidity": [
+              -2.0,
+              0.0
+            ],
+            "offset": 0.0,
+            "temperature": [
+              -2.0,
+              0.0
+            ],
+            "weirdness": [
+              -2.0,
+              2.0
+            ]
+          }
+        },
+        {
+          "biome": "paradox:the_rift_west",
+          "parameters": {
+            "continentalness": [
+              0.0,
               2.0
             ],
             "depth": [
@@ -19,12 +49,72 @@
             ],
             "humidity": [
               -2.0,
+              0.0
+            ],
+            "offset": 0.0,
+            "temperature": [
+              -2.0,
+              0.0
+            ],
+            "weirdness": [
+              -2.0,
+              2.0
+            ]
+          }
+        },
+        {
+          "biome": "paradox:magma_desert",
+          "parameters": {
+            "continentalness": [
+              -2.0,
+              2.0
+            ],
+            "depth": [
+              -2.0,
+              0.8
+            ],
+            "erosion": [
+              -2.0,
+              2.0
+            ],
+            "humidity": [
+              -2.0,
+              0.0
+            ],
+            "offset": 0.0,
+            "temperature": [
+              0.0,
+              2.0
+            ],
+            "weirdness": [
+              -2.0,
+              2.0
+            ]
+          }
+        },
+        {
+          "biome": "paradox:duality_jungle",
+          "parameters": {
+            "continentalness": [
+              -2.0,
+              2.0
+            ],
+            "depth": [
+              -2.0,
+              0.8
+            ],
+            "erosion": [
+              -2.0,
+              2.0
+            ],
+            "humidity": [
+              0.0,
               2.0
             ],
             "offset": 0.0,
             "temperature": [
               -2.0,
-              2.0
+              0.0
             ],
             "weirdness": [
               -2.0,

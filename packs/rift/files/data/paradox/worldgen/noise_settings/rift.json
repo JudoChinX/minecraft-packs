@@ -110,13 +110,13 @@
   },
   "noise_router": {
     "chunk_surface_level": "minecraft:overworld/chunk_surface_level",
-    "continents": "minecraft:overworld/continents",
+    "continents": "paradox:ring_west",
     "depth": "minecraft:overworld/depth",
     "erosion": "minecraft:overworld/erosion",
     "final_density": "minecraft:overworld/final_density",
     "ridges": "minecraft:overworld/ridges",
-    "temperature": "minecraft:overworld/temperature",
-    "vegetation": "minecraft:overworld/vegetation"
+    "temperature": "paradox:ring_desert",
+    "vegetation": "paradox:ring_jungle"
   },
   "sea_level": 63,
   "spawn_target": [
