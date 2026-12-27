@@ -639,11 +639,100 @@ def test_ring_biomes_keep_the_rifts_ores() -> None:
 
 
 def test_ring_biomes_grow_their_own_plants_alone() -> None:
-    """Test the desert has no plant, tree or fire mud, the jungle its own trees, the wastes the leaf and the foliage."""
+    """Test the desert has no plant, tree or fire mud, and the jungle its own trees."""
     assert _read('worldgen/biome/magma_desert.json')['features'][9] == []
     assert _read('worldgen/biome/duality_jungle.json')['features'][9] == ['paradox:duality_trees']
-    plants = ['paradox:paradox_leaf', 'paradox:glasher_foliage']
-    assert _read('worldgen/biome/paradox_wastes.json')['features'][9] == plants
+
+
+_GROUND = ['paradox:fire_mud', 'paradox:warped_clump']
+
+
+def _ring_plants() -> dict[str, set[str]]:
+    """The states of the wastes' two plants, id to states, from RING_PLANTS: the one place in the pack that names them."""
+    plants: dict[str, set[str]] = {}
+    lines = (_RIFT.directory / 'RING_PLANTS').read_text(encoding='utf-8').splitlines()
+    for line in (line for line in lines if line and not line.startswith('#')):
+        plant, state = line.split('\t')
+        assert state not in plants.setdefault(plant, set()), line
+        plants[plant].add(state)
+    return plants
+
+
+def test_wastes_ground_is_the_rifts() -> None:
+    """Test the wastes' ground is the plain Rift's: no surface rule of their own, its fire mud and warped clumps, no tree."""
+    plants = _read('worldgen/biome/paradox_wastes.json')['features'][9]
+
+    assert 'paradox:paradox_wastes' not in _strings(_read('worldgen/material_rule/rift.json'))
+    assert plants == [*_GROUND, 'paradox:paradox_leaf', 'paradox:glasher_foliage']
+    assert _read('worldgen/biome/the_rift.json')['features'][9][:2] == _GROUND
+
+
+def test_wastes_plants_are_the_plugins_states() -> None:
+    """Test the leaf is a mixed iron trapdoor turned four ways and the foliage a disarmed, powered wire, and no others."""
+    leaf, foliage = (_read(f'worldgen/feature/{name}.json') for name in ('paradox_leaf', 'glasher_foliage'))
+    entries = leaf['to_place']['entries']
+    placed = [_state_string(entry['data']) for entry in entries]
+
+    assert (leaf['type'], foliage['type']) == ('minecraft:simple_block', 'minecraft:simple_block')
+    assert leaf['to_place']['type'] == 'minecraft:weighted'
+    assert {entry['weight'] for entry in entries} == {1}
+    assert len(placed) == 4
+    assert _ring_plants() == {'paradox_leaf': set(placed), 'glasher_foliage': {_state_string(foliage['to_place'])}}
+    half = 'half=top,open=false,powered=true,waterlogged=false'
+    assert set(placed) == {f'minecraft:iron_trapdoor[facing={f},{half}]' for f in ('east', 'north', 'south', 'west')}
+    wire = 'attached=false,disarmed=true,east=false,north=false,powered=true,south=false,west=false'
+    assert _state_string(foliage['to_place']) == f'minecraft:tripwire[{wire}]'
+
+
+@pytest.mark.parametrize('name', ['paradox_leaf', 'paradox_leaf_rare', 'glasher_foliage'])
+def test_plants_stand_on_grass_in_air(name: str) -> None:
+    """Test each plant asks for air, with grass below: never on a treetop, water, sand, fire mud or a warped clump."""
+    placed = _read(f'worldgen/placed_feature/{name}.json')
+
+    assert placed['feature'] == f'paradox:{name.removesuffix("_rare")}'
+    assert [m['type'] for m in placed['placement'][-3:]] == [
+        'minecraft:heightmap',
+        'minecraft:biome',
+        'minecraft:block_predicate_filter',
+    ]
+    assert _modifier(placed, 'heightmap')['heightmap'] == 'WORLD_SURFACE_WG'
+    assert _modifier(placed, 'block_predicate_filter')['predicate'] == {
+        'type': 'minecraft:all_of',
+        'predicates': [
+            {'type': 'minecraft:matching_block_tag', 'tag': 'minecraft:air'},
+            {'type': 'minecraft:matching_blocks', 'blocks': 'minecraft:grass_block', 'offset': [0, -1, 0]},
+        ],
+    }
+
+
+def test_plants_grow_as_often_as_planned() -> None:
+    """Test 4 leaves a chunk in the wastes and one in 3 chunks beside them, and one patch of foliage in every chunk."""
+    leaf, rare, foliage = (
+        _read(f'worldgen/placed_feature/{name}.json')['placement'][:-3]
+        for name in ('paradox_leaf', 'paradox_leaf_rare', 'glasher_foliage')
+    )
+    sideways, level = ({'type': 'minecraft:trapezoid', 'min': -n, 'max': n, 'plateau': 0} for n in (5, 0))
+
+    assert leaf == [{'type': 'minecraft:count', 'count': 4}, {'type': 'minecraft:in_square'}]
+    assert rare == [{'type': 'minecraft:rarity_filter', 'chance': 3}, {'type': 'minecraft:in_square'}]
+    assert foliage == [
+        {'type': 'minecraft:in_square'},
+        {'type': 'minecraft:count', 'count': 16},
+        {'type': 'minecraft:offset', 'x': sideways, 'y': level, 'z': sideways},
+    ]
+
+
+def test_the_rift_gains_only_the_rare_leaf_at_its_end() -> None:
+    """Test the plain Rift keeps its plants in their order, with the rare leaf after them, east and west."""
+    kept = [*_GROUND, 'minecraft:trees_plains', 'paradox:sparse_dark_oak', 'minecraft:patch_grass_plain']
+    for biome in _SURFACE:
+        assert _read(f'worldgen/biome/{biome}.json')['features'][9] == [*kept, 'paradox:paradox_leaf_rare'], biome
+
+
+def test_desert_and_jungle_have_no_leaf() -> None:
+    """Test neither of the wastes' plants grows in the desert, the jungle, the Snowlands or the Primary Cave."""
+    for biome in ('magma_desert', 'duality_jungle', 'snowlands', 'primary_cave'):
+        assert not [f for f in _features(biome) if 'paradox_leaf' in f or 'glasher' in f], biome
 
 
 @pytest.mark.parametrize(

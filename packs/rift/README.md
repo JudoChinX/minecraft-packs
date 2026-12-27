@@ -6,11 +6,11 @@ from vanilla blocks.
 
 | Biome | Ground | Plants and features | Sky, fog, water | Where |
 |---|---|---|---|---|
-| `paradox:the_rift` ("The Paradox Rift") | grass tinted red (`#b8323c`) (the moss-block patches stopped in chunks generated from v0.47.0, minecraft/ideas#46) | sparse oak and dark oak with light-cyan leaves (`#7fe6e6`), red short grass; fire-mud puddles (about 1 chunk in 2) and warped clumps (about 1 in 3) | purple sky (`#5b2a86`), plum fog (`#7a3a6e`), mauve water (`#9a2f6a`), crimson spores | the surface, down to about y -37; in the new land, east of x 0 |
+| `paradox:the_rift` ("The Paradox Rift") | grass tinted red (`#b8323c`) (the moss-block patches stopped in chunks generated from v0.47.0, minecraft/ideas#46) | sparse oak and dark oak with light-cyan leaves (`#7fe6e6`), red short grass; fire-mud puddles (about 1 chunk in 2) and warped clumps (about 1 in 3); in the new land a paradox leaf in about 1 chunk of 3 | purple sky (`#5b2a86`), plum fog (`#7a3a6e`), mauve water (`#9a2f6a`), crimson spores | the surface, down to about y -37; in the new land, east of x 0 |
 | `paradox:the_rift_west` ("The Paradox Rift") | as the east | as the east | yellow-orange sky (`#e8a030`), pale amber fog (`#f0b868`), amber water (`#d08a2a`), crimson spores | the surface west of x 0: in the old land by the Mobs plugin's one-time repaint, in the new land by the biome source |
 | `paradox:magma_desert` ("The Magma Desert") | the Rift's, until rift sand and paradox magma are in the surface rule | none | burnt orange sky (`#c8562a`), light orange fog (`#e08a4a`), ooze for water (`#e2542a`, `#8a2f16` seen from inside it), ash | patches of the new land, see *The new land* |
 | `paradox:duality_jungle` ("The Duality Jungle") | the Rift's, until duality soil is in the surface rule | `paradox:duality_trees`, an empty placeholder until the trees are in | violet sky (`#6a5fa8`), pale gray violet fog (`#b9b4cf`), ooze for water, white ash | patches of the new land, see *The new land* |
-| `paradox:paradox_wastes` ("The Paradox Wastes") | the Rift's, until its own ground is in the surface rule | `paradox:paradox_leaf` and `paradox:glasher_foliage`, empty placeholders until the plants are in | pale gray green sky (`#7d8a86`) and fog (`#aab5a4`), ooze for water, drifting mycelium spores | patches of the new land, see *The new land* |
+| `paradox:paradox_wastes` ("The Paradox Wastes") | the Rift's own (Daxton: "same as the normal paradox rift"), its fire-mud puddles and warped clumps too; no rule in the surface rule | paradox leaves (4 tries a chunk) and patches of glasher foliage (one a chunk, up to 16 tufts); no trees and no short grass | pale gray green sky (`#7d8a86`) and fog (`#aab5a4`), ooze for water, drifting mycelium spores | patches of the new land, see *The new land* |
 | `paradox:snowlands` ("The Snowlands") | paradox snow, by the Mobs plugin's pass | black willows, by the same pass; the biome itself lists no features | pale lavender sky (`#c6b8ec`), lavender fog (`#d9cdf2`), pale purple water (`#a48fd8`), snowflakes; no rain or snow | 58 patches of the surface, by the Mobs plugin's repaint; never in the dimension's biome source |
 | `paradox:primary_cave` | deepslate, with blobs of tuff and smooth basalt | none | dark teal fog (`#0f2a2e`), warped spores | `depth` 0.8 and more: everything from about y -37 down to the floor |
 
@@ -28,6 +28,10 @@ from vanilla blocks.
   so 0 belongs to the plain Rift alone. `ring_west` gives the Rift's own biome its west sky up to x -1. A square of 160 x 160 blocks,
   and 16 round it, stays plain Rift for a castle (`ring_castle`): [`CASTLE_SQUARE`](CASTLE_SQUARE) is a copy of
   the Mobs plugin's `rift/castle_square.txt`, and the four gradients of `ring_castle` must follow it.
+- **The wastes' plants** are states of vanilla blocks that vanilla never makes, one line each in
+  [`RING_PLANTS`](RING_PLANTS): the paradox leaf is a closed iron trapdoor with power, in the upper half of its cell,
+  turned four ways; glasher foliage is a disarmed tripwire with power. The `mobs` resource pack draws them, and the
+  Mobs plugin keeps a leaf from turning back into a trapdoor. They grow on `grass_block` alone, never on a treetop.
 - **Terrain shape is vanilla's.** `noise_settings/rift.json` is the vanilla overworld's noise settings
   with `noise.min_y` and `noise.height` widened to match the dimension type, `material_rule` changed to
   `paradox:rift`, and four fields of the `noise_router`, `temperature`, `vegetation`, `continents` and `erosion`,

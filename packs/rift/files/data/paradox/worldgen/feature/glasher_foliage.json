@@ -1,3 +1,15 @@
 {
-  "type": "minecraft:no_op"
+  "to_place": {
+    "id": "minecraft:tripwire",
+    "properties": {
+      "attached": "false",
+      "disarmed": "true",
+      "east": "false",
+      "north": "false",
+      "powered": "true",
+      "south": "false",
+      "west": "false"
+    }
+  },
+  "type": "minecraft:simple_block"
 }
