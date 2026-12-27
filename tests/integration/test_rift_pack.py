@@ -117,6 +117,8 @@ def test_rift_noise_settings_widened() -> None:
         'paradox:magma_desert',
         'paradox:duality_jungle',
         'paradox:paradox_wastes',
+        'paradox:aquaria',
+        'paradox:glacier_ocean',
         'paradox:primary_cave',
     }
 
@@ -364,7 +366,11 @@ def test_rift_primary_cave_spawns_only_the_maniers_carrier() -> None:
 # 1007 on both axes, and everything the pack adds lies past it.
 _OLD_LOW, _OLD_HIGH = -1008, 1007
 _CLIMATE = ('temperature', 'humidity', 'continentalness', 'depth', 'erosion', 'weirdness')
-_ROUTER_FIELDS = ('temperature', 'vegetation', 'continents', 'erosion')
+_ROUTER_FIELDS = ('temperature', 'vegetation', 'continents', 'erosion', 'ridges')
+# Vanilla's height of the land before hills: below -0.605 the ring's sea is an ocean of ours. One value for each side.
+_OFFSET = 'minecraft:overworld/offset'
+_LAND, _SEA = 0.0, -1.0
+_NOISE = 'paradox:ring_p1'
 _OPERATORS: dict[str, Callable[[float, float], float]] = {
     'minecraft:add': lambda a, b: a + b,
     'minecraft:sub': lambda a, b: a - b,
@@ -393,7 +399,7 @@ def _ring_function(name: str) -> Any:
 def _density(function: Any, x: int, z: int, noises: dict[str, float]) -> float:
     """One of the ring's density functions at block x, 64, z, each noise a constant; an unknown type is a KeyError."""
     while isinstance(function, str):
-        function = _ring_function(function)
+        function = noises[function] if function == _OFFSET else _ring_function(function)
     if isinstance(function, int | float):
         value = float(function)
     elif function['type'] == 'minecraft:gradient':
@@ -412,11 +418,16 @@ def _density(function: Any, x: int, z: int, noises: dict[str, float]) -> float:
     return value
 
 
-def _ring(x: int, z: int, ring: float, edge: float) -> tuple[float, float, float]:
+def _ring(x: int, z: int, ring: float, edge: float, offset: float = _LAND) -> tuple[float, float, float]:
     """The router's temperature, vegetation and erosion at a column: above 0 is the desert, the jungle, the wastes."""
-    noises = {'paradox:ring': ring, 'paradox:ring_edge': edge}
+    noises = {_NOISE: ring, 'paradox:ring_edge': edge, _OFFSET: offset}
     desert, jungle, wastes = (_density(field, x, z, noises) for field in ('temperature', 'vegetation', 'erosion'))
     return desert, jungle, wastes
+
+
+def _ocean(x: int, z: int, offset: float, edge: float = 0.0) -> float:
+    """The router's ridges at a column: below 0 is Aquaria, above 0 the Glacier Ocean, 0 is neither."""
+    return _density('ridges', x, z, {'paradox:ring_edge': edge, _OFFSET: offset})
 
 
 def _castle() -> tuple[int, int, int, int]:
@@ -434,17 +445,17 @@ def _whole(value: float) -> int:
     return int(product)
 
 
+def _box(span: float | list[float]) -> tuple[int, int]:
+    """A climate range in whole ten-thousandths; one number is a point."""
+    low, high = span if isinstance(span, list) else (span, span)
+    return _whole(low), _whole(high)
+
+
 @cache
 def _boxes() -> list[tuple[str, dict[str, tuple[int, int]]]]:
     """Every biome of the dimension with its climate box, in whole ten-thousandths."""
     biomes = _read('dimension/rift.json')['generator']['biome_source']['biomes']
-    return [
-        (
-            entry['biome'],
-            {axis: (_whole(entry['parameters'][axis][0]), _whole(entry['parameters'][axis][1])) for axis in _CLIMATE},
-        )
-        for entry in biomes
-    ]
+    return [(entry['biome'], {axis: _box(entry['parameters'][axis]) for axis in _CLIMATE}) for entry in biomes]
 
 
 def _biomes_at(point: dict[str, int]) -> list[str]:
@@ -460,13 +471,14 @@ def test_ring_biomes_tile_the_climate() -> None:
     values = {
         'continentalness': (-20000, -1, 1, 20000),
         'depth': (-20000, 0, 7000, 9000, 20000),
-        'weirdness': (-20000, 20000),
+        'weirdness': (-20000, -2, -1, 0, 1, 2, 20000),
     }
     values |= edges
     for point in itertools.product(*values.values()):
         climate = dict(zip(values, point, strict=True))
-        # Two areas at once never come out of the ring's functions, and no box holds them.
-        two = climate['depth'] < 8000 and sum(climate[axis] > 0 for axis in edges) > 1
+        # Two areas at once, or an area in an ocean, never come out of the ring's functions, and no box holds them.
+        areas = sum(climate[axis] > 0 for axis in edges) + (climate['weirdness'] != 0)
+        two = climate['depth'] < 8000 and areas > 1
         assert len(_biomes_at(climate)) == (0 if two else 1), climate
     biomes = _read('dimension/rift.json')['generator']['biome_source']['biomes']
     assert {entry['parameters']['offset'] for entry in biomes} == {0.0}
@@ -475,26 +487,32 @@ def test_ring_biomes_tile_the_climate() -> None:
 @pytest.mark.parametrize(
     ('biome', 'climate'),
     [
-        ('the_rift', (-1.0, -1.0, -1.0, 0.0, -1.0)),
-        ('the_rift_west', (-1.0, -1.0, 1.0, 0.0, -1.0)),
-        ('magma_desert', (1.0, -1.0, 1.0, 0.0, -1.0)),
-        ('magma_desert', (1.0, -1.0, -1.0, 0.0, -1.0)),
-        ('duality_jungle', (-1.0, 1.0, 1.0, 0.0, -1.0)),
-        ('duality_jungle', (-1.0, 1.0, -1.0, 0.0, -1.0)),
-        ('paradox_wastes', (-1.0, -1.0, 1.0, 0.0, 1.0)),
-        ('paradox_wastes', (-1.0, -1.0, -1.0, 0.0, 1.0)),
-        ('primary_cave', (1.0, -1.0, 1.0, 1.0, -1.0)),
-        ('primary_cave', (-1.0, 1.0, -1.0, 1.0, -1.0)),
-        ('primary_cave', (-1.0, -1.0, -1.0, 1.0, 1.0)),
+        ('the_rift', (-1.0, -1.0, -1.0, 0.0, -1.0, 0.0)),
+        ('the_rift_west', (-1.0, -1.0, 1.0, 0.0, -1.0, 0.0)),
+        ('magma_desert', (1.0, -1.0, 1.0, 0.0, -1.0, 0.0)),
+        ('magma_desert', (1.0, -1.0, -1.0, 0.0, -1.0, 0.0)),
+        ('duality_jungle', (-1.0, 1.0, 1.0, 0.0, -1.0, 0.0)),
+        ('duality_jungle', (-1.0, 1.0, -1.0, 0.0, -1.0, 0.0)),
+        ('paradox_wastes', (-1.0, -1.0, 1.0, 0.0, 1.0, 0.0)),
+        ('paradox_wastes', (-1.0, -1.0, -1.0, 0.0, 1.0, 0.0)),
+        ('primary_cave', (1.0, -1.0, 1.0, 1.0, -1.0, 0.0)),
+        ('primary_cave', (-1.0, 1.0, -1.0, 1.0, -1.0, 0.0)),
+        ('primary_cave', (-1.0, -1.0, -1.0, 1.0, 1.0, 0.0)),
+        ('aquaria', (-1.0, -1.0, 1.0, 0.0, -1.0, -1.0)),
+        ('aquaria', (-1.0, -1.0, -1.0, 0.0, -1.0, -1.0)),
+        ('glacier_ocean', (-1.0, -1.0, 1.0, 0.0, -1.0, 1.0)),
+        ('glacier_ocean', (-1.0, -1.0, -1.0, 0.0, -1.0, 1.0)),
+        ('primary_cave', (-1.0, -1.0, 1.0, 1.0, -1.0, -1.0)),
+        ('primary_cave', (-1.0, -1.0, 1.0, 1.0, -1.0, 1.0)),
     ],
 )
 def test_ring_channels_name_their_biome(biome: str, climate: tuple[float, ...]) -> None:
-    """Test which biome temperature, humidity, continentalness, depth and erosion choose."""
-    assert _biomes_at(dict(zip(_CLIMATE, map(_whole, climate), strict=False))) == [f'paradox:{biome}']
+    """Test which biome temperature, humidity, continentalness, depth, erosion and weirdness choose."""
+    assert _biomes_at(dict(zip(_CLIMATE, map(_whole, climate), strict=True))) == [f'paradox:{biome}']
 
 
-def test_ring_replaces_only_four_channels() -> None:
-    """Test terrain, caves, water and veins stay vanilla's: the router's four unused channels alone are the pack's."""
+def test_ring_replaces_only_five_channels() -> None:
+    """Test terrain, caves, water and veins stay vanilla's: the router's five unused channels alone are the pack's."""
     settings = _read('worldgen/noise_settings/rift.json')
     router = settings.pop('noise_router')
 
@@ -503,8 +521,9 @@ def test_ring_replaces_only_four_channels() -> None:
         'vegetation': 'paradox:ring_jungle',
         'continents': 'paradox:ring_west',
         'erosion': 'paradox:ring_wastes',
+        'ridges': 'paradox:ring_ocean',
     }
-    kept = ('chunk_surface_level', 'depth', 'final_density', 'ridges')
+    kept = ('chunk_surface_level', 'depth', 'final_density')
     assert router == {field: f'minecraft:overworld/{field}' for field in kept}
     assert settings['noise'] == {'min_y': -416, 'height': 736}
     assert (settings['default_block'], settings['default_fluid']) == ('minecraft:stone', 'minecraft:water')
@@ -529,8 +548,10 @@ def test_ring_leaves_the_old_land_and_the_belt_alone() -> None:
             for ring in (-1.0, 0.0, 1.0):
                 assert max(_ring(along, across, ring, -1.0)) < 0, (along, across)
                 assert max(_ring(across, along, ring, -1.0)) < 0, (across, along)
+            assert _ocean(along, across, _SEA, -1.0) == 0 == _ocean(across, along, _SEA, -1.0), (along, across)
     for x, z, ring, edge in itertools.product((-1008, -500, 0, 1007), (-1008, 3, 1007), (-1, 0, 1), (-5, -1, 0, 1, 5)):
         assert max(_ring(x, z, ring, edge)) < 0, (x, z, ring, edge)
+        assert _ocean(x, z, _SEA, edge) == 0, (x, z, edge)
 
 
 def test_ring_starts_within_200_blocks() -> None:
@@ -540,11 +561,13 @@ def test_ring_starts_within_200_blocks() -> None:
     for edge, last in ((-1.0, 65), (-9.0, 65), (1.0, 200), (9.0, 200)):
         high, low = _OLD_HIGH + last, _OLD_LOW - last + 1
         for x, z in ((high, at), (at, high), (low, at), (at, low)):
-            assert max(max(_ring(x, z, ring, edge)) for ring in (-1.0, 0.0, 1.0)) < 0, (x, z, edge)
+            assert max(max(_ring(x, z, ring, edge)) for ring in (-1.0, 0.1, 1.0)) < 0, (x, z, edge)
+            assert _ocean(x, z, _SEA, edge) == 0, (x, z, edge)
         for x, z in ((high + 1, at), (at, high + 1), (low - 1, at), (at, low - 1)):
             assert _ring(x, z, 1.0, edge)[0] > 0, (x, z, edge)
             assert _ring(x, z, -1.0, edge)[1] > 0, (x, z, edge)
-            assert _ring(x, z, 0.0, edge)[2] > 0, (x, z, edge)
+            assert _ring(x, z, 0.1, edge)[2] > 0, (x, z, edge)
+            assert _ocean(x, z, _SEA, edge) != 0, (x, z, edge)
 
 
 def _bands(x: int, z: int) -> dict[int, list[int]]:
@@ -592,6 +615,55 @@ def test_ring_thresholds_keep_their_order() -> None:
     assert -low < high
 
 
+def test_ring_shares_are_the_computed_ones() -> None:
+    """Test the four numbers are those the ring's map was computed with, about 13 % for each area with this pattern."""
+    desert, jungle, wastes = (
+        _read(f'worldgen/density_function/ring_{name}.json')['input']['right']['right']
+        for name in ('desert', 'jungle', 'wastes')
+    )
+
+    assert (desert['right'], jungle['right']) == (0.386, 0.036)
+    assert (wastes['left']['right'], wastes['right']['left']) == (-0.059, 0.286)
+    noises = {
+        value for path in _json_files() for value in _strings(_read(str(path.relative_to(_DATA)))) if '_p1' in value
+    }
+    assert noises == {_NOISE}
+
+
+def test_ring_oceans_ask_vanillas_offset() -> None:
+    """Test an ocean begins where vanilla's own height function falls below -0.605, and that the pack replaces no vanilla file."""
+    sea = _read('worldgen/density_function/ring_sea.json')
+
+    assert _OFFSET in _strings(sea)
+    for offset, ocean in ((0.5, False), (-0.6, False), (-0.605, False), (-0.61, True), (-2.0, True)):
+        assert (_density(sea, 0, 0, {_OFFSET: offset}) > 0) is ocean, offset
+        assert (_ocean(1300, 0, offset) != 0) is ocean, offset
+    assert not (_RIFT.files_dir / 'data' / 'minecraft').exists()
+
+
+def test_ring_ocean_side() -> None:
+    """Test the line x = z parts the oceans: Aquaria south-west of it, the Glacier Ocean north-east, neither on it."""
+    for x, z in ((-1300, 0), (0, 1300), (1236, 1300), (-1300, -1236)):
+        assert _ocean(x, z, _SEA) == -1, (x, z)
+    for x, z in ((1300, 0), (0, -1300), (1300, 1236), (-1236, -1300)):
+        assert _ocean(x, z, _SEA) == 1, (x, z)
+    for at in (-1400, 1400):
+        assert _ocean(at, at, _SEA) == 0, at
+
+
+def test_ring_land_ends_where_the_ocean_begins() -> None:
+    """Test no column is ever in an ocean and an area at once, on any side of the shore and whatever the noise says."""
+    for x, z in ((1300, 0), (0, 1300), (-1499, 1200), (1300, 1300)):
+        for offset, ring in itertools.product(
+            (-2.0, -0.61, -0.6051, -0.605, -0.6049, -0.5, 0.3), (-1.0, -0.5, 0.1, 0.5, 1.0)
+        ):
+            areas = [_whole(value) for value in _ring(x, z, ring, 0.0, offset)]
+            assert not (max(areas) > 0 and _whole(_ocean(x, z, offset)) != 0), (x, z, offset, ring)
+            if offset < -0.605:
+                assert max(areas) <= 0, (x, z, offset, ring)
+        assert max(_ring(x, z, 1.0, 0.0, -0.5)) > 0, (x, z)
+
+
 def test_ring_west_splits_at_zero() -> None:
     """Test the Rift's own biome takes the west's sky up to x -4 and the east's from x 0 (a biome cell is 4 blocks)."""
     for x in range(-1500, 1500, 4):
@@ -615,17 +687,19 @@ def test_castle_square_is_the_plugins() -> None:
     assert (free[0], free[-1], len(free)) == ((x0 - 16, z0 - 16), (x1 + 16, z1 + 16), 192 * 192)
     for x, z, ring in itertools.product(range(x0 - 16, x1 + 17, 8), range(z0 - 16, z1 + 17, 8), (-1.0, 0.0, 1.0)):
         assert max(_ring(x, z, ring, -1.0)) < 0, (x, z)
+        assert _ocean(x, z, _SEA, -1.0) == 0, (x, z)
 
 
 def test_ring_noises_are_in_the_26_3_form() -> None:
     """Test the ring's noises name a base octave, not the first_octave of older guides, which 26.3 does not load."""
-    ring, edge = (_read(f'worldgen/noise/{name}.json') for name in ('ring', 'ring_edge'))
+    ring, edge = (_read(f'worldgen/noise/{name}.json') for name in ('ring_p1', 'ring_edge'))
 
     assert (ring['base_octave'], ring['octave_count']) == (-10, 2)
     assert (edge['base_octave'], edge.get('octave_count', 1)) == (-7, 1)
     for noise in (ring, edge):
         assert set(noise) <= {'base_amplitude', 'base_octave', 'octave_count'}
         assert 0.9 < noise['base_amplitude'] < 1
+    assert {path.stem for path in (_DATA / 'worldgen/noise').glob('ring*.json')} == {'ring_p1', 'ring_edge'}
 
 
 def test_ring_biomes_keep_the_rifts_ores() -> None:

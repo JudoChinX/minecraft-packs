@@ -114,7 +114,7 @@
     "depth": "minecraft:overworld/depth",
     "erosion": "paradox:ring_wastes",
     "final_density": "minecraft:overworld/final_density",
-    "ridges": "minecraft:overworld/ridges",
+    "ridges": "paradox:ring_ocean",
     "temperature": "paradox:ring_desert",
     "vegetation": "paradox:ring_jungle"
   },

@@ -1,0 +1,41 @@
+{
+  "left": {
+    "input": {
+      "left": "paradox:ring_place",
+      "right": "paradox:ring_sea",
+      "type": "minecraft:min"
+    },
+    "max": 1.0,
+    "min": 0.0,
+    "type": "minecraft:clamp"
+  },
+  "right": {
+    "input": {
+      "left": {
+        "left": {
+          "axis": "x",
+          "from_coordinate": -4096,
+          "from_value": -4096.0,
+          "to_coordinate": 4096,
+          "to_value": 4096.0,
+          "type": "minecraft:gradient"
+        },
+        "right": {
+          "axis": "z",
+          "from_coordinate": -4096,
+          "from_value": -4096.0,
+          "to_coordinate": 4096,
+          "to_value": 4096.0,
+          "type": "minecraft:gradient"
+        },
+        "type": "minecraft:sub"
+      },
+      "right": 64.0,
+      "type": "minecraft:div"
+    },
+    "max": 1.0,
+    "min": -1.0,
+    "type": "minecraft:clamp"
+  },
+  "type": "minecraft:mul"
+}

@@ -1,0 +1,9 @@
+{
+  "left": 40.0,
+  "right": {
+    "left": -0.605,
+    "right": "minecraft:overworld/offset",
+    "type": "minecraft:sub"
+  },
+  "type": "minecraft:mul"
+}

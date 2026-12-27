@@ -9,11 +9,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- `rift`: the land past the old border, blocks -1008 to 1007, has three biomes of its own, the Magma Desert (`paradox:magma_desert`), the Duality Jungle (`paradox:duality_jungle`) and the Paradox Wastes (`paradox:paradox_wastes`), chosen by place, with a strip of plain Rift along the old border and a square kept free for a castle. Paradox leaves and glasher foliage grow in the Wastes, and a few leaves in the new land's plain Rift. The west's yellow-orange sky now generates there by itself.
+- `rift`: the land past the old border, blocks -1008 to 1007, has five biomes of its own, the Magma Desert (`paradox:magma_desert`), the Duality Jungle (`paradox:duality_jungle`), the Paradox Wastes (`paradox:paradox_wastes`) and two oceans, Aquaria (`paradox:aquaria`) and the Glacier Ocean (`paradox:glacier_ocean`), chosen by place, with a strip of plain Rift along the old border and a square kept free for a castle. Paradox leaves and glasher foliage grow in the Wastes, and a few leaves in the new land's plain Rift. The west's yellow-orange sky now generates there by itself.
 
 ### Changed
 
-- `rift`: four channels of the noise router that only the biome source reads are the pack's own. Terrain, and every chunk that exists, stays as it is.
+- `rift`: five channels of the noise router that only the biome source reads are the pack's own. Terrain, and every chunk that exists, stays as it is.
 
 ## [0.53.1] - 2026-12-26
 

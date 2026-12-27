@@ -11,6 +11,7 @@ from vanilla blocks.
 | `paradox:magma_desert` ("The Magma Desert") | the Rift's, until rift sand and paradox magma are in the surface rule | none | burnt orange sky (`#c8562a`), light orange fog (`#e08a4a`), ooze for water (`#e2542a`, `#8a2f16` seen from inside it), ash | patches of the new land, see *The new land* |
 | `paradox:duality_jungle` ("The Duality Jungle") | the Rift's, until duality soil is in the surface rule | `paradox:duality_trees`, an empty placeholder until the trees are in | violet sky (`#6a5fa8`), pale gray violet fog (`#b9b4cf`), ooze for water, white ash | patches of the new land, see *The new land* |
 | `paradox:paradox_wastes` ("The Paradox Wastes") | the Rift's own (Daxton: "same as the normal paradox rift"), its fire-mud puddles and warped clumps too; no rule in the surface rule | paradox leaves (4 tries a chunk) and patches of glasher foliage (one a chunk, up to 16 tufts); no trees and no short grass | pale gray green sky (`#7d8a86`) and fog (`#aab5a4`), ooze for water, drifting mycelium spores | patches of the new land, see *The new land* |
+| `paradox:aquaria` ("Aquaria"), `paradox:glacier_ocean` ("The Glacier Ocean") | the Rift's sea floor | stubs, copies of `the_rift`, until their own are in | the Rift's | the deep sea of the new land, see *The new land* |
 | `paradox:snowlands` ("The Snowlands") | paradox snow, by the Mobs plugin's pass | black willows, by the same pass; the biome itself lists no features | pale lavender sky (`#c6b8ec`), lavender fog (`#d9cdf2`), pale purple water (`#a48fd8`), snowflakes; no rain or snow | 58 patches of the surface, by the Mobs plugin's repaint; never in the dimension's biome source |
 | `paradox:primary_cave` | deepslate, with blobs of tuff and smooth basalt | none | dark teal fog (`#0f2a2e`), warped spores | `depth` 0.8 and more: everything from about y -37 down to the floor |
 
@@ -21,11 +22,14 @@ from vanilla blocks.
 - **The new land, "the ring":** the world border goes from 2,000 to 3,000 blocks across, and the biome source
   chooses by place. The old land is blocks -1008 to 1007 on both axes; a strip of 64 to 200 blocks past it is
   always the plain Rift, and only beyond that can the Magma Desert (`ring_desert`), the Duality Jungle
-  (`ring_jungle`) and the Paradox Wastes (`ring_wastes`) be. One noise (`paradox:ring`) decides all three: high for
+  (`ring_jungle`), the Paradox Wastes (`ring_wastes`) and the two oceans (`ring_ocean`) be. One noise (`paradox:ring_p1`; its
+  pattern comes from its name) decides the three land areas: high for
   the desert, low for the jungle, a band in the middle for the wastes, with plain Rift between them, so no two ever
-  touch. The four numbers in those functions set how much land each gets; at least 0.05 of the noise must stay
+  touch. The four numbers in those functions set how much land each gets, about 13 % of the new land; at least 0.05 of the noise must stay
   between two areas. A new biome's climate box starts at 0.00015, not 0: the server compares whole ten-thousandths,
-  so 0 belongs to the plain Rift alone. `ring_west` gives the Rift's own biome its west sky up to x -1. A square of 160 x 160 blocks,
+  so 0 belongs to the plain Rift alone. **The oceans, Aquaria and the Glacier Ocean, follow the sea that the land has:** they are
+  where vanilla's `minecraft:overworld/offset`, the height of the land before its hills, is below -0.605 (`ring_sea`), and the
+  land areas end there. The line x = z parts them: Aquaria is south-west of it. `ring_west` gives the Rift's own biome its west sky up to x -1. A square of 160 x 160 blocks,
   and 16 round it, stays plain Rift for a castle (`ring_castle`): [`CASTLE_SQUARE`](CASTLE_SQUARE) is a copy of
   the Mobs plugin's `rift/castle_square.txt`, and the four gradients of `ring_castle` must follow it.
 - **The wastes' plants** are states of vanilla blocks that vanilla never makes, one line each in
@@ -34,8 +38,8 @@ from vanilla blocks.
   Mobs plugin keeps a leaf from turning back into a trapdoor. They grow on `grass_block` alone, never on a treetop.
 - **Terrain shape is vanilla's.** `noise_settings/rift.json` is the vanilla overworld's noise settings
   with `noise.min_y` and `noise.height` widened to match the dimension type, `material_rule` changed to
-  `paradox:rift`, and four fields of the `noise_router`, `temperature`, `vegetation`, `continents` and `erosion`,
-  changed to the ring's functions: only the biome source reads those four. Vanilla's functions of the same names are untouched, since
+  `paradox:rift`, and five fields of the `noise_router`, `temperature`, `vegetation`, `continents`, `erosion` and `ridges`,
+  changed to the ring's functions: only the biome source reads those five. Vanilla's functions of the same names are untouched, since
   terrain and water read them. A dimension must have its own noise settings to use its own surface rule
   and height. Those noise settings are numbers and references to vanilla density functions, taken from
   the 26.3 generated data published by
