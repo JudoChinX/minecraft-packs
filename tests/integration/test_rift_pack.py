@@ -19,7 +19,7 @@ _RIFT = load_pack(REPO_ROOT / 'packs' / 'rift')
 _DATA = _RIFT.files_dir / 'data' / 'paradox'
 _REFERENCE = re.compile(r'^paradox:([a-z0-9_/]+)$')
 _ORES = ('eatherite', 'pirelite', 'paralite', 'abyslite')
-_RING = ('magma_desert', 'duality_jungle')
+_RING = ('magma_desert', 'duality_jungle', 'paradox_wastes')
 _ORE_TARGETS = ['minecraft:stone_ore_replaceables', 'minecraft:deepslate_ore_replaceables']
 
 
@@ -629,7 +629,7 @@ def test_ring_noises_are_in_the_26_3_form() -> None:
 
 
 def test_ring_biomes_keep_the_rifts_ores() -> None:
-    """Test both biomes list the Rift's own ore step, item by item, and nothing in any step but that and the plants'."""
+    """Test every new biome lists the Rift's own ore step, item by item, and nothing in any step but that and the plants'."""
     ores = _read('worldgen/biome/the_rift.json')['features'][6]
     for biome in _RING:
         features = _read(f'worldgen/biome/{biome}.json')['features']
@@ -638,10 +638,12 @@ def test_ring_biomes_keep_the_rifts_ores() -> None:
         assert not [step for index, step in enumerate(features) if step and index not in {6, 9}], biome
 
 
-def test_magma_desert_grows_nothing() -> None:
-    """Test the desert has no plant, tree or fire mud, and the jungle its own trees alone."""
+def test_ring_biomes_grow_their_own_plants_alone() -> None:
+    """Test the desert has no plant, tree or fire mud, the jungle its own trees, the wastes the leaf and the foliage."""
     assert _read('worldgen/biome/magma_desert.json')['features'][9] == []
     assert _read('worldgen/biome/duality_jungle.json')['features'][9] == ['paradox:duality_trees']
+    plants = ['paradox:paradox_leaf', 'paradox:glasher_foliage']
+    assert _read('worldgen/biome/paradox_wastes.json')['features'][9] == plants
 
 
 @pytest.mark.parametrize(
@@ -649,10 +651,11 @@ def test_magma_desert_grows_nothing() -> None:
     [
         ('magma_desert', '#c8562a', '#e08a4a', 'minecraft:ash', 0.01),
         ('duality_jungle', '#6a5fa8', '#b9b4cf', 'minecraft:white_ash', 0.005),
+        ('paradox_wastes', '#7d8a86', '#aab5a4', 'minecraft:mycelium', 0.004),
     ],
 )
 def test_ring_colours(biome: str, sky: str, fog: str, particle: str, probability: float) -> None:
-    """Test each biome's sky, fog and drifting ash, the ooze for water, and the Rift's own grass, leaves and weather."""
+    """Test each biome's sky, fog and particles, the ooze for water, and the Rift's own grass, leaves and weather."""
     the_rift = _read('worldgen/biome/the_rift.json')
     ring = _read(f'worldgen/biome/{biome}.json')
     attributes = ring['attributes']
@@ -673,7 +676,7 @@ def test_ring_colours(biome: str, sky: str, fog: str, particle: str, probability
     strict=True, reason="the Rift's ooze (fleet/tickets#1038) is not merged yet; this mark goes when it is"
 )
 def test_ring_water_is_the_rifts() -> None:
-    """Test a river keeps its color across a biome's edge: the water of both biomes is the Rift's."""
+    """Test a river keeps its color across a biome's edge: the water of the new biomes is the Rift's."""
     the_rift = _read('worldgen/biome/the_rift.json')
     for biome in _RING:
         ring = _read(f'worldgen/biome/{biome}.json')
