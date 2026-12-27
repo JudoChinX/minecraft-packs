@@ -7,6 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.55.0] - 2026-12-27
+
+Two overworld biomes, the Enchanted Forest and the Volcanic Ruins: their blocks and items, the Fairy, the Golden Allay and the Wisp.
+
+### Added
+
+- `mobs` pack: three more mobs as BetterModel 3.5.0 display models: the Fairy, the Golden Allay and the Wisp.
+- `mobs` pack: 36 items, all original art: the Blue Enchanted Bush (`mobs:blue_enchanted_bush`), the Blue Enchanted Oak Leaves (`mobs:blue_enchanted_oak_leaves`), the Chiseled Lava Stone (`mobs:chiseled_lava_stone`), the Cracked Lava Stone (`mobs:cracked_lava_stone`), the Enchanted Oak Door (`mobs:enchanted_oak_door`), the Enchanted Oak Hanging Sign (`mobs:enchanted_oak_hanging_sign`), the Enchanted Oak Log (`mobs:enchanted_oak_log`), the Enchanted Oak Planks (`mobs:enchanted_oak_planks`), the Enchanted Oak Sapling (`mobs:enchanted_oak_sapling`), the Enchanted Oak Sign (`mobs:enchanted_oak_sign`), the Enchanted Oak Slab (`mobs:enchanted_oak_slab`), the Enchanted Oak Stairs (`mobs:enchanted_oak_stairs`), the Enchanted Oak Trapdoor (`mobs:enchanted_oak_trapdoor`), the Enchanted Oak Wood (`mobs:enchanted_oak_wood`), the Fairy Wand (`mobs:fairy_wand`), the Fairy Wing (`mobs:fairy_wing`), the Fire Crystal (`mobs:fire_crystal`), the Lava Stone (`mobs:lava_stone`), the Lava Stone Brick Slab (`mobs:lava_stone_brick_slab`), the Lava Stone Brick Stairs (`mobs:lava_stone_brick_stairs`), the Lava Stone Bricks (`mobs:lava_stone_bricks`), the Lava Stone Pillar (`mobs:lava_stone_pillar`), the Lava Stone Slab (`mobs:lava_stone_slab`), the Lava Stone Stairs (`mobs:lava_stone_stairs`), the Magenta Enchanted Oak Leaves (`mobs:magenta_enchanted_oak_leaves`), the Magmatic Dust (`mobs:magmatic_dust`), the Orange Enchanted Bush (`mobs:orange_enchanted_bush`), the Pink Enchanted Bush (`mobs:pink_enchanted_bush`), the Pink Enchanted Oak Leaves (`mobs:pink_enchanted_oak_leaves`), the Polished Lava Stone (`mobs:polished_lava_stone`), the Polished Lava Stone Slab (`mobs:polished_lava_stone_slab`), the Polished Lava Stone Stairs (`mobs:polished_lava_stone_stairs`), the Potent Lava Stone (`mobs:potent_lava_stone`), the Potent Magma (`mobs:potent_magma`), the Purple Enchanted Oak Leaves (`mobs:purple_enchanted_oak_leaves`) and the Rough Lava Stone (`mobs:rough_lava_stone`).
+- `mobs` pack: vanilla blocks the pack now draws and names as the biomes' own, wherever they are placed. **Every waxed exposed copper block, door and trapdoor and every waxed exposed cut copper block, stairs and slab looks like enchanted oak; every crimson sign and hanging sign is an enchanted oak one; and resin brick, end stone brick and red nether brick stairs and slabs are lava stone, polished lava stone and lava stone brick ones.** Their block states are in `assets/minecraft/blockstates/`, the sign textures in `assets/minecraft/textures/gui/`, and the names in `assets/minecraft/lang/en_us.json`. The full blocks of resin, end stone and red nether brick are unchanged.
+
+### Changed
+
+- `mobs` pack: `brown_mushroom_block.json`, `red_mushroom_block.json` and `mushroom_stem.json` in `assets/minecraft/blockstates/` draw the borrowed states of the biomes' full blocks. Every other existing model, texture and item is unchanged, and so is the pack icon.
+
+minecraft-ref: 3b3b1e024b816a6b1768ea919cfdf8e3ce16a546
+
 ## [0.54.0] - 2026-12-27
 
 The Scoavers, six floating mobs of the Paradox Rift's ravines, and the Paradox Golem in its new look.

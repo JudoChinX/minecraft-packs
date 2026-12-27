@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "mobs:block/lava_stone_bricks",
+    "side": "mobs:block/lava_stone_bricks",
+    "top": "mobs:block/lava_stone_bricks"
+  }
+}

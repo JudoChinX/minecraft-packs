@@ -122,6 +122,9 @@ _ITEMS = (
     'scoavar_slice',
     'scoaver_chestplate',
     'scoaver_projectile',
+    'fairy_wand',
+    'fairy_wing',
+    'magmatic_dust',
 )
 _MODELS = (
     'blob',
@@ -229,6 +232,9 @@ _MODELS = (
     'scoavar_sentinel',
     'scoaver',
     'scoaver_sentinel',
+    'fairy',
+    'golden_allay',
+    'wisp',
 )
 # Uploaded models are whatever files sit in built-mobs/ (uploads come and go through a web page), never a fixed list.
 _UPLOADS = tuple(sorted(path.stem for path in (REPO_ROOT / 'built-mobs').glob('upl_*.bbmodel')))

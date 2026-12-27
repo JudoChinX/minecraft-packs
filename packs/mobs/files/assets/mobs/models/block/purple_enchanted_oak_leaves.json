@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "mobs:block/purple_enchanted_oak_leaves"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_wall_hanging_sign",
+  "textures": {
+    "all": "mobs:block/enchanted_oak_hanging_sign",
+    "particle": "mobs:block/enchanted_oak_log"
+  }
+}
