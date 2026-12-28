@@ -30,10 +30,11 @@
 # drawn as the Spike Trap, open or shut; since 0.52.0 the orange carpet's model, texture and English name
 # (assets/minecraft/models, textures and lang), drawn as the paradox snow mat, original art; since 0.55.0 the
 # blockstates, sign textures and English names of the vanilla blocks the two overworld biomes borrow, original art
-# (CHANGELOG.md lists them); the blockstates of seven corals, whose dry states are the Alluring Sanctuary's plants, and the
-# new moon's picture, our own full red moon; and pack.png, a front view
-# of the Enchanter model's head and hat drawn from that model and its texture. The Illusioner recolour that drew the
-# Enchanter until 0.5.0 is gone; it lives on, unchanged, in the separate enchanter pack.
+# (CHANGELOG.md lists them); the same for the vanilla blocks the Limeclover and Purpleheart sets borrow (a crimson door is
+# also named Purpleheart Door); the mangrove propagule's blockstate, whose ages 1 to 3 are the Pastel Estate's bushes; the
+# blockstates of seven corals, whose dry states are the Alluring Sanctuary's plants; the new moon's picture, our own full
+# red moon; and pack.png, a front view of the Enchanter model's head and hat drawn from that model and its texture. The
+# Illusioner recolour that drew the Enchanter until 0.5.0 is gone; it lives on, unchanged, in the separate enchanter pack.
 
 [pack]
 description = "Mobs — the Enchanter and Daxton's mobs"

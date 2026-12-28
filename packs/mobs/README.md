@@ -112,7 +112,10 @@ Every custom mob look on the server this repository serves, as one resource pack
 Since 0.6.0 the Enchanter is the 3D model, and the pack no longer recolours the Illusioner: it holds no
 vanilla texture, and its build downloads nothing from Mojang. Its files under `assets/minecraft/` are the
 items atlas below and, since 0.10.0, the mushroom stem's blockstate (since 0.13.0 also the brown and red mushroom
-blocks' and the petrified oak slab's; since 0.26.0 the tripwire's; below), all JSON files; and, since 0.52.0, the paradox snow mat's three files (below), one of them an original PNG. The recolour lives on, unchanged, in the separate [`enchanter`](../enchanter/) pack. The
+blocks' and the petrified oak slab's; since 0.26.0 the tripwire's; below), all JSON files; since 0.52.0, the paradox snow
+mat's three files (below); the block sets' blockstates, names and sign boards (since 0.55.0; `blocksets.json` lists
+them); the mangrove propagule's blockstate (the Pastel Estate's bushes); and the seven corals' blockstates and the new
+moon's picture (the Alluring Sanctuary). Every PNG among them is original art. The recolour lives on, unchanged, in the separate [`enchanter`](../enchanter/) pack. The
 pack's icon, `files/pack.png`, is a front view of the Enchanter model's head and hat, drawn from that model and its
 texture.
 

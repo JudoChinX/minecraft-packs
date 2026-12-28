@@ -14,8 +14,8 @@ from vanilla blocks.
 | `paradox:primary_cave` | deepslate, with blobs of tuff and smooth basalt | none | dark teal fog (`#0f2a2e`), warped spores | `depth` 0.8 and more: everything from about y -37 down to the floor |
 
 - **The dimension type** reaches from **y -416 to 320** (`min_y` -416, `height` 736, `logical_height`
-  736). It is the overworld's in everything else: skylight, day and night, beds work, respawn anchors
-  do not (`minecraft:gameplay/respawn_anchor_works` false, as the overworld), raids cannot start, and a
+  736). It is the overworld's in everything else but the moon (below): skylight, day and
+  night, beds work, respawn anchors do not (`minecraft:gameplay/respawn_anchor_works` false, as the overworld), raids cannot start, and a
   Nether portal spawns no piglins.
 - **The moon is always new**, which the `mobs` resource pack paints as a full red moon. The dimension type asks for the
   timeline tag `paradox:in_rift`: vanilla's `in_overworld` with `paradox:red_moon` in place of `minecraft:moon`.
