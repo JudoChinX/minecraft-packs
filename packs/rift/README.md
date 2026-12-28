@@ -37,9 +37,10 @@ from vanilla blocks.
   [`RING_PLANTS`](RING_PLANTS): the paradox leaf is a closed iron trapdoor with power, in the upper half of its cell,
   turned four ways; glasher foliage is a disarmed tripwire with power. The `mobs` resource pack draws them, and the
   Mobs plugin keeps a leaf from turning back into a trapdoor. They grow on `grass_block` alone, never on a treetop.
-- **The new land's blocks** are states of the huge-mushroom blocks that the game never makes and no world holds, one
-  line each in [`RING_STATES`](RING_STATES), a copy of the Mobs plugin's `rift/ring_states.txt`. The `mobs` pack draws
-  them. Duality soil is a `brown_mushroom_block` and the wood a `mushroom_stem`: a tree asks what block is below it, and the
+- **The new land's blocks** are states of the huge-mushroom blocks that no vanilla feature places, one line each in
+  [`RING_STATES`](RING_STATES), a copy of the Mobs plugin's `rift/ring_states.txt`. The `mobs` pack draws them. Like the ores,
+  they need the server's mushroom-block updates off (Paper's `block-updates.disable-mushroom-block-updates`), or logs and
+  leaves change as they generate. Duality soil is a `brown_mushroom_block` and the wood a `mushroom_stem`: a tree asks what block is below it, and the
   game can ask for a block but not for its state, so on one block trees would grow on trees. The three trees are vanilla's
   mega jungle, jungle and oak trees with our blocks, without vines or cocoa.
 - **Sea grass** is a planted mangrove propagule of age 0 in water. It stands on clay by vanilla's own rule, so the pack
@@ -51,8 +52,9 @@ from vanilla blocks.
   terrain and water read them. A dimension must have its own noise settings to use its own surface rule
   and height. Those noise settings are numbers and references to vanilla density functions, taken from
   the 26.3 generated data published by
-  [misode/mcmeta](https://github.com/misode/mcmeta/tree/26.3-data-json). No other vanilla file is copied.
-  Everything else (the dimension, its type, the biomes, the surface rule, the features and the loot
+  [misode/mcmeta](https://github.com/misode/mcmeta/tree/26.3-data-json). The three duality
+  trees have the shape of vanilla's `mega_jungle_tree`, `jungle_tree` and `oak`, field by field. No other vanilla file is copied.
+  Everything else (the dimension, its type, the biomes, the surface rule, the other features and the loot
   table) is original, and refers to vanilla features, density functions and surface pieces by id.
 - **Below y -64 the stone is solid.** Vanilla's density functions keep their y gradients absolute, so
   the extra 352 blocks have no noise caves, and neither biome lists a carver (vanilla's cave carver

@@ -26,6 +26,8 @@ def _ring_states() -> dict[str, str]:
     lines = (RIFT.directory / 'RING_STATES').read_text(encoding='utf-8').splitlines()
     rows = [line.split('\t') for line in lines if line and not line.startswith('#')]
     assert len({row[0] for row in rows}) == len({row[1] for row in rows}) == len(rows)
+    ores = (RIFT.directory / 'ORE_STATES').read_text(encoding='utf-8').splitlines()
+    assert not {row[1] for row in rows} & set(ores)
     return {row[0]: row[1] for row in rows}
 
 
@@ -79,6 +81,31 @@ def test_ring_states_are_complete() -> None:
         assert re.fullmatch(base + faces, state), block
 
 
+def test_the_rule_round_the_ring_is_as_it_was() -> None:
+    """Test bedrock and the ore veins come first, then the surface, the primary cave and the deepslate, in that order."""
+    rules = read('worldgen/material_rule/rift.json')['sequence']
+
+    assert rules[:3] == [
+        'minecraft:bedrock_floor',
+        'minecraft:overworld/copper_ore_vein',
+        'minecraft:overworld/iron_ore_vein',
+    ]
+    assert [rule['if_true'] for rule in rules[3:5]] == [
+        {'type': 'minecraft:above_preliminary_surface'},
+        {'type': 'minecraft:biome', 'biome_is': 'paradox:primary_cave'},
+    ]
+    assert rules[5:] == ['minecraft:overworld/underground']
+
+
+def test_magma_patches_are_wide_and_flat() -> None:
+    """Test the noise is in the 26.3 form and has patches of about 32 blocks, not speckles."""
+    noise = read('worldgen/noise/magma.json')
+
+    assert (noise['base_octave'], noise['octave_count']) == (-5, 2)
+    assert set(noise) == {'base_amplitude', 'base_octave', 'octave_count'}
+    assert 0.9 < noise['base_amplitude'] < 1
+
+
 def test_ring_ground_comes_before_vanillas() -> None:
     """Test the two areas' ground is asked first, and everything not taken falls through to vanilla's rule."""
     rules = _surface_rules()
@@ -113,9 +140,12 @@ def test_desert_ground_is_magma_in_patches_on_deep_sand() -> None:
     magma, sand = (_steps(item)[0] for item in rule['sequence'])
     floor = {'type': 'minecraft:stone_depth', 'surface_type': 'floor', 'add_surface_depth': False}
 
-    assert magma[0]['type'] == 'minecraft:noise_threshold'
-    assert magma[0]['noise'] == 'paradox:magma'
-    assert 0 < magma[0]['min_threshold'] < 1 < magma[0]['max_threshold']
+    assert magma[0] == {
+        'type': 'minecraft:noise_threshold',
+        'noise': 'paradox:magma',
+        'min_threshold': 0.31,
+        'max_threshold': 10,
+    }
     assert magma[1:] == [_NOT_UNDER_WATER, {**floor, 'offset': 1, 'secondary_depth_range': 0}]
     assert sand == [{**floor, 'offset': 3, 'secondary_depth_range': 2}]
 

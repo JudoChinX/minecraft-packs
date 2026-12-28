@@ -19,7 +19,7 @@
                 {
                   "if_true": {
                     "max_threshold": 10,
-                    "min_threshold": 0.35,
+                    "min_threshold": 0.31,
                     "noise": "paradox:magma",
                     "type": "minecraft:noise_threshold"
                   },
