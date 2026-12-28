@@ -72,6 +72,8 @@ Every custom mob look on the server this repository serves, as one resource pack
 - **Daxton's 47th batch** (0.52.0, the Snowlands), from the same pipeline: the Paradox Polar Bear, its raw and cooked
   hides, the Paradox Snow Block and the six Black Willow blocks (borrowed brown mushroom block states), their sounds,
   and the paradox snow mat (below).
+- **Daxton's 55th and 56th batches and the Alluring Sanctuary**, from the same pipeline: the Croaky, the Duality
+  Monkey, the Dust Devil, the Flowered Turtle, the Ice Mite, the Prieft Fish and the Sugar Fly.
 - **Daxton's batches 54, 57 and 58**, from the same pipeline: the Arch Pillager and his wand, the Varner, the Dawn
   Corruptor and the Blorb with its two membranes, and the Nebula and its fist drawn anew.
 - **The Pastel Estate**, from the same pipeline: the Pastel Skeleton and the Pastel Zombie, the Limeclover wood set, the
@@ -116,7 +118,7 @@ vanilla texture, and its build downloads nothing from Mojang. Its files under `a
 items atlas below and, since 0.10.0, the mushroom stem's blockstate (since 0.13.0 also the brown and red mushroom
 blocks' and the petrified oak slab's; since 0.26.0 the tripwire's; below), all JSON files; since 0.52.0, the paradox snow
 mat's three files (below); the block sets' blockstates, names and sign boards (since 0.55.0; `blocksets.json` lists
-them); the mangrove propagule's blockstate (the Pastel Estate's bushes); and the seven corals' blockstates and the new
+them); the mangrove propagule's blockstate (the Pastel Estate's bushes and, in water, sea grass); and the seven corals' blockstates and the new
 moon's picture (the Alluring Sanctuary). Every PNG among them is original art. The recolour lives on, unchanged, in the separate [`enchanter`](../enchanter/) pack. The
 pack's icon, `files/pack.png`, is a front view of the Enchanter model's head and hat, drawn from that model and its
 texture.

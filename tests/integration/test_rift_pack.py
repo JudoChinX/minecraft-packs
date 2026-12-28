@@ -90,6 +90,7 @@ def test_rift_biomes_have_no_carvers() -> None:
         'the_rift_west',
         'snowlands',
         'pastel_estate',
+        'sunshine_plateau',
         'alluring_sanctuary',
         'primary_cave',
         *_RING,
@@ -379,6 +380,40 @@ def test_pastel_estate_colours() -> None:
     assert estate['attributes']['minecraft:visual/sky_color'] == '#cfe6ff'
     assert estate['attributes']['minecraft:visual/fog_color'] == '#f6e4f2'
     assert 'minecraft:visual/ambient_particles' not in estate['attributes']
+
+
+def test_sunshine_plateau_is_stored_only() -> None:
+    """Test the dimension never generates the Sunshine Plateau: only the Mobs plugin's pass stores it in a chunk."""
+    assert (_DATA / 'worldgen/biome/sunshine_plateau.json').is_file()
+    assert 'paradox:sunshine_plateau' not in _strings(_read('dimension/rift.json'))
+
+
+def test_sunshine_plateau_is_dry_and_warm() -> None:
+    """Test it never rains or freezes there: no snow layer may cover the tables of the hills."""
+    plateau = _read('worldgen/biome/sunshine_plateau.json')
+
+    assert plateau['has_precipitation'] is False
+    assert plateau['temperature'] == 0.8
+
+
+def test_sunshine_plateau_spawns_nothing_and_has_no_features() -> None:
+    """Test the biome adds no spawn, carver or feature: the Mobs plugin raises its hills and spawns its mobs."""
+    plateau = _read('worldgen/biome/sunshine_plateau.json')
+    spawns = plateau['attributes']['minecraft:gameplay/natural_mob_spawns']
+
+    assert spawns == {'argument': {'spawn_costs': {}, 'spawns_by_category': {}}, 'modifier': 'overlay'}
+    assert plateau['features'] == [[]] * 11
+    assert plateau['carvers'] == []
+
+
+def test_sunshine_plateau_colours() -> None:
+    """Test the yellow grass and leaves, pale yellow sky and fog and light blue water, and that nothing drifts."""
+    plateau = _read('worldgen/biome/sunshine_plateau.json')
+
+    assert plateau['effects'] == {'foliage_color': '#ffd93b', 'grass_color': '#ffd93b', 'water_color': '#6fd0d8'}
+    assert plateau['attributes']['minecraft:visual/sky_color'] == '#ffe98a'
+    assert plateau['attributes']['minecraft:visual/fog_color'] == '#fff3c0'
+    assert 'minecraft:visual/ambient_particles' not in plateau['attributes']
 
 
 def test_the_sanctuary_is_stored_only() -> None:

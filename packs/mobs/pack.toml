@@ -15,11 +15,12 @@
 # Adventurer, the Corrupted Skeleton, the Ender Jellopeeth, the Enderknight, the Monstrosity of Ender, the Paradox
 # Golem, the Paradox Skeleton, the Paradox Zombie, the Scoava, the Scoava Sentinel, the Scoavar, the Scoavar Sentinel,
 # the Scoaver, the Scoaver Sentinel, the Fairy, the Golden Allay, the Wisp, the Arch Pillager, the Blorb, the Dawn
-# Corruptor, the Pastel Skeleton, the Pastel Zombie, the Varner, the Flowered Turtle and the Sugar Fly; nineteen item
-# models (assets/mobs/): Jello, the Harmonizer Tentacle, the Cooked Harmonizer Tentacle, the Tropical Slime, the Orb of
-# Dominance, the Ancient Callings, the Cutlass, the Peg Leg, the Crocofang Tooth, the Throwing Knife, the Coconut, the
-# Redstone Golem Head and its glowing-eyes twin, the Wicked Geomancer's Necklace, the Banana, the Illager Crown (also worn,
-# through assets/mobs/equipment/), the Junk Axe, the Sand Dust, and the Moldy Oak Planks (a block model,
+# Corruptor, the Pastel Skeleton, the Pastel Zombie, the Varner, the Flowered Turtle, the Sugar Fly, the Croaky, the
+# Duality Monkey, the Dust Devil, the Ice Mite and the Prieft Fish; nineteen item models (assets/mobs/): Jello, the
+# Harmonizer Tentacle, the Cooked Harmonizer Tentacle, the Tropical Slime, the Orb of Dominance, the Ancient Callings,
+# the Cutlass, the Peg Leg, the Crocofang Tooth, the Throwing Knife, the Coconut, the Redstone Golem Head and its
+# glowing-eyes twin, the Wicked Geomancer's Necklace, the Banana, the Illager Crown (also worn, through
+# assets/mobs/equipment/), the Junk Axe, the Sand Dust, and the Moldy Oak Planks (a block model,
 # assets/mobs/models/block/); the items atlas (assets/minecraft/atlases/items.json), which gives the illagers' and the
 # pirates' heads the client's own pillager texture and the Hopping Pig the client's own pig texture by name, so the pack
 # ships no Mojang pixels; the mushroom stem's blockstate (assets/minecraft/blockstates/mushroom_stem.json), vanilla's
@@ -31,7 +32,7 @@
 # (assets/minecraft/models, textures and lang), drawn as the paradox snow mat, original art; since 0.55.0 the
 # blockstates, sign textures and English names of the vanilla blocks the two overworld biomes borrow, original art
 # (CHANGELOG.md lists them); the same for the vanilla blocks the Limeclover and Purpleheart sets borrow (a crimson door is
-# also named Purpleheart Door); the mangrove propagule's blockstate, whose ages 1 to 3 are the Pastel Estate's bushes; the
+# also named Purpleheart Door); the mangrove propagule's blockstate, whose ages 1 to 3 are the Pastel Estate's bushes, and a wet one of age 0 sea grass; the
 # blockstates of seven corals, whose dry states are the Alluring Sanctuary's plants; the new moon's picture, our own full
 # red moon; and pack.png, a front view of the Enchanter model's head and hat drawn from that model and its texture. The
 # Illusioner recolour that drew the Enchanter until 0.5.0 is gone; it lives on, unchanged, in the separate enchanter pack.

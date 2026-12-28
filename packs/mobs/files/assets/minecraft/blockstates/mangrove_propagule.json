@@ -1,7 +1,10 @@
 {
   "variants": {
-    "age=0,hanging=false": {
+    "age=0,hanging=false,waterlogged=false": {
       "model": "minecraft:block/mangrove_propagule"
+    },
+    "age=0,hanging=false,waterlogged=true": {
+      "model": "mobs:block/paradox_sea_grass"
     },
     "age=0,hanging=true": {
       "model": "minecraft:block/mangrove_propagule_hanging_0"

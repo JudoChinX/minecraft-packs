@@ -141,6 +141,14 @@ _ITEMS = (
     'paranoo_flower',
     'alluring_sugar_cane',
     'alluring_sugar',
+    'bucket_of_ooze',
+    'bucket_of_purple_ooze',
+    'cooked_prieft_fish',
+    'glasher_foliage',
+    'paradox_leaf',
+    'paradox_sea_grass',
+    'paradox_sea_weed',
+    'raw_prieft_fish',
 )
 _MODELS = (
     'blob',
@@ -259,6 +267,11 @@ _MODELS = (
     'varner',
     'flowered_turtle',
     'sugar_fly',
+    'croaky',
+    'duality_monkey',
+    'dust_devil',
+    'ice_mite',
+    'prieft_fish',
 )
 # Uploaded models are whatever files sit in built-mobs/ (uploads come and go through a web page), never a fixed list.
 _UPLOADS = tuple(sorted(path.stem for path in (REPO_ROOT / 'built-mobs').glob('upl_*.bbmodel')))
@@ -306,6 +319,9 @@ _BLOCKS = (
     'purpleheart_log_z',
     'stripped_purpleheart_log_x',
     'stripped_purpleheart_log_z',
+    'duality_oak_log_x',
+    'duality_oak_log_z',
+    'rift_sand',
 )
 _BORROWED = {
     'moldy_oak_planks': 'mushroom_stem',
@@ -678,11 +694,13 @@ def test_every_block_set_piece_draws_only_its_own_models() -> None:
         assert (_ASSETS / 'mobs' / 'items' / f'{block}.json').is_file()
 
 
-def test_propagule_draws_three_bushes() -> None:
-    """Test a standing mangrove propagule of age 1, 2 or 3 is a pastel bush, and every other one is still vanilla's."""
+def test_propagule_draws_three_bushes_and_the_sea_grass() -> None:
+    """Test a standing propagule of age 1 to 3 is a pastel bush, a wet one of age 0 sea grass, any other vanilla's."""
     path = _ASSETS / 'minecraft' / 'blockstates' / 'mangrove_propagule.json'
     variants = json.loads(path.read_text())['variants']
-    assert len(variants) == 10
+    assert len(variants) == 11
+    assert variants.pop('age=0,hanging=false,waterlogged=true')['model'] == 'mobs:block/paradox_sea_grass'
+    variants['age=0,hanging=false'] = variants.pop('age=0,hanging=false,waterlogged=false')
     for age, hanging in itertools.product('01234', ('true', 'false')):
         model = variants[f'age={age},hanging={hanging}']['model']
         if hanging == 'true':
