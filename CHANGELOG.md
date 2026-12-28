@@ -15,6 +15,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - `rift`: five channels of the noise router that only the biome source reads are the pack's own. Terrain, and every chunk that exists, stays as it is.
 
+## [0.56.4] - 2026-12-28
+
+minecraft-ref: 5c7a9e3ac1eb00cad3448c68c01bf5dc3e6e851e
+
+### Changed
+
+- Removed model Test Src B.
+
+## [0.56.3] - 2026-12-28
+
+minecraft-ref: bdc14ba680a25bad4d318a096c9d4d6f204d1df1
+
+### Changed
+
+- Removed model Test Src A.
+
 ## [0.56.2] - 2026-12-28
 
 minecraft-ref: 048fa56dd6fc8e6000d7ba3607b3abc29a7f95e3
