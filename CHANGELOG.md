@@ -34,6 +34,38 @@ Ooze for the Rift's water, and the blocks and mobs of Mobs batches 55 and 56.
 - `mobs` pack: `assets/minecraft/lang/en_us.json` gains one name: every crimson door, wherever it is, is also **called** a "Purpleheart Door".
 - `built-mobs.zip`: `built_squog.json` and `built_box_elder_bug.json` are the version 2 specs, which spawn in the Alluring Sanctuary.
 
+## [0.56.4] - 2026-12-28
+
+minecraft-ref: 5c7a9e3ac1eb00cad3448c68c01bf5dc3e6e851e
+
+### Changed
+
+- Removed model Test Src B.
+
+## [0.56.3] - 2026-12-28
+
+minecraft-ref: bdc14ba680a25bad4d318a096c9d4d6f204d1df1
+
+### Changed
+
+- Removed model Test Src A.
+
+## [0.56.2] - 2026-12-28
+
+minecraft-ref: 048fa56dd6fc8e6000d7ba3607b3abc29a7f95e3
+
+### Changed
+
+- New model Test Src B, downloaded by Daxton.
+
+## [0.56.1] - 2026-12-27
+
+minecraft-ref: 90c6554f7d47800d1808dd73b306df6e69a8cafa
+
+### Changed
+
+- New model Test Src A, drawn by Daxton.
+
 ## [0.56.0] - 2026-12-28
 
 The Arch Pillager and his wand, three mobs of the Sunshine Plateau, the Pastel Estate's blocks and night mobs, and the Nebula redrawn.
