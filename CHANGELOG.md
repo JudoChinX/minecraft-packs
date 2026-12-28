@@ -19,7 +19,7 @@ The Pastel Estate, a biome of the Paradox Rift. Only the `rift` pack changes.
 
 - `rift` pack: the biome `paradox:pastel_estate` ("The Pastel Estate"): pastel green grass, a pale blue sky, pink fog and mint water, no rain or snow, no spawns and no features. The dimension never generates it; the Mobs plugin's pass writes it into stored chunks, and once it has, every later pack must keep it.
 
-minecraft-ref: bf15edb11356319190a4598fc85b2ec0701ef65f
+minecraft-ref: 5c7a9e3ac1eb00cad3448c68c01bf5dc3e6e851e
 
 ## [0.56.4] - 2026-12-28
 
