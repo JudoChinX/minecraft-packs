@@ -1,0 +1,9 @@
+# The states the rift pack places in the bigger Rift, tab-separated: id, state (docs/superpowers/plans/2026-12-26-paradox-rift-ring/count.md, Task 3).
+# The log is the upright one. The pack repository holds a copy, packs/rift/RING_STATES.
+duality_oak_log	minecraft:mushroom_stem[down=false,east=false,north=false,south=false,up=true,west=false]
+black_duality_oak_leaves	minecraft:mushroom_stem[down=false,east=false,north=false,south=false,up=false,west=true]
+white_duality_oak_leaves	minecraft:mushroom_stem[down=false,east=false,north=false,south=true,up=false,west=false]
+paradox_magma	minecraft:mushroom_stem[down=false,east=true,north=false,south=true,up=false,west=false]
+paradox_ice	minecraft:mushroom_stem[down=false,east=false,north=false,south=false,up=true,west=true]
+duality_soil	minecraft:brown_mushroom_block[down=false,east=true,north=true,south=true,up=false,west=true]
+rift_sand	minecraft:brown_mushroom_block[down=false,east=true,north=true,south=true,up=false,west=false]

@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- `rift`: the land past the old border, blocks -1008 to 1007, has five biomes of its own, the Magma Desert (`paradox:magma_desert`), the Duality Jungle (`paradox:duality_jungle`), the Paradox Wastes (`paradox:paradox_wastes`) and two oceans, Aquaria (`paradox:aquaria`) and the Glacier Ocean (`paradox:glacier_ocean`), chosen by place, with a strip of plain Rift along the old border and a square kept free for a castle. Paradox leaves and glasher foliage grow in the Wastes, and a few leaves in the new land's plain Rift. The west's yellow-orange sky now generates there by itself.
+- `rift`: the land past the old border, blocks -1008 to 1007, has five biomes of its own, the Magma Desert (`paradox:magma_desert`), the Duality Jungle (`paradox:duality_jungle`), the Paradox Wastes (`paradox:paradox_wastes`) and two oceans, Aquaria (`paradox:aquaria`) and the Glacier Ocean (`paradox:glacier_ocean`), chosen by place, with a strip of plain Rift along the old border and a square kept free for a castle. Paradox leaves and glasher foliage grow in the Wastes, and a few leaves in the new land's plain Rift. The desert is rift sand with patches of paradox magma, the jungle duality soil with duality oaks in three sizes; sea grass grows on beds of clay in Aquaria, and spikes of paradox ice stand in the Glacier Ocean. They need the Mobs plugin and `mobs` pack that know these blocks. The west's yellow-orange sky now generates there by itself.
 
 ### Changed
 

@@ -1,6 +1,7 @@
-# The Paradox Wastes' two plants: id<TAB>the state the pack places. The Mobs plugin's rift/ring_plants.txt holds the same lines.
+# The new land's plants, two of the Paradox Wastes and Aquaria's sea grass: id<TAB>the state the pack places. The Mobs plugin's rift/ring_plants.txt holds the same lines.
 paradox_leaf	minecraft:iron_trapdoor[facing=east,half=top,open=false,powered=true,waterlogged=false]
 paradox_leaf	minecraft:iron_trapdoor[facing=north,half=top,open=false,powered=true,waterlogged=false]
 paradox_leaf	minecraft:iron_trapdoor[facing=south,half=top,open=false,powered=true,waterlogged=false]
 paradox_leaf	minecraft:iron_trapdoor[facing=west,half=top,open=false,powered=true,waterlogged=false]
 glasher_foliage	minecraft:tripwire[attached=false,disarmed=true,east=false,north=false,powered=true,south=false,west=false]
+paradox_sea_grass	minecraft:mangrove_propagule[age=0,hanging=false,stage=1,waterlogged=true]

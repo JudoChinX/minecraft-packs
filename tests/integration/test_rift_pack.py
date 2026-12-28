@@ -12,11 +12,13 @@ from typing import Any
 import pytest
 
 from minecraft_packs.build import pack_entries
-from minecraft_packs.config import load_pack
-from tests.helpers import REPO_ROOT
+from tests.rift_data import DATA as _DATA
+from tests.rift_data import RIFT as _RIFT
+from tests.rift_data import features as _features
+from tests.rift_data import read as _read
+from tests.rift_data import ring_plants as _ring_plants
+from tests.rift_data import state_string as _state_string
 
-_RIFT = load_pack(REPO_ROOT / 'packs' / 'rift')
-_DATA = _RIFT.files_dir / 'data' / 'paradox'
 _REFERENCE = re.compile(r'^paradox:([a-z0-9_/]+)$')
 _ORES = ('eatherite', 'pirelite', 'paralite', 'abyslite')
 _RING = ('magma_desert', 'duality_jungle', 'paradox_wastes')
@@ -37,27 +39,11 @@ def _json_files() -> list[Path]:
     return sorted(_DATA.rglob('*.json'))
 
 
-def _read(relative: str) -> Any:
-    """The JSON file at a path under data/paradox/."""
-    return json.loads((_DATA / relative).read_text(encoding='utf-8'))
-
-
 def _modifier(placed: dict[str, Any], kind: str) -> dict[str, Any]:
     """The one placement modifier of a type in a placed feature."""
     found = [m for m in placed['placement'] if m['type'] == f'minecraft:{kind}']
     assert len(found) == 1, f'{kind}: {found}'
     return found[0]
-
-
-def _features(biome: str) -> list[str]:
-    """Every placed feature a biome lists, over all its steps."""
-    return [feature for step in _read(f'worldgen/biome/{biome}.json')['features'] for feature in step]
-
-
-def _state_string(state: dict[str, Any]) -> str:
-    """A block state as BorrowedBlock.blockData() writes it: id[key=value,...], keys sorted."""
-    properties = ','.join(f'{key}={value}' for key, value in sorted(state['properties'].items()))
-    return f'{state["id"]}[{properties}]'
 
 
 def test_rift_is_a_data_pack_for_26_3() -> None:
@@ -735,17 +721,6 @@ def test_oceans_do_not_freeze() -> None:
 _GROUND = ['paradox:fire_mud', 'paradox:warped_clump']
 
 
-def _ring_plants() -> dict[str, set[str]]:
-    """The states of the wastes' two plants, id to states, from RING_PLANTS: the one place in the pack that names them."""
-    plants: dict[str, set[str]] = {}
-    lines = (_RIFT.directory / 'RING_PLANTS').read_text(encoding='utf-8').splitlines()
-    for line in (line for line in lines if line and not line.startswith('#')):
-        plant, state = line.split('\t')
-        assert state not in plants.setdefault(plant, set()), line
-        plants[plant].add(state)
-    return plants
-
-
 def test_wastes_ground_is_the_rifts() -> None:
     """Test the wastes' ground is the plain Rift's: no surface rule of their own, its fire mud and warped clumps, no tree."""
     plants = _read('worldgen/biome/paradox_wastes.json')['features'][9]
@@ -765,7 +740,10 @@ def test_wastes_plants_are_the_plugins_states() -> None:
     assert leaf['to_place']['type'] == 'minecraft:weighted'
     assert {entry['weight'] for entry in entries} == {1}
     assert len(placed) == 4
-    assert _ring_plants() == {'paradox_leaf': set(placed), 'glasher_foliage': {_state_string(foliage['to_place'])}}
+    plants = _ring_plants()
+    assert plants['paradox_leaf'] == set(placed)
+    assert plants['glasher_foliage'] == {_state_string(foliage['to_place'])}
+    assert set(plants) == {'paradox_leaf', 'glasher_foliage', 'paradox_sea_grass'}
     half = 'half=top,open=false,powered=true,waterlogged=false'
     assert set(placed) == {f'minecraft:iron_trapdoor[facing={f},{half}]' for f in ('east', 'north', 'south', 'west')}
     wire = 'attached=false,disarmed=true,east=false,north=false,powered=true,south=false,west=false'
