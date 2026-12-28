@@ -7,15 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-The Alluring Sanctuary's biome, and a red moon over the Rift.
+## [0.59.0] - 2026-12-28
 
-Ooze for the Rift's water, and the blocks and mobs of Mobs batches 55 and 56.
+Ooze for the Rift's water, Paradox Gravel, a red moon over the Rift, the Alluring Sanctuary's biome and wood, and the blocks and mobs of Mobs batches 55 and 56.
 
 ### Added
 
 - `rift` pack: the biome `paradox:alluring_sanctuary` ("The Alluring Sanctuary"): a pale lilac sky, pink-white fog, turquoise water, pink grass and purple vines, no rain or snow, no spawns and no features. The dimension never generates it; the Mobs plugin's pass writes it into stored chunks, and once it has, every later pack must keep it.
 - `rift` pack: the Rift's moon is always the new moon (the timeline `paradox:red_moon`), for a `mobs` resource pack to paint red.
 - `mobs` pack: two more mobs as BetterModel 3.5.0 display models, the Flowered Turtle and the Sugar Fly.
+- `mobs` pack: five more mobs as BetterModel 3.5.0 display models, the Duality Monkey, the Dust Devil, the Croaky, the Ice Mite and the Prieft Fish, with their atlas stand-in textures.
+- `mobs` pack: the blocks and items of the ooze and of the bigger Rift: Rift Sand, Duality Soil, the Duality Oak's log, planks, sapling and black and white leaves, Paradox Magma, Paradox Ice, the Paradox Leaf, Glasher Foliage, Paradox Sea Grass and Sea Weed, the Bucket of Ooze, the Bucket of Purple Ooze, and the Raw and Cooked Prieft Fish. Sea grass is the waterlogged half of a planted mangrove propagule's state that no game makes (`mangrove_propagule.json` in `assets/minecraft/blockstates/`).
 - `mobs` pack: the Purpleheart wood set, Alluring Soil and Alluring Grass. The logs and planks are borrowed mushroom stem states; the leaves, flowering leaves, soil and grass are brown mushroom block states. The door borrows the crimson door, so **every crimson door looks like Purpleheart**, wherever it is.
 - `mobs` pack: the Purpleheart Bush, the Sun Pitcher, the Moon Flower, the Paranoo Flower, Alluring Sugar Cane and Alluring Sugar. The plants are the dry states of the tube, fire, brain, bubble and horn corals and of the fire and brain coral fans, so **those corals out of water look like our plants**; a waterlogged one is still vanilla's.
 - `mobs` pack: the picture of the new moon is a full red moon of our own, in every world a client sees at new moon unless the Mobs jar keeps the other worlds off that phase.
@@ -30,6 +32,8 @@ Ooze for the Rift's water, and the blocks and mobs of Mobs batches 55 and 56.
 - `mobs` pack: `brown_mushroom_block.json` and `mushroom_stem.json` in `assets/minecraft/blockstates/` draw the new borrowed states. Every other existing model, texture and item is unchanged, and so is the pack icon.
 - `mobs` pack: `assets/minecraft/lang/en_us.json` gains one name: every crimson door, wherever it is, is also **called** a "Purpleheart Door".
 - `built-mobs.zip`: `built_squog.json` and `built_box_elder_bug.json` are the version 2 specs, which spawn in the Alluring Sanctuary.
+
+minecraft-ref: 5a2c5ca3db383d1bbd761c257cf098602d1e782b
 
 ## [0.58.0] - 2026-12-28
 
