@@ -31,6 +31,22 @@ Ooze for the Rift's water, and the blocks and mobs of Mobs batches 55 and 56.
 - `mobs` pack: `assets/minecraft/lang/en_us.json` gains one name: every crimson door, wherever it is, is also **called** a "Purpleheart Door".
 - `built-mobs.zip`: `built_squog.json` and `built_box_elder_bug.json` are the version 2 specs, which spawn in the Alluring Sanctuary.
 
+## [0.58.0] - 2026-12-28
+
+The three Blubs, the Endersent and the Licker redrawn after Daxton's pictures, and new art for the enchanted oak and lava stone blocks.
+
+### Changed
+
+- `mobs` pack: the Blub, the Dip Blub, the Dark Dip Blub, the Endersent and the Licker are new BetterModel display models, painted pixel by pixel. The Dip Blub and the Dark Dip Blub gain a tail in three parts; the Endersent gains its crest, thorns, face and chest eye as parts of their own, over five textures (`bettermodel:item/endersent_skin_1` to `_5`), and the Licker is drawn over two (`licker_skin_1` and `_2`).
+- `mobs` pack: the enchanted oak set is a medium blue wood: the log, planks, door, trapdoor, sign and hanging sign, with their items and sign screens. The trapdoor has the door's window. The four enchanted oak leaves are drawn as small leaves over one another.
+- `mobs` pack: the lava stone set is dark rock with lava in its seams: the lava stone and its chiseled, cracked, polished, rough, potent, brick and pillar forms, and the potent magma. The chiseled stone carries a magma cube. Every other existing model, texture and item is unchanged, and so is the pack icon.
+
+### Removed
+
+- `mobs` pack: the textures `bettermodel:item/endersent_endersent` and `bettermodel:item/licker_licker`, which only the old models used.
+
+minecraft-ref: 4a0cbe126e8b3940f26cb6d0089bf32f3cf046da
+
 ## [0.57.0] - 2026-12-28
 
 The Pastel Estate, a biome of the Paradox Rift. Only the `rift` pack changes.
