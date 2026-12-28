@@ -884,8 +884,8 @@ def test_desert_and_jungle_have_no_leaf() -> None:
 # Water, and the fog seen from inside it. Daxton named Aquaria's purple ooze; the shades are ours.
 _OOZE = ('#e2542a', '#8a2f16')
 _PURPLE_OOZE = ('#8a3fd0', '#3d1766')
-# The Rift's ooze until Daxton has answered q3287d5c2 (minecraft/ideas#59).
-_GLACIER_WATER = _OOZE
+# Icy light blue, Daxton's answer (q3287d5c2, minecraft/ideas#59); the shades are ours.
+_GLACIER_WATER = ('#8fdcf5', '#3f8fb8')
 
 
 @pytest.mark.parametrize(
@@ -922,9 +922,9 @@ def test_ring_colours(
 
 
 def test_ring_water_is_the_rifts() -> None:
-    """Test a river keeps its color across a biome's edge: the water of the new biomes is the Rift's."""
+    """Test a river keeps its color across a biome's edge: the water of the new land is the Rift's (the oceans have their own)."""
     the_rift = _read('worldgen/biome/the_rift.json')
-    for biome in (*_RING, 'glacier_ocean'):
+    for biome in _RING:
         ring = _read(f'worldgen/biome/{biome}.json')
         assert ring['effects']['water_color'] == the_rift['effects']['water_color'], biome
         water_fog = 'minecraft:visual/water_fog_color'

@@ -20,14 +20,14 @@
     },
     "minecraft:visual/fog_color": "#dcd2f5",
     "minecraft:visual/sky_color": "#b9a8e8",
-    "minecraft:visual/water_fog_color": "#8a2f16"
+    "minecraft:visual/water_fog_color": "#3f8fb8"
   },
   "carvers": [],
   "downfall": 0.4,
   "effects": {
     "foliage_color": "#7fe6e6",
     "grass_color": "#b8323c",
-    "water_color": "#e2542a"
+    "water_color": "#8fdcf5"
   },
   "features": [
     [],
