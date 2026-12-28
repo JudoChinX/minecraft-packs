@@ -436,6 +436,13 @@ _CORALS = {
 }
 # The Pastel Estate's bushes: a standing mangrove propagule of each of these ages.
 _BUSHES = {'1': 'pastel_green_bush', '2': 'pastel_red_bush', '3': 'pastel_purple_bush'}
+# The spawn groups the Mobs jar knows (BuiltRules in JudoChinX/minecraft): a version 1 spec may name only the first eight.
+_GROUPS_V1 = ('forest', 'plains', 'desert', 'snowy', 'ocean', 'caves', 'nether', 'end')
+_GROUPS = (*_GROUPS_V1, 'rift', 'pastel_estate', 'alluring_sanctuary')
+_SPECS = tuple(sorted(path.stem for path in (REPO_ROOT / 'built-mobs').glob('built_*.json')))
+# A door's facings, each a quarter turn on from east, as vanilla's door blockstates rotate them.
+_FACINGS = ('east', 'south', 'west', 'north')
+_HALVES = {'lower': 'bottom', 'upper': 'top'}
 # The block sets: whole families of blocks that are data in JudoChinX/minecraft (blocksets/*.json). sync_to_packs.py writes
 # this file beside the pack: each borrowed state's base and faces, and the vanilla block each shaped piece borrows whole.
 # A sign is two vanilla blocks (`walls` has the one on a wall), its board is a picture of the pack's own under the name the
@@ -459,9 +466,9 @@ def test_mobs_recolours_nothing() -> None:
     """Test the pack takes nothing from the client jar: no Illusioner recolour, so the build downloads nothing for it.
 
     The files it may hold under ``assets/minecraft/`` are the items atlas, each borrowed block's blockstate and the
-    tripwire's, JSON naming vanilla textures and block models, and the paradox snow mat's three: the orange carpet's
-    model, its one name, and the mat's own PNG, original art. A block set adds its pieces' blockstates and, for its signs,
-    their names and original boards; no other pixels.
+    tripwire's, JSON naming vanilla textures and block models, and the vanilla files listed in ``_RESKIN``: the paradox snow
+    mat's model, name and PNG, the propagule's and the seven corals' blockstates, and the new moon's picture. A block set
+    adds its pieces' blockstates, their names and, for its signs, its boards. Every PNG among them is original art.
     """
     assert _MOBS.vanilla is None
     assert not _MOBS.textures
@@ -699,6 +706,63 @@ def test_a_dry_coral_is_a_sanctuary_plant_and_a_wet_one_is_vanillas(coral: str) 
 def test_purpleheart_door_borrows_the_crimson_door() -> None:
     """Test the Purpleheart door is among the block sets' borrowed pieces, on vanilla's crimson door."""
     assert _SETS['pieces']['purpleheart_door'] == 'crimson_door'
+
+
+@pytest.mark.parametrize('door', sorted(piece for piece in _SETS['pieces'] if piece.endswith('_door')))
+def test_a_borrowed_door_turns_as_a_vanilla_door(door: str) -> None:
+    """Test every state of a borrowed door draws its own half and hinge, turned as vanilla turns its doors.
+
+    A closed door turns with its facing; an open one a quarter turn more with a left hinge, a quarter less with a right.
+    """
+    path = _ASSETS / 'minecraft' / 'blockstates' / f'{_SETS["pieces"][door]}.json'
+    variants = json.loads(path.read_text())['variants']
+    expected = {}
+    for (turn, facing), half, hinge, opened in itertools.product(
+        enumerate(_FACINGS), ('lower', 'upper'), ('left', 'right'), ('false', 'true')
+    ):
+        swing = 0 if opened == 'false' else {'left': 1, 'right': 3}[hinge]
+        suffix = '_open' if opened == 'true' else ''
+        model = f'mobs:block/{door}_{_HALVES[half]}_{hinge}{suffix}'
+        rotation = (turn + swing) % 4 * 90
+        variant = {'model': model, 'y': rotation} if rotation else {'model': model}
+        expected[f'facing={facing},half={half},hinge={hinge},open={opened}'] = variant
+
+    assert variants == expected
+
+
+def test_the_new_moon_is_a_red_disc_on_black() -> None:
+    """Test the new moon's picture: 32 by 32, opaque, black in the corners (the sky adds it) and red in the middle."""
+    path = _ASSETS / 'minecraft' / 'textures' / 'environment' / 'celestial' / 'moon' / 'new_moon.png'
+    with Image.open(path) as picture:
+        moon = picture.convert('RGBA')
+
+    assert moon.size == (32, 32)
+    assert moon.getchannel('A').getextrema() == (255, 255)
+    assert {moon.getpixel(corner) for corner in itertools.product((0, 31), repeat=2)} == {(0, 0, 0, 255)}
+    red, green, blue, _ = moon.getpixel((16, 16))
+    assert red > 2 * max(green, blue)
+
+
+def _spawn_groups(spec: str) -> tuple[int, list[str]]:
+    """A built mob's spec version and the spawn groups it names: under ``natural`` in version 2, beside it in 1."""
+    mob = json.loads((REPO_ROOT / 'built-mobs' / f'{spec}.json').read_text())
+    spawn = mob.get('spawn', {})
+    natural = spawn.get('natural')
+    return mob.get('version', 1), (natural if isinstance(natural, dict) else spawn).get('biomes', [])
+
+
+@pytest.mark.parametrize('spec', _SPECS)
+def test_every_built_mob_names_only_groups_the_jar_knows(spec: str) -> None:
+    """Test each spec's spawn groups are ones the Mobs jar accepts for its version."""
+    version, groups = _spawn_groups(spec)
+
+    assert set(groups) <= set(_GROUPS_V1 if version == 1 else _GROUPS)
+
+
+@pytest.mark.parametrize('spec', ('built_box_elder_bug', 'built_squog'))
+def test_the_old_built_mobs_of_the_sanctuary_spawn_there(spec: str) -> None:
+    """Test the two older mobs the Sanctuary takes name it: the server reads the released specs, not the jar's."""
+    assert 'alluring_sanctuary' in _spawn_groups(spec)[1]
 
 
 def test_tripwire_draws_the_trap_only_when_disarmed() -> None:
