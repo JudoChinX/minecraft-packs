@@ -1,0 +1,4 @@
+# The place kept free for the Arch Pillager's castle in the bigger Paradox Rift: x0<TAB>z0<TAB>x1<TAB>z1, blocks, both ends inside.
+# 160 x 160 blocks, whole chunks, against the belt. RingLand reads it; the rift pack keeps a copy (packs/rift/CASTLE_SQUARE) and
+# leaves the square, and 16 blocks round it, plain Rift. Chosen for dry, flat ground; fixed once the land is made.
+1072	144	1231	303

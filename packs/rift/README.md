@@ -6,8 +6,13 @@ from vanilla blocks.
 
 | Biome | Ground | Plants and features | Sky, fog, water | Where |
 |---|---|---|---|---|
-| `paradox:the_rift` ("The Paradox Rift") | grass tinted red (`#b8323c`) (the moss-block patches stopped in chunks generated from v0.47.0, minecraft/ideas#46) | sparse oak and dark oak with light-cyan leaves (`#7fe6e6`), red short grass; fire-mud puddles (about 1 chunk in 2) and warped clumps (about 1 in 3) | purple sky (`#5b2a86`), plum fog (`#7a3a6e`), ooze for water (`#e2542a`, `#8a2f16` seen from inside it; minecraft/ideas#69), crimson spores | the surface, down to about y -37 |
-| `paradox:the_rift_west` ("The Paradox Rift") | as the east | as the east | yellow-orange sky (`#e8a030`), pale amber fog (`#f0b868`), ooze as in the east (`#e2542a`), crimson spores | the surface west of x 0, by the Mobs plugin's one-time repaint; never in the dimension's biome source |
+| `paradox:the_rift` ("The Paradox Rift") | grass tinted red (`#b8323c`) (the moss-block patches stopped in chunks generated from v0.47.0, minecraft/ideas#46) | sparse oak and dark oak with light-cyan leaves (`#7fe6e6`), red short grass; fire-mud puddles (about 1 chunk in 2) and warped clumps (about 1 in 3); in the new land a paradox leaf in about 1 chunk of 3 | purple sky (`#5b2a86`), plum fog (`#7a3a6e`), ooze for water (`#e2542a`, `#8a2f16` seen from inside it; minecraft/ideas#69), crimson spores | the surface, down to about y -37; in the new land, east of x 0 |
+| `paradox:the_rift_west` ("The Paradox Rift") | as the east | as the east | yellow-orange sky (`#e8a030`), pale amber fog (`#f0b868`), ooze as in the east (`#e2542a`), crimson spores | the surface west of x 0: in the old land by the Mobs plugin's one-time repaint, in the new land by the biome source |
+| `paradox:magma_desert` ("The Magma Desert") | rift sand, 4 to 5 deep, under water too, with patches of paradox magma, 2 deep, on dry ground (`paradox:magma`, a noise) | none | burnt orange sky (`#c8562a`), light orange fog (`#e08a4a`), ooze for water (`#e2542a`, `#8a2f16` seen from inside it), ash | patches of the new land, see *The new land* |
+| `paradox:duality_jungle` ("The Duality Jungle") | duality soil, one deep, on dry ground | duality oaks (3 tries a chunk), black and white leaves mixed: a mega tree with a trunk of 2 x 2, a tall one and a small one | violet sky (`#6a5fa8`), pale gray violet fog (`#b9b4cf`), ooze for water, white ash | patches of the new land, see *The new land* |
+| `paradox:paradox_wastes` ("The Paradox Wastes") | the Rift's own (Daxton: "same as the normal paradox rift"), its fire-mud puddles and warped clumps too; no rule in the surface rule | paradox leaves (4 tries a chunk) and patches of glasher foliage (one a chunk, up to 16 tufts); no trees and no short grass | pale gray green sky (`#7d8a86`) and fog (`#aab5a4`), ooze for water, drifting mycelium spores | patches of the new land, see *The new land* |
+| `paradox:aquaria` ("Aquaria") | the Rift's sea floor, with small beds of clay | paradox sea grass on the clay, 2 beds a chunk of up to 16 tufts | clear blue-green sky (`#3f8fb0`) and fog (`#8fc4d0`), purple ooze for water (Daxton; `#8a3fd0`, `#3d1766` seen from inside it), no particles | the deep sea of the new land, south-west of the line x = z, see *The new land* |
+| `paradox:glacier_ocean` ("The Glacier Ocean") | the Rift's sea floor | spikes of paradox ice, 2 tries a chunk, from the top of the sea; where it is deep they float | pale violet sky (`#b9a8e8`) and fog (`#dcd2f5`), ooze for water until Daxton has chosen its color, snowflakes in the air; the sea does not freeze | the deep sea of the new land, north-east of that line, see *The new land* |
 | `paradox:snowlands` ("The Snowlands") | paradox snow, by the Mobs plugin's pass | black willows, by the same pass; the biome itself lists no features | pale lavender sky (`#c6b8ec`), lavender fog (`#d9cdf2`), pale purple water (`#a48fd8`), snowflakes; no rain or snow | 58 patches of the surface, by the Mobs plugin's repaint; never in the dimension's biome source |
 | `paradox:pastel_estate` ("The Pastel Estate") | grass tinted pastel green (`#b9f2a0`), by the Mobs plugin's pass | limeclover trees, bushes and leaf litter, by the same pass; the biome itself lists no features | pale blue sky (`#cfe6ff`), pink fog (`#f6e4f2`), mint water (`#a8dcd8`); no rain or snow | 6 patches of the surface, by the Mobs plugin's pass; never in the dimension's biome source |
 | `paradox:alluring_sanctuary` ("The Alluring Sanctuary") | by the Mobs plugin's pass | purpleheart trees, a garden and pools, by the same pass; the biome itself lists no features | pale lilac sky (`#e3d3ff`), pink-white fog (`#ffe3ee`), turquoise water (`#4fe0d0`), pink grass tint (`#f78cc6`), purple vines (`#8a4a86`); no rain or snow | patches of the surface, by the Mobs plugin's pass; never in the dimension's biome source |
@@ -21,13 +26,41 @@ from vanilla blocks.
   timeline tag `paradox:in_rift`: vanilla's `in_overworld` with `paradox:red_moon` in place of `minecraft:moon`.
   `timeline/red_moon.json` is vanilla's `moon.json` (26.3) with the phase fixed; its slime track is kept. The `rift`
   pack, the `mobs` pack and the Mobs jar go live together, or the Rift's sky is empty or other worlds get a red moon.
+- **The new land, "the ring":** the world border goes from 2,000 to 3,000 blocks across, and the biome source
+  chooses by place. The old land is blocks -1008 to 1007 on both axes; a strip of 64 to 200 blocks past it is
+  always the plain Rift, and only beyond that can the Magma Desert (`ring_desert`), the Duality Jungle
+  (`ring_jungle`), the Paradox Wastes (`ring_wastes`) and the two oceans (`ring_ocean`) be. One noise (`paradox:ring_p1`; its
+  pattern comes from its name) decides the three land areas: high for
+  the desert, low for the jungle, a band in the middle for the wastes, with plain Rift between them, so no two ever
+  touch. The four numbers in those functions set how much land each gets, about 13 % of the new land; at least 0.05 of the noise must stay
+  between two areas. A new biome's climate box starts at 0.00015, not 0: the server compares whole ten-thousandths,
+  so 0 belongs to the plain Rift alone. **The oceans, Aquaria and the Glacier Ocean, follow the sea that the land has:** they are
+  where vanilla's `minecraft:overworld/offset`, the height of the land before its hills, is below -0.605 (`ring_sea`), and the
+  land areas end there. The line x = z parts them: Aquaria is south-west of it. `ring_west` gives the Rift's own biome its west sky up to x -1. A square of 160 x 160 blocks,
+  and 16 round it, stays plain Rift for a castle (`ring_castle`): [`CASTLE_SQUARE`](CASTLE_SQUARE) is a copy of
+  the Mobs plugin's `rift/castle_square.txt`, and the four gradients of `ring_castle` must follow it.
+- **The wastes' plants** are states of vanilla blocks that vanilla never makes, one line each in
+  [`RING_PLANTS`](RING_PLANTS): the paradox leaf is a closed iron trapdoor with power, in the upper half of its cell,
+  turned four ways; glasher foliage is a disarmed tripwire with power. The `mobs` resource pack draws them, and the
+  Mobs plugin keeps a leaf from turning back into a trapdoor. They grow on `grass_block` alone, never on a treetop.
+- **The new land's blocks** are states of the huge-mushroom blocks that no vanilla feature places, one line each in
+  [`RING_STATES`](RING_STATES), a copy of the Mobs plugin's `rift/ring_states.txt`. The `mobs` pack draws them. Like the ores,
+  they need the server's mushroom-block updates off (Paper's `block-updates.disable-mushroom-block-updates`), or logs and
+  leaves change as they generate. Duality soil is a `brown_mushroom_block` and the wood a `mushroom_stem`: a tree asks what block is below it, and the
+  game can ask for a block but not for its state, so on one block trees would grow on trees. The three trees are vanilla's
+  mega jungle, jungle and oak trees with our blocks, without vines or cocoa.
+- **Sea grass** is a planted mangrove propagule of age 0 in water. It stands on clay by vanilla's own rule, so the pack
+  lays the clay first; only the Mobs plugin keeps it from growing into a tree.
 - **Terrain shape is vanilla's.** `noise_settings/rift.json` is the vanilla overworld's noise settings
-  with only `noise.min_y` and `noise.height` widened to match the dimension type and `material_rule`
-  changed to `paradox:rift`. A dimension must have its own noise settings to use its own surface rule
+  with `noise.min_y` and `noise.height` widened to match the dimension type, `material_rule` changed to
+  `paradox:rift`, and five fields of the `noise_router`, `temperature`, `vegetation`, `continents`, `erosion` and `ridges`,
+  changed to the ring's functions: only the biome source reads those five. Vanilla's functions of the same names are untouched, since
+  terrain and water read them. A dimension must have its own noise settings to use its own surface rule
   and height. Those noise settings are numbers and references to vanilla density functions, taken from
   the 26.3 generated data published by
-  [misode/mcmeta](https://github.com/misode/mcmeta/tree/26.3-data-json). The only other copy is the moon's timeline, above.
-  Everything else (the dimension, its type, the biomes, the surface rule, the features and the loot
+  [misode/mcmeta](https://github.com/misode/mcmeta/tree/26.3-data-json). The three duality
+  trees have the shape of vanilla's `mega_jungle_tree`, `jungle_tree` and `oak`, field by field. The only other copy is the moon's timeline, above.
+  Everything else (the dimension, its type, the biomes, the surface rule, the other features and the loot
   table) is original, and refers to vanilla features, density functions and surface pieces by id.
 - **Below y -64 the stone is solid.** Vanilla's density functions keep their y gradients absolute, so
   the extra 352 blocks have no noise caves, and neither biome lists a carver (vanilla's cave carver
@@ -50,15 +83,15 @@ from vanilla blocks.
 
 | Ore | Feature | Height | Vein size, per chunk | Biomes |
 |---|---|---|---|---|
-| eatherite | `paradox:eatherite_ore` | y -64 to 100 | 6, ×6 | both |
-| pirelite | `paradox:pirelite_ore`, and `paradox:pirelite_ore_lava` (6 more tries a chunk, kept only within 2 blocks of lava or magma) | y -100 to 0 | 4, ×3 | both |
-| paralite | `paradox:paralite_ore` | y -200 to -40 | 3, ×2 | both |
+| eatherite | `paradox:eatherite_ore` | y -64 to 100 | 6, ×6 | all |
+| pirelite | `paradox:pirelite_ore`, and `paradox:pirelite_ore_lava` (6 more tries a chunk, kept only within 2 blocks of lava or magma) | y -100 to 0 | 4, ×3 | all |
+| paralite | `paradox:paralite_ore` | y -200 to -40 | 3, ×2 | all |
 | abyslite | `paradox:abyslite_ore`, half hidden: a vein block next to air is discarded at even odds; it also replaces tuff, the Primary Cave's rock below about y -250 | y -400 to -120 | 3, one vein in 5 chunks | the Primary Cave only |
 
 - **`paradox:chests/ancient_ruin`** is the loot table of the chests in the Rift's ancient ruins (placed
   by the Mobs plugin). It draws vanilla's ancient-city chest table once; the plugin adds the Rift's own
   items to it as the chest is opened.
-- **Mob spawns:** the surface spawns nothing new (no surface biome lists a spawn). The Primary Cave lists only
+- **Mob spawns:** the surface, the new land's too, spawns nothing new (no surface biome lists a spawn). The Primary Cave lists only
   zombies (count 1 to 2, weight 100, one `spawn_costs` entry: charge 0.7, energy budget 0.4) and vanilla's bats. The Mobs
   plugin turns each zombie into a Manier (at most 4 within 64 blocks of a player); without Mobs, plain zombies spawn.
 - **The surface blocks:** the surface rule, `paradox:fire_mud` and `paradox:warped_clump` still name `grass_block`, `mud`

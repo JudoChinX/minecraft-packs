@@ -1,0 +1,22 @@
+{
+  "can_place_on": {
+    "blocks": "minecraft:water",
+    "type": "minecraft:matching_blocks"
+  },
+  "can_replace": {
+    "blocks": "minecraft:water",
+    "type": "minecraft:matching_blocks"
+  },
+  "state": {
+    "id": "minecraft:mushroom_stem",
+    "properties": {
+      "down": "false",
+      "east": "false",
+      "north": "false",
+      "south": "false",
+      "up": "true",
+      "west": "true"
+    }
+  },
+  "type": "minecraft:spike"
+}

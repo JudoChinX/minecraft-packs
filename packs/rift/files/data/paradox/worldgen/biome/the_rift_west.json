@@ -74,7 +74,8 @@
       "paradox:warped_clump",
       "minecraft:trees_plains",
       "paradox:sparse_dark_oak",
-      "minecraft:patch_grass_plain"
+      "minecraft:patch_grass_plain",
+      "paradox:paradox_leaf_rare"
     ],
     []
   ],

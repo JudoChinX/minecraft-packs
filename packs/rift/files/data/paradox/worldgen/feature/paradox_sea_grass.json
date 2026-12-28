@@ -1,0 +1,109 @@
+{
+  "features": [
+    {
+      "feature": {
+        "half_height": 1,
+        "radius": {
+          "max_inclusive": 3,
+          "min_inclusive": 2,
+          "type": "minecraft:uniform"
+        },
+        "state_provider": {
+          "id": "minecraft:clay"
+        },
+        "target": {
+          "predicates": [
+            {
+              "blocks": [
+                "minecraft:gravel",
+                "minecraft:sand",
+                "minecraft:dirt",
+                "minecraft:clay"
+              ],
+              "type": "minecraft:matching_blocks"
+            },
+            {
+              "fluids": "minecraft:water",
+              "offset": [
+                0,
+                1,
+                0
+              ],
+              "type": "minecraft:matching_fluids"
+            }
+          ],
+          "type": "minecraft:all_of"
+        },
+        "type": "minecraft:disk"
+      },
+      "placement": []
+    },
+    {
+      "feature": {
+        "to_place": {
+          "id": "minecraft:mangrove_propagule",
+          "properties": {
+            "age": "0",
+            "hanging": "false",
+            "stage": "1",
+            "waterlogged": "true"
+          }
+        },
+        "type": "minecraft:simple_block"
+      },
+      "placement": [
+        {
+          "count": 16,
+          "type": "minecraft:count"
+        },
+        {
+          "type": "minecraft:offset",
+          "x": {
+            "max": 3,
+            "min": -3,
+            "plateau": 0,
+            "type": "minecraft:trapezoid"
+          },
+          "y": {
+            "max": 0,
+            "min": 0,
+            "plateau": 0,
+            "type": "minecraft:trapezoid"
+          },
+          "z": {
+            "max": 3,
+            "min": -3,
+            "plateau": 0,
+            "type": "minecraft:trapezoid"
+          }
+        },
+        {
+          "heightmap": "OCEAN_FLOOR_WG",
+          "type": "minecraft:heightmap"
+        },
+        {
+          "predicate": {
+            "predicates": [
+              {
+                "blocks": "minecraft:water",
+                "type": "minecraft:matching_blocks"
+              },
+              {
+                "blocks": "minecraft:clay",
+                "offset": [
+                  0,
+                  -1,
+                  0
+                ],
+                "type": "minecraft:matching_blocks"
+              }
+            ],
+            "type": "minecraft:all_of"
+          },
+          "type": "minecraft:block_predicate_filter"
+        }
+      ]
+    }
+  ],
+  "type": "minecraft:sequence"
+}

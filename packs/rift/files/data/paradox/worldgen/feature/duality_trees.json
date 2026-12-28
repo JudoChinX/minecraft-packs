@@ -1,0 +1,14 @@
+{
+  "default": "paradox:duality_small_checked",
+  "features": [
+    {
+      "chance": 0.25,
+      "feature": "paradox:duality_mega_checked"
+    },
+    {
+      "chance": 0.4,
+      "feature": "paradox:duality_tall_checked"
+    }
+  ],
+  "type": "minecraft:random_selector"
+}

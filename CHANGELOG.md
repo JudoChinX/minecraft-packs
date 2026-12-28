@@ -11,6 +11,8 @@ The Pastel Estate's biome, the last part of it that 0.56.0 did not ship.
 
 The Alluring Sanctuary's biome, and a red moon over the Rift.
 
+The bigger Rift: five new biomes past the old border.
+
 Ooze for the Rift's water, and the blocks and mobs of Mobs batches 55 and 56.
 
 ### Added
@@ -24,6 +26,7 @@ Ooze for the Rift's water, and the blocks and mobs of Mobs batches 55 and 56.
 - `mobs` pack: the picture of the new moon is a full red moon of our own, in every world a client sees at new moon unless the Mobs jar keeps the other worlds off that phase.
 - `built-mobs.zip`: `built_flowered_turtle.json` and `built_sugar_fly.json`.
 - The `rift` pack, the `mobs` pack, the Mobs jar and the four built files here (the Flowered Turtle, the Sugar Fly, the Squog and the Box Elder Bug) go live together, never before the jar: only that jar knows their new fields and groups, and apart the Rift's sky is empty or other worlds get a red moon.
+- `rift`: the land past the old border, blocks -1008 to 1007, has five biomes of its own, the Magma Desert (`paradox:magma_desert`), the Duality Jungle (`paradox:duality_jungle`), the Paradox Wastes (`paradox:paradox_wastes`) and two oceans, Aquaria (`paradox:aquaria`) and the Glacier Ocean (`paradox:glacier_ocean`), chosen by place, with a strip of plain Rift along the old border and a square kept free for a castle. Paradox leaves and glasher foliage grow in the Wastes, and a few leaves in the new land's plain Rift. The desert is rift sand with patches of paradox magma, the jungle duality soil with duality oaks in three sizes; sea grass grows on beds of clay in Aquaria, and spikes of paradox ice stand in the Glacier Ocean. They need the Mobs plugin and `mobs` pack that know these blocks. The west's yellow-orange sky now generates there by itself.
 
 ### Changed
 
@@ -33,6 +36,7 @@ Ooze for the Rift's water, and the blocks and mobs of Mobs batches 55 and 56.
 - `mobs` pack: `brown_mushroom_block.json` and `mushroom_stem.json` in `assets/minecraft/blockstates/` draw the new borrowed states. Every other existing model, texture and item is unchanged, and so is the pack icon.
 - `mobs` pack: `assets/minecraft/lang/en_us.json` gains one name: every crimson door, wherever it is, is also **called** a "Purpleheart Door".
 - `built-mobs.zip`: `built_squog.json` and `built_box_elder_bug.json` are the version 2 specs, which spawn in the Alluring Sanctuary.
+- `rift`: five channels of the noise router that only the biome source reads are the pack's own. Terrain, and every chunk that exists, stays as it is.
 
 ## [0.56.4] - 2026-12-28
 

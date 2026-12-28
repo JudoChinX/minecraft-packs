@@ -1,0 +1,75 @@
+{
+  "below_trunk_provider": {
+    "id": "minecraft:brown_mushroom_block",
+    "properties": {
+      "down": "false",
+      "east": "true",
+      "north": "true",
+      "south": "true",
+      "up": "false",
+      "west": "true"
+    }
+  },
+  "decorators": [],
+  "foliage_placer": {
+    "height": 3,
+    "offset": 0,
+    "radius": 2,
+    "type": "minecraft:blob_foliage_placer"
+  },
+  "foliage_provider": {
+    "entries": [
+      {
+        "data": {
+          "id": "minecraft:mushroom_stem",
+          "properties": {
+            "down": "false",
+            "east": "false",
+            "north": "false",
+            "south": "false",
+            "up": "false",
+            "west": "true"
+          }
+        },
+        "weight": 1
+      },
+      {
+        "data": {
+          "id": "minecraft:mushroom_stem",
+          "properties": {
+            "down": "false",
+            "east": "false",
+            "north": "false",
+            "south": "true",
+            "up": "false",
+            "west": "false"
+          }
+        },
+        "weight": 1
+      }
+    ],
+    "type": "minecraft:weighted"
+  },
+  "ignore_vines": true,
+  "minimum_size": {
+    "type": "minecraft:two_layers_feature_size"
+  },
+  "trunk_placer": {
+    "base_height": 4,
+    "height_rand_a": 8,
+    "height_rand_b": 0,
+    "type": "minecraft:straight_trunk_placer"
+  },
+  "trunk_provider": {
+    "id": "minecraft:mushroom_stem",
+    "properties": {
+      "down": "false",
+      "east": "false",
+      "north": "false",
+      "south": "false",
+      "up": "true",
+      "west": "false"
+    }
+  },
+  "type": "minecraft:tree"
+}
