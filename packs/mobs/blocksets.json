@@ -252,6 +252,127 @@
         "up": "false",
         "west": "true"
       }
+    },
+    "purpleheart_log_x": {
+      "base": "mushroom_stem",
+      "faces": {
+        "down": "false",
+        "east": "false",
+        "north": "false",
+        "south": "true",
+        "up": "true",
+        "west": "true"
+      }
+    },
+    "purpleheart_log": {
+      "base": "mushroom_stem",
+      "faces": {
+        "down": "false",
+        "east": "false",
+        "north": "true",
+        "south": "false",
+        "up": "true",
+        "west": "true"
+      }
+    },
+    "purpleheart_log_z": {
+      "base": "mushroom_stem",
+      "faces": {
+        "down": "false",
+        "east": "true",
+        "north": "false",
+        "south": "false",
+        "up": "true",
+        "west": "false"
+      }
+    },
+    "stripped_purpleheart_log_x": {
+      "base": "mushroom_stem",
+      "faces": {
+        "down": "false",
+        "east": "true",
+        "north": "false",
+        "south": "true",
+        "up": "true",
+        "west": "false"
+      }
+    },
+    "stripped_purpleheart_log": {
+      "base": "mushroom_stem",
+      "faces": {
+        "down": "true",
+        "east": "false",
+        "north": "true",
+        "south": "true",
+        "up": "true",
+        "west": "false"
+      }
+    },
+    "stripped_purpleheart_log_z": {
+      "base": "mushroom_stem",
+      "faces": {
+        "down": "true",
+        "east": "true",
+        "north": "true",
+        "south": "true",
+        "up": "true",
+        "west": "false"
+      }
+    },
+    "purpleheart_planks": {
+      "base": "mushroom_stem",
+      "faces": {
+        "down": "false",
+        "east": "true",
+        "north": "true",
+        "south": "false",
+        "up": "true",
+        "west": "false"
+      }
+    },
+    "purpleheart_leaves": {
+      "base": "brown_mushroom_block",
+      "faces": {
+        "down": "false",
+        "east": "true",
+        "north": "true",
+        "south": "false",
+        "up": "false",
+        "west": "true"
+      }
+    },
+    "flowering_purpleheart_leaves": {
+      "base": "brown_mushroom_block",
+      "faces": {
+        "down": "false",
+        "east": "true",
+        "north": "true",
+        "south": "true",
+        "up": "true",
+        "west": "false"
+      }
+    },
+    "alluring_soil": {
+      "base": "brown_mushroom_block",
+      "faces": {
+        "down": "true",
+        "east": "true",
+        "north": "true",
+        "south": "true",
+        "up": "true",
+        "west": "false"
+      }
+    },
+    "alluring_grass": {
+      "base": "brown_mushroom_block",
+      "faces": {
+        "down": "false",
+        "east": "false",
+        "north": "true",
+        "south": "true",
+        "up": "true",
+        "west": "true"
+      }
     }
   },
   "pieces": {
@@ -276,7 +397,8 @@
     "limeclover_door": "waxed_weathered_copper_door",
     "limeclover_trapdoor": "waxed_weathered_copper_trapdoor",
     "limeclover_fence": "mangrove_fence",
-    "limeclover_fence_gate": "mangrove_fence_gate"
+    "limeclover_fence_gate": "mangrove_fence_gate",
+    "purpleheart_door": "crimson_door"
   },
   "walls": {
     "crimson_wall_sign": "enchanted_oak_sign",
@@ -306,7 +428,8 @@
     "block.minecraft.waxed_weathered_copper_door": "Limeclover Door",
     "block.minecraft.waxed_weathered_copper_trapdoor": "Limeclover Trapdoor",
     "block.minecraft.mangrove_fence": "Limeclover Fence",
-    "block.minecraft.mangrove_fence_gate": "Limeclover Fence Gate"
+    "block.minecraft.mangrove_fence_gate": "Limeclover Fence Gate",
+    "block.minecraft.crimson_door": "Purpleheart Door"
   },
   "textures": [
     "minecraft/textures/gui/hanging_signs/crimson.png",
