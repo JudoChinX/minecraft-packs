@@ -10,6 +10,7 @@ from vanilla blocks.
 | `paradox:the_rift_west` ("The Paradox Rift") | as the east | as the east | yellow-orange sky (`#e8a030`), pale amber fog (`#f0b868`), amber water (`#d08a2a`), crimson spores | the surface west of x 0, by the Mobs plugin's one-time repaint; never in the dimension's biome source |
 | `paradox:snowlands` ("The Snowlands") | paradox snow, by the Mobs plugin's pass | black willows, by the same pass; the biome itself lists no features | pale lavender sky (`#c6b8ec`), lavender fog (`#d9cdf2`), pale purple water (`#a48fd8`), snowflakes; no rain or snow | 58 patches of the surface, by the Mobs plugin's repaint; never in the dimension's biome source |
 | `paradox:pastel_estate` ("The Pastel Estate") | grass tinted pastel green (`#b9f2a0`), by the Mobs plugin's pass | limeclover trees, bushes and leaf litter, by the same pass; the biome itself lists no features | pale blue sky (`#cfe6ff`), pink fog (`#f6e4f2`), mint water (`#a8dcd8`); no rain or snow | 7 patches of the surface, by the Mobs plugin's pass; never in the dimension's biome source |
+| `paradox:sunshine_plateau` ("The Sunshine Plateau") | sunshine foliage, and 17 flat-topped hills of sunshine slate, by the Mobs plugin's pass | none | pale yellow sky (`#ffe98a`), cream fog (`#fff3c0`), light blue water (`#6fd0d8`); no rain or snow | 6 patches of the surface, by the Mobs plugin's pass; never in the dimension's biome source |
 | `paradox:primary_cave` | deepslate, with blobs of tuff and smooth basalt | none | dark teal fog (`#0f2a2e`), warped spores | `depth` 0.8 and more: everything from about y -37 down to the floor |
 
 - **The dimension type** reaches from **y -416 to 320** (`min_y` -416, `height` 736, `logical_height`
@@ -80,4 +81,5 @@ biome a chunk holds is stored at generation. The Mobs plugin's one-time repaint
 rollback needs `mobs rift biomes revert` first.** In the same way, once the
 Snowlands pass has run, every later pack must keep `paradox:snowlands`, and a rollback to a pack without it needs
 `mobs rift snowlands revert` run to its end first (before `biomes revert`, when both are undone).
-The Pastel Estate's pass binds `paradox:pastel_estate` the same way, and `mobs rift pastel revert` frees it.
+The Pastel Estate's pass binds `paradox:pastel_estate` the same way, and `mobs rift pastel revert` frees it. So does the
+Sunshine Plateau's with `paradox:sunshine_plateau` and `mobs rift sunshine revert`.
