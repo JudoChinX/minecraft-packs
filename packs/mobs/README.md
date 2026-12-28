@@ -72,8 +72,17 @@ Every custom mob look on the server this repository serves, as one resource pack
 - **Daxton's 47th batch** (0.52.0, the Snowlands), from the same pipeline: the Paradox Polar Bear, its raw and cooked
   hides, the Paradox Snow Block and the six Black Willow blocks (borrowed brown mushroom block states), their sounds,
   and the paradox snow mat (below).
+- **Daxton's batches 54, 57 and 58**, from the same pipeline: the Arch Pillager and his wand, the Varner, the Dawn
+  Corruptor and the Blorb with its two membranes, and the Nebula and its fist drawn anew.
+- **The Pastel Estate**, from the same pipeline: the Pastel Skeleton and the Pastel Zombie, the Limeclover wood set, the
+  Pastel Beacon, two pastel leaf litters, three pastel bushes and the Pastel Membrane.
 - **Daxton's 49th to 51st batches** (0.53.0), from the same pipeline: the Adventurer, the Corrupted Skeleton, the Ender Jellopeeth, the
   Enderknight, the Monstrosity of Ender, the Paradox Golem, the Paradox Skeleton and the Paradox Zombie.
+- **Daxton's 52nd and 53rd batches** (0.54.0), from the same pipeline: the Paradox Golem redrawn in two pastel halves
+  with a claw, the Scoaver, the Scoava, the Scoavar and the Sentinel of each, and their four items.
+- **Daxton's two overworld biomes** (0.55.0), the Enchanted Forest and the Volcanic Ruins, from the same pipeline: the Fairy,
+  the Golden Allay and the Wisp, and the biomes' blocks and items. Some of the blocks are vanilla ones the pack redraws and
+  renames wherever they are placed: `CHANGELOG.md` lists them.
 - **The Paradox Rift rework** (0.36.0), from the same pipeline: the Prime Illusioner, and the Paradox Pickaxe, Prism and Prism Shard items.
 - **The Iceologer's look** (0.37.0), from the same pipeline: the Iceologer redrawn with its own original face (glowing red eyes in an ice-blue ring), no longer the illager face.
 - **The Paradox Rift refinement** (0.38.0), from the same pipeline: the Manier, and the Paradox Moss, Fire Mud and Warped
@@ -108,7 +117,7 @@ texture.
 ## The illager faces
 
 The Summoner, the Enchanter, the Arch-Illager, the five pirates, the Pirate Captain, the Geomancer, the Infernoillager,
-the Simphtomer, the Archevoker, the Miner, the Wielder, the Wicked Geomancer, the Invader, the Illadator and the Sword Illadator wear the vanilla illager face, the one the pillager, the vindicator
+the Simphtomer, the Archevoker, the Miner, the Wielder, the Wicked Geomancer, the Invader, the Illadator, the Sword Illadator and the Arch Pillager wear the vanilla illager face, the one the pillager, the vindicator
 and the evoker share, without the pack carrying it. Their head and nose use a second texture,
 `bettermodel:item/<model>_illager_face`, laid out like the vanilla illager texture. The pack ships that texture as an
 original stand-in, `assets/bettermodel/textures/item/<model>_illager_face.png`: a grey-green illager-style face drawn

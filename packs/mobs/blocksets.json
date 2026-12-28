@@ -1,0 +1,315 @@
+{
+  "states": {
+    "enchanted_oak_log": {
+      "base": "brown_mushroom_block",
+      "faces": {
+        "down": "true",
+        "east": "true",
+        "north": "true",
+        "south": "true",
+        "up": "false",
+        "west": "false"
+      }
+    },
+    "blue_enchanted_oak_leaves": {
+      "base": "brown_mushroom_block",
+      "faces": {
+        "down": "true",
+        "east": "true",
+        "north": "true",
+        "south": "false",
+        "up": "true",
+        "west": "false"
+      }
+    },
+    "purple_enchanted_oak_leaves": {
+      "base": "brown_mushroom_block",
+      "faces": {
+        "down": "true",
+        "east": "true",
+        "north": "true",
+        "south": "false",
+        "up": "false",
+        "west": "true"
+      }
+    },
+    "pink_enchanted_oak_leaves": {
+      "base": "brown_mushroom_block",
+      "faces": {
+        "down": "true",
+        "east": "true",
+        "north": "false",
+        "south": "true",
+        "up": "true",
+        "west": "false"
+      }
+    },
+    "magenta_enchanted_oak_leaves": {
+      "base": "brown_mushroom_block",
+      "faces": {
+        "down": "true",
+        "east": "true",
+        "north": "false",
+        "south": "true",
+        "up": "false",
+        "west": "true"
+      }
+    },
+    "enchanted_oak_sapling": {
+      "base": "brown_mushroom_block",
+      "faces": {
+        "down": "false",
+        "east": "true",
+        "north": "true",
+        "south": "false",
+        "up": "true",
+        "west": "true"
+      }
+    },
+    "blue_enchanted_bush": {
+      "base": "brown_mushroom_block",
+      "faces": {
+        "down": "true",
+        "east": "true",
+        "north": "true",
+        "south": "true",
+        "up": "false",
+        "west": "true"
+      }
+    },
+    "orange_enchanted_bush": {
+      "base": "brown_mushroom_block",
+      "faces": {
+        "down": "true",
+        "east": "false",
+        "north": "true",
+        "south": "true",
+        "up": "true",
+        "west": "false"
+      }
+    },
+    "pink_enchanted_bush": {
+      "base": "brown_mushroom_block",
+      "faces": {
+        "down": "false",
+        "east": "true",
+        "north": "false",
+        "south": "true",
+        "up": "true",
+        "west": "true"
+      }
+    },
+    "lava_stone": {
+      "base": "red_mushroom_block",
+      "faces": {
+        "down": "true",
+        "east": "false",
+        "north": "true",
+        "south": "true",
+        "up": "true",
+        "west": "true"
+      }
+    },
+    "cracked_lava_stone": {
+      "base": "red_mushroom_block",
+      "faces": {
+        "down": "false",
+        "east": "true",
+        "north": "true",
+        "south": "true",
+        "up": "true",
+        "west": "true"
+      }
+    },
+    "rough_lava_stone": {
+      "base": "red_mushroom_block",
+      "faces": {
+        "down": "true",
+        "east": "false",
+        "north": "true",
+        "south": "true",
+        "up": "true",
+        "west": "false"
+      }
+    },
+    "potent_lava_stone": {
+      "base": "red_mushroom_block",
+      "faces": {
+        "down": "true",
+        "east": "true",
+        "north": "true",
+        "south": "true",
+        "up": "true",
+        "west": "false"
+      }
+    },
+    "polished_lava_stone": {
+      "base": "red_mushroom_block",
+      "faces": {
+        "down": "true",
+        "east": "true",
+        "north": "true",
+        "south": "true",
+        "up": "false",
+        "west": "true"
+      }
+    },
+    "lava_stone_bricks": {
+      "base": "red_mushroom_block",
+      "faces": {
+        "down": "true",
+        "east": "true",
+        "north": "true",
+        "south": "false",
+        "up": "true",
+        "west": "true"
+      }
+    },
+    "chiseled_lava_stone": {
+      "base": "red_mushroom_block",
+      "faces": {
+        "down": "true",
+        "east": "true",
+        "north": "false",
+        "south": "true",
+        "up": "true",
+        "west": "true"
+      }
+    },
+    "lava_stone_pillar": {
+      "base": "mushroom_stem",
+      "faces": {
+        "down": "true",
+        "east": "true",
+        "north": "true",
+        "south": "false",
+        "up": "true",
+        "west": "true"
+      }
+    },
+    "potent_magma": {
+      "base": "mushroom_stem",
+      "faces": {
+        "down": "true",
+        "east": "true",
+        "north": "false",
+        "south": "true",
+        "up": "true",
+        "west": "true"
+      }
+    },
+    "fire_crystal": {
+      "base": "mushroom_stem",
+      "faces": {
+        "down": "true",
+        "east": "false",
+        "north": "true",
+        "south": "true",
+        "up": "true",
+        "west": "true"
+      }
+    },
+    "limeclover_log_x": {
+      "base": "brown_mushroom_block",
+      "faces": {
+        "down": "true",
+        "east": "true",
+        "north": "true",
+        "south": "false",
+        "up": "true",
+        "west": "true"
+      }
+    },
+    "limeclover_log": {
+      "base": "brown_mushroom_block",
+      "faces": {
+        "down": "true",
+        "east": "true",
+        "north": "false",
+        "south": "true",
+        "up": "true",
+        "west": "true"
+      }
+    },
+    "limeclover_log_z": {
+      "base": "brown_mushroom_block",
+      "faces": {
+        "down": "true",
+        "east": "false",
+        "north": "true",
+        "south": "true",
+        "up": "true",
+        "west": "true"
+      }
+    },
+    "limeclover_wood": {
+      "base": "brown_mushroom_block",
+      "faces": {
+        "down": "false",
+        "east": "true",
+        "north": "false",
+        "south": "true",
+        "up": "false",
+        "west": "true"
+      }
+    }
+  },
+  "pieces": {
+    "enchanted_oak_wood": "waxed_exposed_copper",
+    "enchanted_oak_planks": "waxed_exposed_cut_copper",
+    "enchanted_oak_stairs": "waxed_exposed_cut_copper_stairs",
+    "enchanted_oak_slab": "waxed_exposed_cut_copper_slab",
+    "enchanted_oak_door": "waxed_exposed_copper_door",
+    "enchanted_oak_trapdoor": "waxed_exposed_copper_trapdoor",
+    "enchanted_oak_sign": "crimson_sign",
+    "enchanted_oak_hanging_sign": "crimson_hanging_sign",
+    "lava_stone_stairs": "resin_brick_stairs",
+    "lava_stone_slab": "resin_brick_slab",
+    "polished_lava_stone_stairs": "end_stone_brick_stairs",
+    "polished_lava_stone_slab": "end_stone_brick_slab",
+    "lava_stone_brick_stairs": "red_nether_brick_stairs",
+    "lava_stone_brick_slab": "red_nether_brick_slab",
+    "limeclover_planks": "waxed_weathered_cut_copper",
+    "limeclover_leaves": "waxed_weathered_copper_grate",
+    "limeclover_stairs": "waxed_weathered_cut_copper_stairs",
+    "limeclover_slab": "waxed_weathered_cut_copper_slab",
+    "limeclover_door": "waxed_weathered_copper_door",
+    "limeclover_trapdoor": "waxed_weathered_copper_trapdoor",
+    "limeclover_fence": "mangrove_fence",
+    "limeclover_fence_gate": "mangrove_fence_gate"
+  },
+  "walls": {
+    "crimson_wall_sign": "enchanted_oak_sign",
+    "crimson_wall_hanging_sign": "enchanted_oak_hanging_sign"
+  },
+  "lang": {
+    "block.minecraft.waxed_exposed_copper": "Enchanted Oak Wood",
+    "block.minecraft.waxed_exposed_cut_copper": "Enchanted Oak Planks",
+    "block.minecraft.waxed_exposed_cut_copper_stairs": "Enchanted Oak Stairs",
+    "block.minecraft.waxed_exposed_cut_copper_slab": "Enchanted Oak Slab",
+    "block.minecraft.waxed_exposed_copper_door": "Enchanted Oak Door",
+    "block.minecraft.waxed_exposed_copper_trapdoor": "Enchanted Oak Trapdoor",
+    "block.minecraft.crimson_sign": "Enchanted Oak Sign",
+    "block.minecraft.crimson_wall_sign": "Enchanted Oak Sign",
+    "block.minecraft.crimson_hanging_sign": "Enchanted Oak Hanging Sign",
+    "block.minecraft.crimson_wall_hanging_sign": "Enchanted Oak Hanging Sign",
+    "block.minecraft.resin_brick_stairs": "Lava Stone Stairs",
+    "block.minecraft.resin_brick_slab": "Lava Stone Slab",
+    "block.minecraft.end_stone_brick_stairs": "Polished Lava Stone Stairs",
+    "block.minecraft.end_stone_brick_slab": "Polished Lava Stone Slab",
+    "block.minecraft.red_nether_brick_stairs": "Lava Stone Brick Stairs",
+    "block.minecraft.red_nether_brick_slab": "Lava Stone Brick Slab",
+    "block.minecraft.waxed_weathered_cut_copper": "Limeclover Planks",
+    "block.minecraft.waxed_weathered_copper_grate": "Limeclover Leaves",
+    "block.minecraft.waxed_weathered_cut_copper_stairs": "Limeclover Stairs",
+    "block.minecraft.waxed_weathered_cut_copper_slab": "Limeclover Slab",
+    "block.minecraft.waxed_weathered_copper_door": "Limeclover Door",
+    "block.minecraft.waxed_weathered_copper_trapdoor": "Limeclover Trapdoor",
+    "block.minecraft.mangrove_fence": "Limeclover Fence",
+    "block.minecraft.mangrove_fence_gate": "Limeclover Fence Gate"
+  },
+  "textures": [
+    "minecraft/textures/gui/hanging_signs/crimson.png",
+    "minecraft/textures/gui/signs/crimson.png"
+  ]
+}

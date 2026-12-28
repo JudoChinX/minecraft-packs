@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "mobs:block/enchanted_oak_sign_wall",
+      "y": 270
+    },
+    "facing=north": {
+      "model": "mobs:block/enchanted_oak_sign_wall",
+      "y": 180
+    },
+    "facing=south": {
+      "model": "mobs:block/enchanted_oak_sign_wall"
+    },
+    "facing=west": {
+      "model": "mobs:block/enchanted_oak_sign_wall",
+      "y": 90
+    }
+  }
+}

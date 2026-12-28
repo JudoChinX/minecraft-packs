@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "mobs:block/lava_stone_brick_stairs"
+  }
+}
