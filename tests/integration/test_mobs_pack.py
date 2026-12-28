@@ -410,8 +410,8 @@ _SNOWLANDS = {
     'black_willow_leaves': _faces('north', 'south', 'up'),
 }
 # The Paradox Block (0.53.0, mobs batch 50): one more brown state, after the Snowlands'. Players and the hamlet's golem use
-# it, so it is pinned here.
-_PARADOX = {'paradox_block': _faces('north', 'south', 'west')}
+# it, so it is pinned here. The rift sand (mobs batch 55) after it.
+_PARADOX = {'paradox_block': _faces('north', 'south', 'west'), 'rift_sand': _faces('east', 'north', 'south')}
 # A Snowlands log lying along x or z: its upright log, whose two textures it wears.
 _LYING_LOGS = {f'{log}_{axis}': log for log in ('black_willow_log', 'stripped_black_willow_log') for axis in ('x', 'z')}
 # The vanilla files the pack replaces outside a borrowed block: the orange carpet is the paradox snow mat, everywhere
@@ -445,7 +445,7 @@ _CORALS = {
 _BUSHES = {'1': 'pastel_green_bush', '2': 'pastel_red_bush', '3': 'pastel_purple_bush'}
 # The spawn groups the Mobs jar knows (BuiltRules in JudoChinX/minecraft): a version 1 spec may name only the first eight.
 _GROUPS_V1 = ('forest', 'plains', 'desert', 'snowy', 'ocean', 'caves', 'nether', 'end')
-_GROUPS = (*_GROUPS_V1, 'rift', 'pastel_estate', 'alluring_sanctuary')
+_GROUPS = (*_GROUPS_V1, 'rift', 'pastel_estate', 'glacier', 'alluring_sanctuary')
 _SPECS = tuple(sorted(path.stem for path in (REPO_ROOT / 'built-mobs').glob('built_*.json')))
 # A door's facings, each a quarter turn on from east, as vanilla's door blockstates rotate them.
 _FACINGS = ('east', 'south', 'west', 'north')
@@ -487,6 +487,7 @@ def test_mobs_recolours_nothing() -> None:
     allowed += [f'minecraft/blockstates/{base}.json' for _, base in _SLABS.values()]
     allowed.append(f'minecraft/blockstates/{_TRIPWIRE[0]}.json')
     allowed += _RESKIN
+    allowed.append('minecraft/blockstates/iron_trapdoor.json')
     allowed += [f'minecraft/blockstates/{vanilla}.json' for vanilla in [*_SETS['pieces'].values(), *_SETS['walls']]]
     allowed += _SETS['textures']
     assert shipped == sorted(allowed)
@@ -772,23 +773,41 @@ def test_the_old_built_mobs_of_the_sanctuary_spawn_there(spec: str) -> None:
     assert 'alluring_sanctuary' in _spawn_groups(spec)[1]
 
 
-def test_tripwire_draws_the_trap_only_when_disarmed() -> None:
-    """Test the tripwire's blockstate keeps vanilla's 32 armed variants and draws the 32 disarmed ones as the Spike Trap.
+def test_tripwire_draws_the_trap_and_the_foliage_only_when_disarmed() -> None:
+    """Test the tripwire's blockstate keeps vanilla's 32 armed variants and draws the disarmed ones as blocks of ours.
 
-    Armed variants name only the client's own tripwire models; disarmed ones only the trap's open and shut models.
+    Armed variants name only the client's own tripwire models. A disarmed one is the Spike Trap, open or shut, while unpowered,
+    and the glasher foliage of the Paradox Wastes while powered.
     """
     base, ours = _TRIPWIRE
     variants = json.loads((_ASSETS / 'minecraft' / 'blockstates' / f'{base}.json').read_text())['variants']
-    assert len(variants) == 64
+    assert len(variants) == 96
     for key, variant in variants.items():
         state = dict(pair.split('=') for pair in key.split(','))
+        powered = state.pop('powered', None)
         assert set(state) == {'attached', 'disarmed', 'east', 'north', 'south', 'west'}
-        if state['disarmed'] == 'true':
-            assert variant['model'] in {f'mobs:block/{model}' for model in ours}
-        else:
+        if state['disarmed'] == 'false':
+            assert powered is None
             assert re.fullmatch(r'minecraft:block/tripwire(_attached)?_n[sew]*', variant['model'])
-    for model in ours:
+        elif powered == 'true':
+            assert variant['model'] == 'mobs:block/glasher_foliage'
+        else:
+            assert powered == 'false'
+            assert variant['model'] in {f'mobs:block/{model}' for model in ours}
+    for model in (*ours, 'glasher_foliage'):
         assert (_ASSETS / 'mobs' / 'models' / 'block' / f'{model}.json').is_file()
+
+
+def test_iron_trapdoor_draws_the_paradox_leaf_only_when_open_and_power_disagree() -> None:
+    """Test every state a real iron trapdoor can have keeps the client's own models."""
+    path = _ASSETS / 'minecraft' / 'blockstates' / 'iron_trapdoor.json'
+    variants = json.loads(path.read_text())['variants']
+    assert len(variants) == 32
+    for key, variant in variants.items():
+        state = dict(pair.split('=') for pair in key.split(','))
+        ours = variant['model'].startswith('mobs:block/paradox_leaf')
+        assert ours == (state['open'] != state['powered']), key
+        assert ours or variant['model'].startswith('minecraft:block/iron_trapdoor_')
 
 
 @pytest.mark.parametrize('model', _MODELS)

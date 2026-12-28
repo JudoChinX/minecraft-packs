@@ -18,30 +18,8 @@
             "east": "true",
             "south": "true",
             "west": "true",
-            "down": "false"
-          },
-          {
-            "north": "true",
-            "east": "true",
-            "south": "true",
-            "up": "true",
             "down": "true",
-            "west": "true"
-          },
-          {
-            "north": "true",
-            "east": "true",
-            "south": "true",
-            "down": "false",
-            "up": "false"
-          },
-          {
-            "north": "true",
-            "east": "true",
-            "west": "true",
-            "down": "false",
-            "up": "false",
-            "south": "true"
+            "up": "true"
           },
           {
             "north": "true",
@@ -127,30 +105,8 @@
             "north": "true",
             "south": "true",
             "west": "true",
-            "down": "false"
-          },
-          {
-            "east": "true",
-            "north": "true",
-            "south": "true",
-            "up": "true",
             "down": "true",
-            "west": "true"
-          },
-          {
-            "east": "true",
-            "north": "true",
-            "south": "true",
-            "down": "false",
-            "up": "false"
-          },
-          {
-            "east": "true",
-            "north": "true",
-            "west": "true",
-            "down": "false",
-            "up": "false",
-            "south": "true"
+            "up": "true"
           },
           {
             "east": "true",
@@ -221,22 +177,8 @@
             "north": "true",
             "east": "true",
             "west": "true",
-            "down": "false"
-          },
-          {
-            "south": "true",
-            "north": "true",
-            "east": "true",
-            "up": "true",
             "down": "true",
-            "west": "true"
-          },
-          {
-            "south": "true",
-            "north": "true",
-            "east": "true",
-            "down": "false",
-            "up": "false"
+            "up": "true"
           },
           {
             "south": "true",
@@ -253,14 +195,6 @@
             "down": "true",
             "east": "false",
             "up": "false"
-          },
-          {
-            "south": "true",
-            "east": "true",
-            "west": "true",
-            "down": "false",
-            "up": "false",
-            "north": "true"
           },
           {
             "south": "true",
@@ -322,15 +256,8 @@
             "west": "true",
             "north": "true",
             "east": "true",
-            "south": "true",
-            "up": "true"
-          },
-          {
-            "west": "true",
-            "north": "true",
-            "east": "true",
-            "south": "true",
-            "down": "false"
+            "up": "true",
+            "south": "true"
           },
           {
             "west": "true",
@@ -338,14 +265,6 @@
             "east": "true",
             "up": "true",
             "down": "true",
-            "south": "true"
-          },
-          {
-            "west": "true",
-            "north": "true",
-            "east": "true",
-            "down": "false",
-            "up": "false",
             "south": "true"
           },
           {
@@ -962,14 +881,6 @@
             "west": "false",
             "north": "true",
             "east": "true",
-            "south": "true",
-            "down": "false",
-            "up": "false"
-          },
-          {
-            "west": "false",
-            "north": "true",
-            "east": "true",
             "up": "true",
             "down": "false",
             "south": "false"
@@ -1035,21 +946,6 @@
           {
             "up": "false",
             "north": "true",
-            "east": "true",
-            "south": "true",
-            "west": "true",
-            "down": "false"
-          },
-          {
-            "up": "false",
-            "north": "true",
-            "east": "true",
-            "south": "true",
-            "down": "false"
-          },
-          {
-            "up": "false",
-            "north": "true",
             "south": "true",
             "west": "true",
             "down": "true",
@@ -1070,30 +966,8 @@
             "north": "true",
             "east": "true",
             "south": "true",
-            "west": "true"
-          },
-          {
-            "down": "false",
-            "north": "true",
-            "east": "true",
-            "south": "true",
-            "up": "false"
-          },
-          {
-            "down": "false",
-            "north": "true",
-            "east": "true",
             "west": "true",
-            "up": "false",
-            "south": "true"
-          },
-          {
-            "down": "false",
-            "north": "true",
-            "east": "true",
-            "up": "true",
-            "south": "true",
-            "west": "true"
+            "up": "true"
           },
           {
             "down": "false",
@@ -1600,6 +1474,32 @@
       "when": {
         "down": "false",
         "east": "false",
+        "north": "true",
+        "south": "true",
+        "up": "false",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "mobs:block/rift_sand"
+      },
+      "when": {
+        "down": "false",
+        "east": "true",
+        "north": "true",
+        "south": "true",
+        "up": "false",
+        "west": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "mobs:block/duality_soil"
+      },
+      "when": {
+        "down": "false",
+        "east": "true",
         "north": "true",
         "south": "true",
         "up": "false",

@@ -1,5 +1,93 @@
 {
   "states": {
+    "duality_oak_log_x": {
+      "base": "mushroom_stem",
+      "faces": {
+        "down": "false",
+        "east": "true",
+        "north": "false",
+        "south": "false",
+        "up": "false",
+        "west": "false"
+      }
+    },
+    "duality_oak_log": {
+      "base": "mushroom_stem",
+      "faces": {
+        "down": "false",
+        "east": "false",
+        "north": "false",
+        "south": "false",
+        "up": "true",
+        "west": "false"
+      }
+    },
+    "duality_oak_log_z": {
+      "base": "mushroom_stem",
+      "faces": {
+        "down": "false",
+        "east": "false",
+        "north": "true",
+        "south": "false",
+        "up": "false",
+        "west": "false"
+      }
+    },
+    "black_duality_oak_leaves": {
+      "base": "mushroom_stem",
+      "faces": {
+        "down": "false",
+        "east": "false",
+        "north": "false",
+        "south": "false",
+        "up": "false",
+        "west": "true"
+      }
+    },
+    "white_duality_oak_leaves": {
+      "base": "mushroom_stem",
+      "faces": {
+        "down": "false",
+        "east": "false",
+        "north": "false",
+        "south": "true",
+        "up": "false",
+        "west": "false"
+      }
+    },
+    "duality_oak_planks": {
+      "base": "mushroom_stem",
+      "faces": {
+        "down": "false",
+        "east": "false",
+        "north": "false",
+        "south": "true",
+        "up": "true",
+        "west": "false"
+      }
+    },
+    "duality_oak_sapling": {
+      "base": "mushroom_stem",
+      "faces": {
+        "down": "false",
+        "east": "true",
+        "north": "true",
+        "south": "false",
+        "up": "false",
+        "west": "false"
+      }
+    },
+    "duality_soil": {
+      "base": "brown_mushroom_block",
+      "faces": {
+        "down": "false",
+        "east": "true",
+        "north": "true",
+        "south": "true",
+        "up": "false",
+        "west": "true"
+      }
+    },
     "enchanted_oak_log": {
       "base": "brown_mushroom_block",
       "faces": {
@@ -251,6 +339,28 @@
         "south": "true",
         "up": "false",
         "west": "true"
+      }
+    },
+    "paradox_ice": {
+      "base": "mushroom_stem",
+      "faces": {
+        "down": "false",
+        "east": "false",
+        "north": "false",
+        "south": "false",
+        "up": "true",
+        "west": "true"
+      }
+    },
+    "paradox_magma": {
+      "base": "mushroom_stem",
+      "faces": {
+        "down": "false",
+        "east": "true",
+        "north": "false",
+        "south": "true",
+        "up": "false",
+        "west": "false"
       }
     },
     "purpleheart_log_x": {

@@ -19,14 +19,15 @@
       "modifier": "append"
     },
     "minecraft:visual/fog_color": "#7a3a6e",
-    "minecraft:visual/sky_color": "#5b2a86"
+    "minecraft:visual/sky_color": "#5b2a86",
+    "minecraft:visual/water_fog_color": "#8a2f16"
   },
   "carvers": [],
   "downfall": 0.4,
   "effects": {
     "foliage_color": "#7fe6e6",
     "grass_color": "#b8323c",
-    "water_color": "#9a2f6a"
+    "water_color": "#e2542a"
   },
   "features": [
     [],
