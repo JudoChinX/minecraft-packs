@@ -1,22 +1,85 @@
 {
-  "can_place_on": {
-    "blocks": "minecraft:water",
-    "type": "minecraft:matching_blocks"
+  "processors": {
+    "processors": [
+      {
+        "processor_type": "minecraft:protected_blocks",
+        "value": "#paradox:rift_ground"
+      }
+    ]
   },
-  "can_replace": {
-    "blocks": "minecraft:water",
-    "type": "minecraft:matching_blocks"
-  },
-  "state": {
-    "id": "minecraft:mushroom_stem",
-    "properties": {
-      "down": "false",
-      "east": "false",
-      "north": "false",
-      "south": "false",
-      "up": "true",
-      "west": "true"
+  "templates": [
+    {
+      "data": {
+        "id": "paradox:ice_spike_0_0"
+      },
+      "weight": 3
+    },
+    {
+      "data": {
+        "id": "paradox:ice_spike_0_1"
+      },
+      "weight": 3
+    },
+    {
+      "data": {
+        "id": "paradox:ice_spike_0_2"
+      },
+      "weight": 3
+    },
+    {
+      "data": {
+        "id": "paradox:ice_spike_1_0"
+      },
+      "weight": 4
+    },
+    {
+      "data": {
+        "id": "paradox:ice_spike_1_1"
+      },
+      "weight": 4
+    },
+    {
+      "data": {
+        "id": "paradox:ice_spike_1_2"
+      },
+      "weight": 4
+    },
+    {
+      "data": {
+        "id": "paradox:ice_spike_2_0"
+      },
+      "weight": 3
+    },
+    {
+      "data": {
+        "id": "paradox:ice_spike_2_1"
+      },
+      "weight": 3
+    },
+    {
+      "data": {
+        "id": "paradox:ice_spike_2_2"
+      },
+      "weight": 3
+    },
+    {
+      "data": {
+        "id": "paradox:ice_spike_3_0"
+      },
+      "weight": 1
+    },
+    {
+      "data": {
+        "id": "paradox:ice_spike_3_1"
+      },
+      "weight": 1
+    },
+    {
+      "data": {
+        "id": "paradox:ice_spike_3_2"
+      },
+      "weight": 1
     }
-  },
-  "type": "minecraft:spike"
+  ],
+  "type": "minecraft:template"
 }

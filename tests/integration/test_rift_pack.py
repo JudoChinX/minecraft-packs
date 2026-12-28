@@ -64,7 +64,8 @@ def test_rift_entries_build() -> None:
 @pytest.mark.parametrize('path', _json_files(), ids=lambda p: p.relative_to(_DATA).as_posix())
 def test_rift_references_resolve(path: Path) -> None:
     """Test every paradox:<id> a file names is a file in the pack."""
-    defined = {p.relative_to(_DATA).with_suffix('').as_posix() for p in _json_files()}
+    files = [*_json_files(), *(_DATA / 'structure').glob('*.nbt')]
+    defined = {p.relative_to(_DATA).with_suffix('').as_posix() for p in files}
     for value in _strings(json.loads(path.read_text(encoding='utf-8'))):
         match = _REFERENCE.match(value)
         if match:

@@ -1,6 +1,9 @@
 """Tests pinning the new land of the rift data pack: the ground, the trees, the sea grass and the ice spikes."""
 
+import gzip
+import random
 import re
+import runpy
 from typing import Any
 
 import pytest
@@ -366,14 +369,78 @@ def test_sea_grass_ground_is_in_no_swap() -> None:
     assert tufts['feature']['to_place']['id'] not in _SWAPPED
 
 
-def test_spikes_are_our_ice_in_water() -> None:
-    """Test a spike is paradox ice that starts on the sea and grows through water, and never starts on land."""
-    spike = read('worldgen/feature/paradox_ice_spike.json')
-    water = {'type': 'minecraft:matching_blocks', 'blocks': _WATER}
+def _nbt(data: bytes) -> Any:
+    """The generator writes four kinds of NBT; this reads the same four back."""
 
-    assert spike['type'] == 'minecraft:spike'
-    assert state_string(spike['state']) == _ring_states()['paradox_ice']
-    assert (spike['can_place_on'], spike['can_replace']) == (water, water)
+    def text(at: int) -> tuple[str, int]:
+        end = at + 2 + int.from_bytes(data[at : at + 2])
+        return data[at + 2 : end].decode(), end
+
+    def value(kind: int, at: int) -> tuple[Any, int]:
+        if kind == 3:
+            return int.from_bytes(data[at : at + 4], signed=True), at + 4
+        if kind == 8:
+            return text(at)
+        if kind == 9:
+            items, inner, count, at = [], data[at], int.from_bytes(data[at + 1 : at + 5]), at + 5
+            for _ in range(count):
+                item, at = value(inner, at)
+                items.append(item)
+            return items, at
+        assert kind == 10
+        found: dict[str, Any] = {}
+        while data[at]:
+            inner = data[at]
+            name, at = text(at + 1)
+            found[name], at = value(inner, at)
+        return found, at + 1
+
+    return value(10, 3)[0]
+
+
+def test_spikes_are_our_ice_and_spare_the_ground() -> None:
+    """Test a spike is one of twelve templates of paradox ice alone, and that the Rift's ground stays as it is."""
+    spike = read('worldgen/feature/paradox_ice_spike.json')
+    processor = {'processor_type': 'minecraft:protected_blocks', 'value': '#paradox:rift_ground'}
+    names = {path.stem for path in (DATA / 'structure').glob('*.nbt')}
+
+    assert spike['type'] == 'minecraft:template'
+    assert spike['processors'] == {'processors': [processor]}
+    assert {entry['data']['id'] for entry in spike['templates']} == {f'paradox:{name}' for name in names}
+    assert len(spike['templates']) == len(names) == 12
+    ground = set(read('tags/block/rift_ground.json')['values'])
+    assert {'minecraft:stone', 'minecraft:gravel', _STEM, _BROWN} <= ground
+    assert not {_WATER, 'minecraft:air'} & ground
+
+
+def test_spikes_stand_whole_in_the_sea() -> None:
+    """Test every spike is one piece of our ice, seven deep, and never wider than a chunk beside its own can take."""
+    for path in sorted((DATA / 'structure').glob('*.nbt')):
+        found = _nbt(gzip.decompress(path.read_bytes()))
+        cells = {tuple(block['pos']) for block in found['blocks']}
+        assert [state_string(state) for state in found['palette']] == [_ring_states()['paradox_ice']], path.name
+        assert found['size'][0] == found['size'][2] <= 13, path.name
+        assert 17 <= found['size'][1] <= 43, path.name
+        seen, edge = set(), {min(cells)}
+        while edge:
+            seen |= edge
+            edge = {
+                near
+                for x, y, z in edge
+                for near in ((x + 1, y, z), (x - 1, y, z), (x, y + 1, z), (x, y - 1, z), (x, y, z + 1), (x, y, z - 1))
+                if near in cells and near not in seen
+            }
+        assert seen == cells, path.name
+
+
+def test_spike_files_are_as_generated() -> None:
+    """Test the templates are what utils/generate_ice_spikes.py writes."""
+    made = runpy.run_path('utils/generate_ice_spikes.py')
+    rng = random.Random(made['SEED'])
+    for size in range(4):
+        for shape in range(made['SHAPES']):
+            stored = (DATA / f'structure/ice_spike_{size}_{shape}.nbt').read_bytes()
+            assert gzip.decompress(stored) == gzip.decompress(made['template'](made['spike'](rng, size)))
 
 
 def test_ocean_features_are_as_often_as_planned() -> None:
@@ -397,6 +464,11 @@ def test_ocean_features_are_as_often_as_planned() -> None:
         {'type': 'minecraft:in_square'},
         {'type': 'minecraft:heightmap', 'heightmap': 'WORLD_SURFACE_WG'},
         {'type': 'minecraft:biome'},
+        {
+            'type': 'minecraft:block_predicate_filter',
+            'predicate': {'type': 'minecraft:matching_blocks', 'blocks': _WATER, 'offset': [0, -1, 0]},
+        },
+        {'type': 'minecraft:offset', 'x': 0, 'y': -7, 'z': 0},
     ]
 
 
