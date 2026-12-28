@@ -10,18 +10,22 @@ from vanilla blocks.
 | `paradox:the_rift_west` ("The Paradox Rift") | as the east | as the east | yellow-orange sky (`#e8a030`), pale amber fog (`#f0b868`), amber water (`#d08a2a`), crimson spores | the surface west of x 0, by the Mobs plugin's one-time repaint; never in the dimension's biome source |
 | `paradox:snowlands` ("The Snowlands") | paradox snow, by the Mobs plugin's pass | black willows, by the same pass; the biome itself lists no features | pale lavender sky (`#c6b8ec`), lavender fog (`#d9cdf2`), pale purple water (`#a48fd8`), snowflakes; no rain or snow | 58 patches of the surface, by the Mobs plugin's repaint; never in the dimension's biome source |
 | `paradox:pastel_estate` ("The Pastel Estate") | grass tinted pastel green (`#b9f2a0`), by the Mobs plugin's pass | limeclover trees, bushes and leaf litter, by the same pass; the biome itself lists no features | pale blue sky (`#cfe6ff`), pink fog (`#f6e4f2`), mint water (`#a8dcd8`); no rain or snow | 6 patches of the surface, by the Mobs plugin's pass; never in the dimension's biome source |
+| `paradox:alluring_sanctuary` ("The Alluring Sanctuary") | by the Mobs plugin's pass | purpleheart trees, a garden and pools, by the same pass; the biome itself lists no features | pale lilac sky (`#e3d3ff`), pink-white fog (`#ffe3ee`), turquoise water (`#4fe0d0`), purple vines (`#8a4a86`); no rain or snow | patches of the surface, by the Mobs plugin's pass; never in the dimension's biome source |
 | `paradox:primary_cave` | deepslate, with blobs of tuff and smooth basalt | none | dark teal fog (`#0f2a2e`), warped spores | `depth` 0.8 and more: everything from about y -37 down to the floor |
 
 - **The dimension type** reaches from **y -416 to 320** (`min_y` -416, `height` 736, `logical_height`
   736). It is the overworld's in everything else: skylight, day and night, beds work, respawn anchors
   do not (`minecraft:gameplay/respawn_anchor_works` false, as the overworld), raids cannot start, and a
   Nether portal spawns no piglins.
+- **The moon is always new**, which the `mobs` resource pack paints as a full red moon. The dimension type asks for the
+  timeline tag `paradox:in_rift`: vanilla's `in_overworld` with `paradox:red_moon` in place of `minecraft:moon`.
+  `timeline/red_moon.json` is vanilla's `moon.json` (26.3) with the phase fixed; its slime track is kept.
 - **Terrain shape is vanilla's.** `noise_settings/rift.json` is the vanilla overworld's noise settings
   with only `noise.min_y` and `noise.height` widened to match the dimension type and `material_rule`
   changed to `paradox:rift`. A dimension must have its own noise settings to use its own surface rule
   and height. Those noise settings are numbers and references to vanilla density functions, taken from
   the 26.3 generated data published by
-  [misode/mcmeta](https://github.com/misode/mcmeta/tree/26.3-data-json). No other vanilla file is copied.
+  [misode/mcmeta](https://github.com/misode/mcmeta/tree/26.3-data-json). The only other copy is the moon's timeline, above.
   Everything else (the dimension, its type, the biomes, the surface rule, the features and the loot
   table) is original, and refers to vanilla features, density functions and surface pieces by id.
 - **Below y -64 the stone is solid.** Vanilla's density functions keep their y gradients absolute, so
@@ -81,3 +85,4 @@ rollback needs `mobs rift biomes revert` first.** In the same way, once the
 Snowlands pass has run, every later pack must keep `paradox:snowlands`, and a rollback to a pack without it needs
 `mobs rift snowlands revert` run to its end first (before `biomes revert`, when both are undone).
 The Pastel Estate's pass binds `paradox:pastel_estate` the same way, and `mobs rift pastel revert` frees it.
+So does the Alluring Sanctuary's: `paradox:alluring_sanctuary`, freed by `mobs rift alluring revert`.

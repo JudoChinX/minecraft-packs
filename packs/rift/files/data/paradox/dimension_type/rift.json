@@ -60,5 +60,5 @@
     "min_inclusive": 0,
     "type": "minecraft:uniform"
   },
-  "timelines": "#minecraft:in_overworld"
+  "timelines": "#paradox:in_rift"
 }

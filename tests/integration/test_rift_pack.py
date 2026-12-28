@@ -92,7 +92,7 @@ def test_rift_dimension_type_height() -> None:
 
 def test_rift_biomes_have_no_carvers() -> None:
     """Test no biome lists a carver: a vanilla cave carver would fill the deep stone with lava."""
-    for biome in ('the_rift', 'the_rift_west', 'snowlands', 'pastel_estate', 'primary_cave'):
+    for biome in ('the_rift', 'the_rift_west', 'snowlands', 'pastel_estate', 'alluring_sanctuary', 'primary_cave'):
         assert not _read(f'worldgen/biome/{biome}.json')['carvers'], biome
 
 
@@ -362,6 +362,37 @@ def test_pastel_estate_colours() -> None:
     assert estate['attributes']['minecraft:visual/sky_color'] == '#cfe6ff'
     assert estate['attributes']['minecraft:visual/fog_color'] == '#f6e4f2'
     assert 'minecraft:visual/ambient_particles' not in estate['attributes']
+
+
+def test_the_sanctuary_is_stored_only() -> None:
+    """Test the Alluring Sanctuary is never generated, only stored by the Mobs pass, and adds no rain, spawn or feature."""
+    sanctuary = _read('worldgen/biome/alluring_sanctuary.json')
+    spawns = sanctuary['attributes']['minecraft:gameplay/natural_mob_spawns']
+
+    assert 'paradox:alluring_sanctuary' not in _strings(_read('dimension/rift.json'))
+    assert sanctuary['has_precipitation'] is False
+    assert spawns == {'argument': {'spawn_costs': {}, 'spawns_by_category': {}}, 'modifier': 'overlay'}
+    assert sanctuary['features'] == [[]] * 11
+    assert sanctuary['effects'] == {'foliage_color': '#8a4a86', 'water_color': '#4fe0d0'}
+    assert sanctuary['attributes']['minecraft:visual/sky_color'] == '#e3d3ff'
+    assert sanctuary['attributes']['minecraft:visual/fog_color'] == '#ffe3ee'
+
+
+def test_the_rift_moon_never_changes() -> None:
+    """Test the Rift's moon timeline holds one phase, the new moon, whose picture the mobs pack paints red."""
+    timeline = _read('timeline/red_moon.json')
+
+    assert timeline['tracks']['minecraft:visual/moon_phase'] == {'keyframes': [{'ticks': 0, 'value': 'new_moon'}]}
+
+
+def test_in_rift_is_vanillas_list_but_the_moon() -> None:
+    """Test the dimension type's timeline tag is vanilla's in_overworld with the red moon for minecraft:moon."""
+    namespace, name = _read('dimension_type/rift.json')['timelines'].removeprefix('#').split(':')
+
+    assert namespace == 'paradox'
+    assert _read(f'tags/timeline/{name}.json') == {
+        'values': ['#minecraft:universal', 'minecraft:day', 'paradox:red_moon', 'minecraft:early_game']
+    }
 
 
 def test_rift_primary_cave_spawns_only_the_maniers_carrier() -> None:
