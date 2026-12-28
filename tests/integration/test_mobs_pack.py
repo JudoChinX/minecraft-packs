@@ -132,6 +132,12 @@ _ITEMS = (
     'fairy_wand',
     'fairy_wing',
     'magmatic_dust',
+    'purpleheart_bush',
+    'sun_pitcher',
+    'moon_flower',
+    'paranoo_flower',
+    'alluring_sugar_cane',
+    'alluring_sugar',
 )
 _MODELS = (
     'blob',
@@ -244,6 +250,8 @@ _MODELS = (
     'fairy',
     'golden_allay',
     'wisp',
+    'flowered_turtle',
+    'sugar_fly',
 )
 # Uploaded models are whatever files sit in built-mobs/ (uploads come and go through a web page), never a fixed list.
 _UPLOADS = tuple(sorted(path.stem for path in (REPO_ROOT / 'built-mobs').glob('upl_*.bbmodel')))
@@ -287,6 +295,10 @@ _BLOCKS = (
     'paradox_block',
     'limeclover_log_x',
     'limeclover_log_z',
+    'purpleheart_log_x',
+    'purpleheart_log_z',
+    'stripped_purpleheart_log_x',
+    'stripped_purpleheart_log_z',
 )
 _BORROWED = {
     'moldy_oak_planks': 'mushroom_stem',
@@ -396,13 +408,32 @@ _PARADOX = {'paradox_block': _faces('north', 'south', 'west')}
 # A Snowlands log lying along x or z: its upright log, whose two textures it wears.
 _LYING_LOGS = {f'{log}_{axis}': log for log in ('black_willow_log', 'stripped_black_willow_log') for axis in ('x', 'z')}
 # The vanilla files the pack replaces outside a borrowed block: the orange carpet is the paradox snow mat, everywhere
-# (0.52.0), and three ages of the standing mangrove propagule are the Pastel Estate's bushes.
+# (0.52.0), three ages of the standing mangrove propagule are the Pastel Estate's bushes, seven dry corals are the Alluring
+# Sanctuary's plants, and the new moon's picture is its red moon.
 _RESKIN = (
     'minecraft/lang/en_us.json',
     'minecraft/models/block/orange_carpet.json',
     'minecraft/textures/block/paradox_snow_mat.png',
     'minecraft/blockstates/mangrove_propagule.json',
+    'minecraft/blockstates/tube_coral.json',
+    'minecraft/blockstates/fire_coral.json',
+    'minecraft/blockstates/fire_coral_fan.json',
+    'minecraft/blockstates/brain_coral.json',
+    'minecraft/blockstates/brain_coral_fan.json',
+    'minecraft/blockstates/bubble_coral.json',
+    'minecraft/blockstates/horn_coral.json',
+    'minecraft/textures/environment/celestial/moon/new_moon.png',
 )
+# The Alluring Sanctuary's plants: the dry coral each is drawn as, and its block model. A wet one is still vanilla's.
+_CORALS = {
+    'tube_coral': 'purpleheart_bush',
+    'fire_coral': 'sun_pitcher',
+    'fire_coral_fan': 'sun_pitcher_bud',
+    'brain_coral': 'moon_flower',
+    'brain_coral_fan': 'moon_flower_bud',
+    'bubble_coral': 'paranoo_flower',
+    'horn_coral': 'alluring_sugar_cane',
+}
 # The Pastel Estate's bushes: a standing mangrove propagule of each of these ages.
 _BUSHES = {'1': 'pastel_green_bush', '2': 'pastel_red_bush', '3': 'pastel_purple_bush'}
 # The block sets: whole families of blocks that are data in JudoChinX/minecraft (blocksets/*.json). sync_to_packs.py writes
@@ -646,6 +677,28 @@ def test_propagule_draws_three_bushes() -> None:
             assert (_ASSETS / 'mobs' / 'models' / 'block' / f'{_BUSHES[age]}.json').is_file()
         else:
             assert model == 'minecraft:block/mangrove_propagule'
+
+
+@pytest.mark.parametrize('coral', sorted(_CORALS))
+def test_a_dry_coral_is_a_sanctuary_plant_and_a_wet_one_is_vanillas(coral: str) -> None:
+    """Test a coral out of water draws the Sanctuary's plant, and a waterlogged one still draws vanilla's model."""
+    plant = _CORALS[coral]
+    blockstate = json.loads((_ASSETS / 'minecraft' / 'blockstates' / f'{coral}.json').read_text())
+
+    assert blockstate == {
+        'variants': {
+            'waterlogged=false': {'model': f'mobs:block/{plant}'},
+            'waterlogged=true': {'model': f'minecraft:block/{coral}'},
+        }
+    }
+    model = json.loads((_ASSETS / 'mobs' / 'models' / 'block' / f'{plant}.json').read_text())
+    assert model == {'parent': 'minecraft:block/cross', 'textures': {'cross': f'mobs:block/{plant}'}}
+    assert (_ASSETS / 'mobs' / 'textures' / 'block' / f'{plant}.png').read_bytes().startswith(b'\x89PNG')
+
+
+def test_purpleheart_door_borrows_the_crimson_door() -> None:
+    """Test the Purpleheart door is among the block sets' borrowed pieces, on vanilla's crimson door."""
+    assert _SETS['pieces']['purpleheart_door'] == 'crimson_door'
 
 
 def test_tripwire_draws_the_trap_only_when_disarmed() -> None:

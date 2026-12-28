@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "waterlogged=false": {
+      "model": "mobs:block/paranoo_flower"
+    },
+    "waterlogged=true": {
+      "model": "minecraft:block/bubble_coral"
+    }
+  }
+}

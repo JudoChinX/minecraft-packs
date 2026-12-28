@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "end": "mobs:block/stripped_purpleheart_log_top",
+    "side": "mobs:block/stripped_purpleheart_log"
+  }
+}
