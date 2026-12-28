@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_wall_sign",
+  "textures": {
+    "all": "mobs:block/enchanted_oak_sign",
+    "particle": "mobs:block/enchanted_oak_planks"
+  }
+}

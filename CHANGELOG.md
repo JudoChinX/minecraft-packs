@@ -7,20 +7,64 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-The Pastel Estate: a biome of the Paradox Rift, its Limeclover wood, its bushes and its two mobs.
+## [0.57.0] - 2026-12-28
+
+The Pastel Estate, a biome of the Paradox Rift. Only the `rift` pack changes.
 
 ### Added
 
 - `rift` pack: the biome `paradox:pastel_estate` ("The Pastel Estate"): pastel green grass, a pale blue sky, pink fog and mint water, no rain or snow, no spawns and no features. The dimension never generates it; the Mobs plugin's pass writes it into stored chunks, and once it has, every later pack must keep it.
-- `mobs` pack: two more mobs as BetterModel 3.5.0 display models, the Pastel Skeleton and the Pastel Zombie.
-- `mobs` pack: the Limeclover wood set. Its log, in all three directions, and its wood are borrowed brown mushroom block states. Its planks, leaves, stairs, slab, door and trapdoor borrow waxed weathered copper (cut copper, the grate, the cut stairs and slab, the door and the trapdoor), and its fence and gate the mangrove ones, so those vanilla blocks look like Limeclover everywhere.
-- `mobs` pack: the Pastel Beacon, the green and red pastel leaf litter, and the green, red and purple pastel bushes. The bushes are standing mangrove propagules of ages 1, 2 and 3; a propagule of age 0 or 4, and every hanging one, still looks like vanilla's.
-- `mobs` pack: the Pastel Membrane, the two mobs' drop.
-- `built-mobs.zip`: `built_pastel_corrupted_skeleton.json` and `built_pastel_corrupted_zombie.json`. They use fields that only a Mobs jar with the Pastel Estate knows, so that jar goes live first.
+
+minecraft-ref: bf15edb11356319190a4598fc85b2ec0701ef65f
+
+## [0.56.0] - 2026-12-28
+
+The Arch Pillager and his wand, three mobs of the Sunshine Plateau, the Pastel Estate's blocks and night mobs, and the Nebula redrawn.
+
+### Added
+
+- `mobs` pack: six more mobs as BetterModel 3.5.0 display models: the Arch Pillager, the Varner, the Dawn Corruptor, the Blorb, the Pastel Zombie and the Pastel Skeleton. The Arch Pillager wears the client's own illager face, by name through the items atlas, over an original stand-in texture (`bettermodel:item/arch_pillager_illager_face`).
+- `mobs` pack: 21 items, all original art: the Arch Pillager Wand (`mobs:arch_pillager_wand`), the Blorb Membrane (`mobs:blorb_membrane`), the Cooked Blorb Membrane (`mobs:cooked_blorb_membrane`), the Limeclover Door (`mobs:limeclover_door`), the Limeclover Fence (`mobs:limeclover_fence`), the Limeclover Fence Gate (`mobs:limeclover_fence_gate`), the Limeclover Leaves (`mobs:limeclover_leaves`), the Limeclover Log X (`mobs:limeclover_log_x`), the Limeclover Log Z (`mobs:limeclover_log_z`), the Limeclover Planks (`mobs:limeclover_planks`), the Limeclover Slab (`mobs:limeclover_slab`), the Limeclover Stairs (`mobs:limeclover_stairs`), the Limeclover Trapdoor (`mobs:limeclover_trapdoor`), the Limeclover Wood (`mobs:limeclover_wood`), the Pastel Beacon (`mobs:pastel_beacon`), the Pastel Green Bush (`mobs:pastel_green_bush`), the Pastel Green Leaf Litter (`mobs:pastel_green_leaf_litter`), the Pastel Membrane (`mobs:pastel_membrane`), the Pastel Purple Bush (`mobs:pastel_purple_bush`), the Pastel Red Bush (`mobs:pastel_red_bush`) and the Pastel Red Leaf Litter (`mobs:pastel_red_leaf_litter`).
+- `mobs` pack: vanilla blocks the pack now draws and names as limeclover, wherever they are placed: **the mangrove fence and fence gate, and the waxed weathered copper grate, door and trapdoor and the waxed weathered cut copper block, stairs and slab.** A standing mangrove propagule of age 1, 2 or 3 is a pastel bush; every other one is unchanged. Their block states are in `assets/minecraft/blockstates/` and the names in `assets/minecraft/lang/en_us.json`.
 
 ### Changed
 
-- `mobs` pack: `assets/minecraft/blockstates/brown_mushroom_block.json` draws the new borrowed states. Every other existing model, texture and item is unchanged, and so is the pack icon.
+- `mobs` pack: the Nebula and its thrown fist (`mobs:nebula_fist`) are redrawn: a horned helmet, ragged ice, turned shoulders and two banded fists, painted pixel by pixel.
+- `mobs` pack: `assets/minecraft/atlases/items.json` adds `minecraft:entity/illager/pillager` for the Arch Pillager. It only names the vanilla texture; no Mojang pixels ship.
+- `mobs` pack: `brown_mushroom_block.json` in `assets/minecraft/blockstates/` draws the borrowed states of the limeclover log and wood. Every other existing model, texture and item is unchanged, and so is the pack icon.
+
+minecraft-ref: bf15edb11356319190a4598fc85b2ec0701ef65f
+
+## [0.55.0] - 2026-12-27
+
+Two overworld biomes, the Enchanted Forest and the Volcanic Ruins: their blocks and items, the Fairy, the Golden Allay and the Wisp.
+
+### Added
+
+- `mobs` pack: three more mobs as BetterModel 3.5.0 display models: the Fairy, the Golden Allay and the Wisp.
+- `mobs` pack: 36 items, all original art: the Blue Enchanted Bush (`mobs:blue_enchanted_bush`), the Blue Enchanted Oak Leaves (`mobs:blue_enchanted_oak_leaves`), the Chiseled Lava Stone (`mobs:chiseled_lava_stone`), the Cracked Lava Stone (`mobs:cracked_lava_stone`), the Enchanted Oak Door (`mobs:enchanted_oak_door`), the Enchanted Oak Hanging Sign (`mobs:enchanted_oak_hanging_sign`), the Enchanted Oak Log (`mobs:enchanted_oak_log`), the Enchanted Oak Planks (`mobs:enchanted_oak_planks`), the Enchanted Oak Sapling (`mobs:enchanted_oak_sapling`), the Enchanted Oak Sign (`mobs:enchanted_oak_sign`), the Enchanted Oak Slab (`mobs:enchanted_oak_slab`), the Enchanted Oak Stairs (`mobs:enchanted_oak_stairs`), the Enchanted Oak Trapdoor (`mobs:enchanted_oak_trapdoor`), the Enchanted Oak Wood (`mobs:enchanted_oak_wood`), the Fairy Wand (`mobs:fairy_wand`), the Fairy Wing (`mobs:fairy_wing`), the Fire Crystal (`mobs:fire_crystal`), the Lava Stone (`mobs:lava_stone`), the Lava Stone Brick Slab (`mobs:lava_stone_brick_slab`), the Lava Stone Brick Stairs (`mobs:lava_stone_brick_stairs`), the Lava Stone Bricks (`mobs:lava_stone_bricks`), the Lava Stone Pillar (`mobs:lava_stone_pillar`), the Lava Stone Slab (`mobs:lava_stone_slab`), the Lava Stone Stairs (`mobs:lava_stone_stairs`), the Magenta Enchanted Oak Leaves (`mobs:magenta_enchanted_oak_leaves`), the Magmatic Dust (`mobs:magmatic_dust`), the Orange Enchanted Bush (`mobs:orange_enchanted_bush`), the Pink Enchanted Bush (`mobs:pink_enchanted_bush`), the Pink Enchanted Oak Leaves (`mobs:pink_enchanted_oak_leaves`), the Polished Lava Stone (`mobs:polished_lava_stone`), the Polished Lava Stone Slab (`mobs:polished_lava_stone_slab`), the Polished Lava Stone Stairs (`mobs:polished_lava_stone_stairs`), the Potent Lava Stone (`mobs:potent_lava_stone`), the Potent Magma (`mobs:potent_magma`), the Purple Enchanted Oak Leaves (`mobs:purple_enchanted_oak_leaves`) and the Rough Lava Stone (`mobs:rough_lava_stone`).
+- `mobs` pack: vanilla blocks the pack now draws and names as the biomes' own, wherever they are placed. **Every waxed exposed copper block, door and trapdoor and every waxed exposed cut copper block, stairs and slab looks like enchanted oak; every crimson sign and hanging sign is an enchanted oak one; and resin brick, end stone brick and red nether brick stairs and slabs are lava stone, polished lava stone and lava stone brick ones.** Their block states are in `assets/minecraft/blockstates/`, the sign textures in `assets/minecraft/textures/gui/`, and the names in `assets/minecraft/lang/en_us.json`. The full blocks of resin, end stone and red nether brick are unchanged.
+
+### Changed
+
+- `mobs` pack: `brown_mushroom_block.json`, `red_mushroom_block.json` and `mushroom_stem.json` in `assets/minecraft/blockstates/` draw the borrowed states of the biomes' full blocks. Every other existing model, texture and item is unchanged, and so is the pack icon.
+
+minecraft-ref: 3b3b1e024b816a6b1768ea919cfdf8e3ce16a546
+
+## [0.54.0] - 2026-12-27
+
+The Scoavers, six floating mobs of the Paradox Rift's ravines, and the Paradox Golem in its new look.
+
+### Added
+
+- `mobs` pack: six more mobs as BetterModel 3.5.0 display models: the Scoaver, the Scoava, the Scoavar and the Sentinel of each.
+- `mobs` pack: four items: the Scoaver Projectile (`mobs:scoaver_projectile`), the Scoaver Chestplate (`mobs:scoaver_chestplate`, also worn, through `assets/mobs/equipment/scoaver_chestplate.json`), the Scoava Jelly (`mobs:scoava_jelly`) and the Scoavar Slice (`mobs:scoavar_slice`).
+
+### Changed
+
+- `mobs` pack: the Paradox Golem is redrawn: a pastel red and a pastel blue half, two-colored eyes, a claw on one arm and a hand on the other.
+
+minecraft-ref: f61f3dfac6c76247184d77faaae7f444f31fcdf7
 
 ## [0.53.1] - 2026-12-26
 

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "mobs:block/lava_stone_slab"
+    },
+    "type=double": {
+      "model": "mobs:block/lava_stone_slab_double"
+    },
+    "type=top": {
+      "model": "mobs:block/lava_stone_slab_top"
+    }
+  }
+}
