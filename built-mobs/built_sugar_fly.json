@@ -1,0 +1,43 @@
+{
+ "abilities": [],
+ "acts_like": "bee",
+ "drops": [
+  {
+   "chance": 1,
+   "item": "mobs:alluring_sugar",
+   "max": 2,
+   "min": 1
+  }
+ ],
+ "id": "built_sugar_fly",
+ "look": {
+  "model": "sugar_fly"
+ },
+ "name": "Sugar Fly",
+ "spawn": {
+  "menu": {
+   "page": "builds",
+   "sections": [
+    "paradox-rift"
+   ]
+  },
+  "menu_cap": 3,
+  "natural": {
+   "biomes": [
+    "alluring_sanctuary"
+   ],
+   "cap": 4,
+   "height": [
+    4,
+    8
+   ],
+   "rarity": "common"
+  }
+ },
+ "stats": {
+  "attack": 0,
+  "hearts": 3,
+  "speed": "normal"
+ },
+ "version": 2
+}

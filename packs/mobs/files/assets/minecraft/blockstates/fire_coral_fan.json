@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "waterlogged=false": {
+      "model": "mobs:block/sun_pitcher_bud"
+    },
+    "waterlogged=true": {
+      "model": "minecraft:block/fire_coral_fan"
+    }
+  }
+}

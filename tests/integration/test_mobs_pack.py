@@ -118,6 +118,13 @@ _ITEMS = (
     'heart_of_monstrosity',
     'paradox_skull',
     'totem_of_ender',
+    'pastel_beacon',
+    'pastel_green_bush',
+    'pastel_green_leaf_litter',
+    'pastel_membrane',
+    'pastel_purple_bush',
+    'pastel_red_bush',
+    'pastel_red_leaf_litter',
     'scoava_jelly',
     'scoavar_slice',
     'scoaver_chestplate',
@@ -128,13 +135,20 @@ _ITEMS = (
     'arch_pillager_wand',
     'blorb_membrane',
     'cooked_blorb_membrane',
-    'pastel_beacon',
-    'pastel_green_bush',
-    'pastel_green_leaf_litter',
-    'pastel_membrane',
-    'pastel_purple_bush',
-    'pastel_red_bush',
-    'pastel_red_leaf_litter',
+    'purpleheart_bush',
+    'sun_pitcher',
+    'moon_flower',
+    'paranoo_flower',
+    'alluring_sugar_cane',
+    'alluring_sugar',
+    'bucket_of_ooze',
+    'bucket_of_purple_ooze',
+    'cooked_prieft_fish',
+    'glasher_foliage',
+    'paradox_leaf',
+    'paradox_sea_grass',
+    'paradox_sea_weed',
+    'raw_prieft_fish',
 )
 _MODELS = (
     'blob',
@@ -236,6 +250,8 @@ _MODELS = (
     'paradox_golem',
     'paradox_skeleton',
     'paradox_zombie',
+    'pastel_skeleton',
+    'pastel_zombie',
     'scoava',
     'scoava_sentinel',
     'scoavar',
@@ -248,9 +264,14 @@ _MODELS = (
     'arch_pillager',
     'blorb',
     'dawn_corruptor',
-    'pastel_skeleton',
-    'pastel_zombie',
     'varner',
+    'flowered_turtle',
+    'sugar_fly',
+    'croaky',
+    'duality_monkey',
+    'dust_devil',
+    'ice_mite',
+    'prieft_fish',
 )
 # Uploaded models are whatever files sit in built-mobs/ (uploads come and go through a web page), never a fixed list.
 _UPLOADS = tuple(sorted(path.stem for path in (REPO_ROOT / 'built-mobs').glob('upl_*.bbmodel')))
@@ -294,6 +315,13 @@ _BLOCKS = (
     'paradox_block',
     'limeclover_log_x',
     'limeclover_log_z',
+    'purpleheart_log_x',
+    'purpleheart_log_z',
+    'stripped_purpleheart_log_x',
+    'stripped_purpleheart_log_z',
+    'duality_oak_log_x',
+    'duality_oak_log_z',
+    'rift_sand',
 )
 _BORROWED = {
     'moldy_oak_planks': 'mushroom_stem',
@@ -398,20 +426,46 @@ _SNOWLANDS = {
     'black_willow_leaves': _faces('north', 'south', 'up'),
 }
 # The Paradox Block (0.53.0, mobs batch 50): one more brown state, after the Snowlands'. Players and the hamlet's golem use
-# it, so it is pinned here.
-_PARADOX = {'paradox_block': _faces('north', 'south', 'west')}
+# it, so it is pinned here. The rift sand (mobs batch 55) after it.
+_PARADOX = {'paradox_block': _faces('north', 'south', 'west'), 'rift_sand': _faces('east', 'north', 'south')}
 # A Snowlands log lying along x or z: its upright log, whose two textures it wears.
 _LYING_LOGS = {f'{log}_{axis}': log for log in ('black_willow_log', 'stripped_black_willow_log') for axis in ('x', 'z')}
 # The vanilla files the pack replaces outside a borrowed block: the orange carpet is the paradox snow mat, everywhere
-# (0.52.0), and three ages of the standing mangrove propagule are the Pastel Estate's bushes.
+# (0.52.0), three ages of the standing mangrove propagule are the Pastel Estate's bushes, seven dry corals are the Alluring
+# Sanctuary's plants, and the new moon's picture is its red moon.
 _RESKIN = (
     'minecraft/lang/en_us.json',
     'minecraft/models/block/orange_carpet.json',
     'minecraft/textures/block/paradox_snow_mat.png',
     'minecraft/blockstates/mangrove_propagule.json',
+    'minecraft/blockstates/tube_coral.json',
+    'minecraft/blockstates/fire_coral.json',
+    'minecraft/blockstates/fire_coral_fan.json',
+    'minecraft/blockstates/brain_coral.json',
+    'minecraft/blockstates/brain_coral_fan.json',
+    'minecraft/blockstates/bubble_coral.json',
+    'minecraft/blockstates/horn_coral.json',
+    'minecraft/textures/environment/celestial/moon/new_moon.png',
 )
+# The Alluring Sanctuary's plants: the dry coral each is drawn as, and its block model. A wet one is still vanilla's.
+_CORALS = {
+    'tube_coral': 'purpleheart_bush',
+    'fire_coral': 'sun_pitcher',
+    'fire_coral_fan': 'sun_pitcher_bud',
+    'brain_coral': 'moon_flower',
+    'brain_coral_fan': 'moon_flower_bud',
+    'bubble_coral': 'paranoo_flower',
+    'horn_coral': 'alluring_sugar_cane',
+}
 # The Pastel Estate's bushes: a standing mangrove propagule of each of these ages.
 _BUSHES = {'1': 'pastel_green_bush', '2': 'pastel_red_bush', '3': 'pastel_purple_bush'}
+# The spawn groups the Mobs jar knows (BuiltRules in JudoChinX/minecraft): a version 1 spec may name only the first eight.
+_GROUPS_V1 = ('forest', 'plains', 'desert', 'snowy', 'ocean', 'caves', 'nether', 'end')
+_GROUPS = (*_GROUPS_V1, 'rift', 'pastel_estate', 'glacier', 'alluring_sanctuary')
+_SPECS = tuple(sorted(path.stem for path in (REPO_ROOT / 'built-mobs').glob('built_*.json')))
+# A door's facings, each a quarter turn on from east, as vanilla's door blockstates rotate them.
+_FACINGS = ('east', 'south', 'west', 'north')
+_HALVES = {'lower': 'bottom', 'upper': 'top'}
 # The block sets: whole families of blocks that are data in JudoChinX/minecraft (blocksets/*.json). sync_to_packs.py writes
 # this file beside the pack: each borrowed state's base and faces, and the vanilla block each shaped piece borrows whole.
 # A sign is two vanilla blocks (`walls` has the one on a wall), its board is a picture of the pack's own under the name the
@@ -435,9 +489,9 @@ def test_mobs_recolours_nothing() -> None:
     """Test the pack takes nothing from the client jar: no Illusioner recolour, so the build downloads nothing for it.
 
     The files it may hold under ``assets/minecraft/`` are the items atlas, each borrowed block's blockstate and the
-    tripwire's, JSON naming vanilla textures and block models, and the paradox snow mat's three: the orange carpet's
-    model, its one name, and the mat's own PNG, original art. A block set adds its pieces' blockstates and, for its signs,
-    their names and original boards; no other pixels.
+    tripwire's, JSON naming vanilla textures and block models, and the vanilla files listed in ``_RESKIN``: the paradox snow
+    mat's model, name and PNG, the propagule's and the seven corals' blockstates, and the new moon's picture. A block set
+    adds its pieces' blockstates, their names and, for its signs, its boards. Every PNG among them is original art.
     """
     assert _MOBS.vanilla is None
     assert not _MOBS.textures
@@ -449,6 +503,7 @@ def test_mobs_recolours_nothing() -> None:
     allowed += [f'minecraft/blockstates/{base}.json' for _, base in _SLABS.values()]
     allowed.append(f'minecraft/blockstates/{_TRIPWIRE[0]}.json')
     allowed += _RESKIN
+    allowed.append('minecraft/blockstates/iron_trapdoor.json')
     allowed += [f'minecraft/blockstates/{vanilla}.json' for vanilla in [*_SETS['pieces'].values(), *_SETS['walls']]]
     allowed += _SETS['textures']
     assert shipped == sorted(allowed)
@@ -639,11 +694,13 @@ def test_every_block_set_piece_draws_only_its_own_models() -> None:
         assert (_ASSETS / 'mobs' / 'items' / f'{block}.json').is_file()
 
 
-def test_propagule_draws_three_bushes() -> None:
-    """Test a standing mangrove propagule of age 1, 2 or 3 is a pastel bush, and every other one is still vanilla's."""
+def test_propagule_draws_three_bushes_and_the_sea_grass() -> None:
+    """Test a standing propagule of age 1 to 3 is a pastel bush, a wet one of age 0 sea grass, any other vanilla's."""
     path = _ASSETS / 'minecraft' / 'blockstates' / 'mangrove_propagule.json'
     variants = json.loads(path.read_text())['variants']
-    assert len(variants) == 10
+    assert len(variants) == 11
+    assert variants.pop('age=0,hanging=false,waterlogged=true')['model'] == 'mobs:block/paradox_sea_grass'
+    variants['age=0,hanging=false'] = variants.pop('age=0,hanging=false,waterlogged=false')
     for age, hanging in itertools.product('01234', ('true', 'false')):
         model = variants[f'age={age},hanging={hanging}']['model']
         if hanging == 'true':
@@ -655,23 +712,120 @@ def test_propagule_draws_three_bushes() -> None:
             assert model == 'minecraft:block/mangrove_propagule'
 
 
-def test_tripwire_draws_the_trap_only_when_disarmed() -> None:
-    """Test the tripwire's blockstate keeps vanilla's 32 armed variants and draws the 32 disarmed ones as the Spike Trap.
+@pytest.mark.parametrize('coral', sorted(_CORALS))
+def test_a_dry_coral_is_a_sanctuary_plant_and_a_wet_one_is_vanillas(coral: str) -> None:
+    """Test a coral out of water draws the Sanctuary's plant, and a waterlogged one still draws vanilla's model."""
+    plant = _CORALS[coral]
+    blockstate = json.loads((_ASSETS / 'minecraft' / 'blockstates' / f'{coral}.json').read_text())
 
-    Armed variants name only the client's own tripwire models; disarmed ones only the trap's open and shut models.
+    assert blockstate == {
+        'variants': {
+            'waterlogged=false': {'model': f'mobs:block/{plant}'},
+            'waterlogged=true': {'model': f'minecraft:block/{coral}'},
+        }
+    }
+    model = json.loads((_ASSETS / 'mobs' / 'models' / 'block' / f'{plant}.json').read_text())
+    assert model == {'parent': 'minecraft:block/cross', 'textures': {'cross': f'mobs:block/{plant}'}}
+    assert (_ASSETS / 'mobs' / 'textures' / 'block' / f'{plant}.png').read_bytes().startswith(b'\x89PNG')
+
+
+def test_purpleheart_door_borrows_the_crimson_door() -> None:
+    """Test the Purpleheart door is among the block sets' borrowed pieces, on vanilla's crimson door."""
+    assert _SETS['pieces']['purpleheart_door'] == 'crimson_door'
+
+
+@pytest.mark.parametrize('door', sorted(piece for piece in _SETS['pieces'] if piece.endswith('_door')))
+def test_a_borrowed_door_turns_as_a_vanilla_door(door: str) -> None:
+    """Test every state of a borrowed door draws its own half and hinge, turned as vanilla turns its doors.
+
+    A closed door turns with its facing; an open one a quarter turn more with a left hinge, a quarter less with a right.
+    """
+    path = _ASSETS / 'minecraft' / 'blockstates' / f'{_SETS["pieces"][door]}.json'
+    variants = json.loads(path.read_text())['variants']
+    expected = {}
+    for (turn, facing), half, hinge, opened in itertools.product(
+        enumerate(_FACINGS), ('lower', 'upper'), ('left', 'right'), ('false', 'true')
+    ):
+        swing = 0 if opened == 'false' else {'left': 1, 'right': 3}[hinge]
+        suffix = '_open' if opened == 'true' else ''
+        model = f'mobs:block/{door}_{_HALVES[half]}_{hinge}{suffix}'
+        rotation = (turn + swing) % 4 * 90
+        variant = {'model': model, 'y': rotation} if rotation else {'model': model}
+        expected[f'facing={facing},half={half},hinge={hinge},open={opened}'] = variant
+
+    assert variants == expected
+
+
+def test_the_new_moon_is_a_red_disc_on_black() -> None:
+    """Test the new moon's picture: 32 by 32, opaque, black in the corners (the sky adds it) and red in the middle."""
+    path = _ASSETS / 'minecraft' / 'textures' / 'environment' / 'celestial' / 'moon' / 'new_moon.png'
+    with Image.open(path) as picture:
+        moon = picture.convert('RGBA')
+
+    assert moon.size == (32, 32)
+    assert moon.getchannel('A').getextrema() == (255, 255)
+    assert {moon.getpixel(corner) for corner in itertools.product((0, 31), repeat=2)} == {(0, 0, 0, 255)}
+    red, green, blue, _ = moon.getpixel((16, 16))
+    assert red > 2 * max(green, blue)
+
+
+def _spawn_groups(spec: str) -> tuple[int, list[str]]:
+    """A built mob's spec version and the spawn groups it names: under ``natural`` in version 2, beside it in 1."""
+    mob = json.loads((REPO_ROOT / 'built-mobs' / f'{spec}.json').read_text())
+    spawn = mob.get('spawn', {})
+    natural = spawn.get('natural')
+    return mob.get('version', 1), (natural if isinstance(natural, dict) else spawn).get('biomes', [])
+
+
+@pytest.mark.parametrize('spec', _SPECS)
+def test_every_built_mob_names_only_groups_the_jar_knows(spec: str) -> None:
+    """Test each spec's spawn groups are ones the Mobs jar accepts for its version."""
+    version, groups = _spawn_groups(spec)
+
+    assert set(groups) <= set(_GROUPS_V1 if version == 1 else _GROUPS)
+
+
+@pytest.mark.parametrize('spec', ('built_box_elder_bug', 'built_squog'))
+def test_the_old_built_mobs_of_the_sanctuary_spawn_there(spec: str) -> None:
+    """Test the two older mobs the Sanctuary takes name it: the server reads the released specs, not the jar's."""
+    assert 'alluring_sanctuary' in _spawn_groups(spec)[1]
+
+
+def test_tripwire_draws_the_trap_and_the_foliage_only_when_disarmed() -> None:
+    """Test the tripwire's blockstate keeps vanilla's 32 armed variants and draws the disarmed ones as blocks of ours.
+
+    Armed variants name only the client's own tripwire models. A disarmed one is the Spike Trap, open or shut, while unpowered,
+    and the glasher foliage of the Paradox Wastes while powered.
     """
     base, ours = _TRIPWIRE
     variants = json.loads((_ASSETS / 'minecraft' / 'blockstates' / f'{base}.json').read_text())['variants']
-    assert len(variants) == 64
+    assert len(variants) == 96
     for key, variant in variants.items():
         state = dict(pair.split('=') for pair in key.split(','))
+        powered = state.pop('powered', None)
         assert set(state) == {'attached', 'disarmed', 'east', 'north', 'south', 'west'}
-        if state['disarmed'] == 'true':
-            assert variant['model'] in {f'mobs:block/{model}' for model in ours}
-        else:
+        if state['disarmed'] == 'false':
+            assert powered is None
             assert re.fullmatch(r'minecraft:block/tripwire(_attached)?_n[sew]*', variant['model'])
-    for model in ours:
+        elif powered == 'true':
+            assert variant['model'] == 'mobs:block/glasher_foliage'
+        else:
+            assert powered == 'false'
+            assert variant['model'] in {f'mobs:block/{model}' for model in ours}
+    for model in (*ours, 'glasher_foliage'):
         assert (_ASSETS / 'mobs' / 'models' / 'block' / f'{model}.json').is_file()
+
+
+def test_iron_trapdoor_draws_the_paradox_leaf_only_when_open_and_power_disagree() -> None:
+    """Test every state a real iron trapdoor can have keeps the client's own models."""
+    path = _ASSETS / 'minecraft' / 'blockstates' / 'iron_trapdoor.json'
+    variants = json.loads(path.read_text())['variants']
+    assert len(variants) == 32
+    for key, variant in variants.items():
+        state = dict(pair.split('=') for pair in key.split(','))
+        ours = variant['model'].startswith('mobs:block/paradox_leaf')
+        assert ours == (state['open'] != state['powered']), key
+        assert ours or variant['model'].startswith('minecraft:block/iron_trapdoor_')
 
 
 @pytest.mark.parametrize('model', _MODELS)

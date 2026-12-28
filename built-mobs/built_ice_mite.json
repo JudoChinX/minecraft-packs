@@ -1,0 +1,61 @@
+{
+ "abilities": [
+  {
+   "kind": "hunts",
+   "radius": 16
+  },
+  {
+   "kind": "perch",
+   "on": "paradox_ice",
+   "radius": 16
+  },
+  {
+   "cooldown": 40,
+   "damage": 4,
+   "item": "minecraft:amethyst_shard",
+   "kind": "projectile",
+   "range_max": 16,
+   "range_min": 0,
+   "speed": 1.2,
+   "type": "thrown_item"
+  }
+ ],
+ "acts_like": "spider",
+ "drops": [
+  {
+   "chance": 0.5,
+   "item": "mobs:paradox_ice",
+   "max": 1,
+   "min": 1
+  }
+ ],
+ "id": "built_ice_mite",
+ "look": {
+  "model": "ice_mite"
+ },
+ "name": "Ice Mite",
+ "spawn": {
+  "menu": {
+   "page": "builds",
+   "sections": [
+    "paradox-rift"
+   ]
+  },
+  "menu_cap": 4,
+  "natural": {
+   "biomes": [
+    "glacier"
+   ],
+   "cap": 4,
+   "on": "paradox_ice",
+   "rarity": "common"
+  }
+ },
+ "stats": {
+  "attack": 0,
+  "hearts": 4,
+  "scale": 0.55,
+  "speed": "normal"
+ },
+ "version": 2
+}

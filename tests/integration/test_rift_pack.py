@@ -92,7 +92,15 @@ def test_rift_dimension_type_height() -> None:
 
 def test_rift_biomes_have_no_carvers() -> None:
     """Test no biome lists a carver: a vanilla cave carver would fill the deep stone with lava."""
-    for biome in ('the_rift', 'the_rift_west', 'snowlands', 'pastel_estate', 'sunshine_plateau', 'primary_cave'):
+    for biome in (
+        'the_rift',
+        'the_rift_west',
+        'snowlands',
+        'pastel_estate',
+        'sunshine_plateau',
+        'alluring_sanctuary',
+        'primary_cave',
+    ):
         assert not _read(f'worldgen/biome/{biome}.json')['carvers'], biome
 
 
@@ -265,28 +273,33 @@ _SURFACE = ('the_rift', 'the_rift_west')
 
 
 def test_rift_biome_colours() -> None:
-    """Test the Rift's red grass, cyan leaves, purple east sky and water, and the Primary Cave's teal fog."""
+    """Test the Rift's red grass, cyan leaves, purple east sky, reddish orange ooze, and the Primary Cave's teal fog."""
     east = _read('worldgen/biome/the_rift.json')
     primary_cave = _read('worldgen/biome/primary_cave.json')
 
-    assert east['effects'] == {'foliage_color': '#7fe6e6', 'grass_color': '#b8323c', 'water_color': '#9a2f6a'}
+    assert east['effects'] == {'foliage_color': '#7fe6e6', 'grass_color': '#b8323c', 'water_color': '#e2542a'}
     assert east['attributes']['minecraft:visual/sky_color'] == '#5b2a86'
     assert east['attributes']['minecraft:visual/fog_color'] == '#7a3a6e'
+    assert east['attributes']['minecraft:visual/water_fog_color'] == '#8a2f16'
     assert primary_cave['attributes']['minecraft:visual/fog_color'] == '#0f2a2e'
     assert 'crimson_spore' in json.dumps(east['attributes']['minecraft:visual/ambient_particles'])
     assert 'warped_spore' in json.dumps(primary_cave['attributes']['minecraft:visual/ambient_particles'])
 
 
 def test_rift_west_biome_is_the_east_in_yellow_orange() -> None:
-    """Test the west biome is the east's twin with a yellow-orange sky, fog and water."""
+    """Test the west biome is the east's twin with a yellow-orange sky and fog, and the same ooze."""
     east, west = (_read(f'worldgen/biome/{b}.json') for b in _SURFACE)
 
-    assert west['effects'] == {'foliage_color': '#7fe6e6', 'grass_color': '#b8323c', 'water_color': '#d08a2a'}
+    assert west['effects'] == {'foliage_color': '#7fe6e6', 'grass_color': '#b8323c', 'water_color': '#e2542a'}
     assert west['attributes']['minecraft:visual/sky_color'] == '#e8a030'
     assert west['attributes']['minecraft:visual/fog_color'] == '#f0b868'
     for key in ('features', 'carvers', 'temperature', 'downfall', 'has_precipitation'):
         assert west[key] == east[key], key
-    for key in ('minecraft:visual/ambient_particles', 'minecraft:gameplay/natural_mob_spawns'):
+    for key in (
+        'minecraft:visual/ambient_particles',
+        'minecraft:visual/water_fog_color',
+        'minecraft:gameplay/natural_mob_spawns',
+    ):
         assert west['attributes'][key] == east['attributes'][key], key
 
 
@@ -396,6 +409,39 @@ def test_sunshine_plateau_colours() -> None:
     assert plateau['attributes']['minecraft:visual/sky_color'] == '#ffe98a'
     assert plateau['attributes']['minecraft:visual/fog_color'] == '#fff3c0'
     assert 'minecraft:visual/ambient_particles' not in plateau['attributes']
+
+
+def test_the_sanctuary_is_stored_only() -> None:
+    """Test the Alluring Sanctuary is never generated, only stored by the Mobs pass, and adds no rain, spawn or feature."""
+    sanctuary = _read('worldgen/biome/alluring_sanctuary.json')
+    spawns = sanctuary['attributes']['minecraft:gameplay/natural_mob_spawns']
+
+    assert 'paradox:alluring_sanctuary' not in _strings(_read('dimension/rift.json'))
+    assert sanctuary['has_precipitation'] is False
+    assert spawns == {'argument': {'spawn_costs': {}, 'spawns_by_category': {}}, 'modifier': 'overlay'}
+    assert sanctuary['features'] == [[]] * 11
+    assert sanctuary['effects'] == {'foliage_color': '#8a4a86', 'grass_color': '#f78cc6', 'water_color': '#4fe0d0'}
+    assert sanctuary['attributes']['minecraft:visual/sky_color'] == '#e3d3ff'
+    assert sanctuary['attributes']['minecraft:visual/fog_color'] == '#ffe3ee'
+
+
+def test_the_rift_moon_never_changes() -> None:
+    """Test the Rift's moon timeline holds one phase, the new moon, whose picture the mobs pack paints red."""
+    timeline = _read('timeline/red_moon.json')
+
+    assert (timeline['clock'], timeline['period_ticks']) == ('minecraft:overworld', 192000)
+    assert 'minecraft:gameplay/surface_slime_spawn_chance' in timeline['tracks']
+    assert timeline['tracks']['minecraft:visual/moon_phase'] == {'keyframes': [{'ticks': 0, 'value': 'new_moon'}]}
+
+
+def test_in_rift_is_vanillas_list_but_the_moon() -> None:
+    """Test the dimension type's timeline tag is vanilla's in_overworld with the red moon for minecraft:moon."""
+    namespace, name = _read('dimension_type/rift.json')['timelines'].removeprefix('#').split(':')
+
+    assert namespace == 'paradox'
+    assert _read(f'tags/timeline/{name}.json') == {
+        'values': ['#minecraft:universal', 'minecraft:day', 'paradox:red_moon', 'minecraft:early_game']
+    }
 
 
 def test_rift_primary_cave_spawns_only_the_maniers_carrier() -> None:

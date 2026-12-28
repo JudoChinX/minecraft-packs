@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "mobs:block/alluring_grass_top",
+    "side": "mobs:block/alluring_grass",
+    "bottom": "mobs:block/alluring_grass_bottom"
+  }
+}

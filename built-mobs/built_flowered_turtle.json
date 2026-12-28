@@ -1,0 +1,32 @@
+{
+ "abilities": [],
+ "acts_like": "pig",
+ "drops": [],
+ "id": "built_flowered_turtle",
+ "look": {
+  "model": "flowered_turtle"
+ },
+ "name": "Flowered Turtle",
+ "spawn": {
+  "menu": {
+   "page": "builds",
+   "sections": [
+    "paradox-rift"
+   ]
+  },
+  "menu_cap": 3,
+  "natural": {
+   "biomes": [
+    "alluring_sanctuary"
+   ],
+   "cap": 3,
+   "rarity": "common"
+  }
+ },
+ "stats": {
+  "attack": 0,
+  "hearts": 15,
+  "speed": "slow"
+ },
+ "version": 2
+}

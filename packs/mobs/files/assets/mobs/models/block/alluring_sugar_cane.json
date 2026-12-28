@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "mobs:block/alluring_sugar_cane"
+  }
+}

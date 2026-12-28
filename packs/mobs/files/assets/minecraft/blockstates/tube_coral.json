@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "waterlogged=false": {
+      "model": "mobs:block/purpleheart_bush"
+    },
+    "waterlogged=true": {
+      "model": "minecraft:block/tube_coral"
+    }
+  }
+}

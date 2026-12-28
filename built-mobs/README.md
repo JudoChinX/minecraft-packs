@@ -8,8 +8,11 @@ Nothing in this directory is edited by hand, except the repo specs, each copied 
 `JudoChinX/minecraft` (they have no `.bbmodel`: their models are `make_models` models): `built_manier.json`,
 `built_corrupted_skeleton.json`, `built_ender_jellopeeth.json`, `built_enderknight.json`,
 `built_monstrosity_of_ender.json`, `built_paradox_skeleton.json`, `built_paradox_zombie.json`,
-`built_pastel_corrupted_skeleton.json` and `built_pastel_corrupted_zombie.json`. **A release that adds one
-must copy it here**, or the live server never loads the mob.
+`built_pastel_corrupted_skeleton.json`, `built_pastel_corrupted_zombie.json`, `built_flowered_turtle.json` and
+`built_sugar_fly.json`. **A release that adds one
+must copy it here**, or the live server never loads the mob. The exception to "no `.bbmodel`" is `built_squog.json` and
+`built_box_elder_bug.json`: copied from `plugins/mobs/built/` too, to spawn in the Alluring Sanctuary, beside the
+`.bbmodel` files the workflows wrote.
 
 Uploaded models also live here: `upl_<id>.bbmodel`, the model a `model.yml` mob points at.
 

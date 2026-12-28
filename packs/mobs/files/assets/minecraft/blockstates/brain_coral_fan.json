@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "waterlogged=false": {
+      "model": "mobs:block/moon_flower_bud"
+    },
+    "waterlogged=true": {
+      "model": "minecraft:block/brain_coral_fan"
+    }
+  }
+}
