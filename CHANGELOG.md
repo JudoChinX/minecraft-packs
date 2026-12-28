@@ -21,10 +21,16 @@ The Alluring Sanctuary's biome, and a red moon over the Rift.
 - `mobs` pack: the Pastel Beacon, the green and red pastel leaf litter, and the green, red and purple pastel bushes. The bushes are standing mangrove propagules of ages 1, 2 and 3; a propagule of age 0 or 4, and every hanging one, still looks like vanilla's.
 - `mobs` pack: the Pastel Membrane, the two mobs' drop.
 - `built-mobs.zip`: `built_pastel_corrupted_skeleton.json` and `built_pastel_corrupted_zombie.json`. They use fields that only a Mobs jar with the Pastel Estate knows, so that jar goes live first.
+- `mobs` pack: two more mobs as BetterModel 3.5.0 display models, the Flowered Turtle and the Sugar Fly.
+- `mobs` pack: the Purpleheart wood set, Alluring Soil and Alluring Grass. The logs and planks are borrowed mushroom stem states; the leaves, flowering leaves, soil and grass are brown mushroom block states. The door borrows the crimson door, so **every crimson door looks like Purpleheart**, wherever it is.
+- `mobs` pack: the Purpleheart Bush, the Sun Pitcher, the Moon Flower, the Paranoo Flower, Alluring Sugar Cane and Alluring Sugar. The plants are the dry states of the tube, fire, brain, bubble and horn corals and of the fire and brain coral fans, so **those corals out of water look like our plants**; a waterlogged one is still vanilla's.
+- `mobs` pack: the picture of the new moon is a full red moon of our own, in every world a client sees at new moon unless the Mobs jar keeps the other worlds off that phase.
+- `built-mobs.zip`: `built_flowered_turtle.json` and `built_sugar_fly.json`.
+- The `rift` pack, the `mobs` pack and the Mobs jar go live together, or the Rift's sky is empty or other worlds get a red moon.
 
 ### Changed
 
-- `mobs` pack: `assets/minecraft/blockstates/brown_mushroom_block.json` draws the new borrowed states. Every other existing model, texture and item is unchanged, and so is the pack icon.
+- `mobs` pack: `brown_mushroom_block.json` and `mushroom_stem.json` in `assets/minecraft/blockstates/` draw the new borrowed states. Every other existing model, texture and item is unchanged, and so is the pack icon.
 
 ## [0.55.0] - 2026-12-27
 

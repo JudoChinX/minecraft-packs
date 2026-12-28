@@ -74,6 +74,10 @@ Every custom mob look on the server this repository serves, as one resource pack
   and the paradox snow mat (below).
 - **The Pastel Estate**, from the same pipeline: the Pastel Skeleton and the Pastel Zombie, the Limeclover wood set, the
   Pastel Beacon, two pastel leaf litters, three pastel bushes and the Pastel Membrane.
+- **The Alluring Sanctuary**, from the same pipeline: the Flowered Turtle and the Sugar Fly, the Purpleheart wood set
+  (its door is drawn on the crimson door), alluring soil and grass, the plants and alluring sugar cane, alluring sugar,
+  and a red moon. The plants are the dry states of seven corals; a waterlogged one stays vanilla's. The new moon's
+  picture (`assets/minecraft/textures/environment/celestial/moon/new_moon.png`) is our own full red moon.
 - **Daxton's 49th to 51st batches** (0.53.0), from the same pipeline: the Adventurer, the Corrupted Skeleton, the Ender Jellopeeth, the
   Enderknight, the Monstrosity of Ender, the Paradox Golem, the Paradox Skeleton and the Paradox Zombie.
 - **Daxton's 52nd and 53rd batches** (0.54.0), from the same pipeline: the Paradox Golem redrawn in two pastel halves
