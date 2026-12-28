@@ -7,8 +7,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-The Pastel Estate's biome, the last part of it that 0.56.0 did not ship.
-
 The Alluring Sanctuary's biome, and a red moon over the Rift.
 
 The bigger Rift: five new biomes past the old border.
@@ -17,7 +15,6 @@ Ooze for the Rift's water, and the blocks and mobs of Mobs batches 55 and 56.
 
 ### Added
 
-- `rift` pack: the biome `paradox:pastel_estate` ("The Pastel Estate"): pastel green grass, a pale blue sky, pink fog and mint water, no rain or snow, no spawns and no features. The dimension never generates it; the Mobs plugin's pass writes it into stored chunks, and once it has, every later pack must keep it.
 - `rift` pack: the biome `paradox:alluring_sanctuary` ("The Alluring Sanctuary"): a pale lilac sky, pink-white fog, turquoise water, pink grass and purple vines, no rain or snow, no spawns and no features. The dimension never generates it; the Mobs plugin's pass writes it into stored chunks, and once it has, every later pack must keep it.
 - `rift` pack: the Rift's moon is always the new moon (the timeline `paradox:red_moon`), for a `mobs` resource pack to paint red.
 - `mobs` pack: two more mobs as BetterModel 3.5.0 display models, the Flowered Turtle and the Sugar Fly.
@@ -37,6 +34,16 @@ Ooze for the Rift's water, and the blocks and mobs of Mobs batches 55 and 56.
 - `mobs` pack: `assets/minecraft/lang/en_us.json` gains one name: every crimson door, wherever it is, is also **called** a "Purpleheart Door".
 - `built-mobs.zip`: `built_squog.json` and `built_box_elder_bug.json` are the version 2 specs, which spawn in the Alluring Sanctuary.
 - `rift`: five channels of the noise router that only the biome source reads are the pack's own. Terrain, and every chunk that exists, stays as it is.
+
+## [0.57.0] - 2026-12-28
+
+The Pastel Estate, a biome of the Paradox Rift. Only the `rift` pack changes.
+
+### Added
+
+- `rift` pack: the biome `paradox:pastel_estate` ("The Pastel Estate"): pastel green grass, a pale blue sky, pink fog and mint water, no rain or snow, no spawns and no features. The dimension never generates it; the Mobs plugin's pass writes it into stored chunks, and once it has, every later pack must keep it.
+
+minecraft-ref: 5c7a9e3ac1eb00cad3448c68c01bf5dc3e6e851e
 
 ## [0.56.4] - 2026-12-28
 
