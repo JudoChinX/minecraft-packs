@@ -7,6 +7,24 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.56.0] - 2026-12-28
+
+The Arch Pillager and his wand, three mobs of the Sunshine Plateau, the Pastel Estate's blocks and night mobs, and the Nebula redrawn.
+
+### Added
+
+- `mobs` pack: six more mobs as BetterModel 3.5.0 display models: the Arch Pillager, the Varner, the Dawn Corruptor, the Blorb, the Pastel Zombie and the Pastel Skeleton. The Arch Pillager wears the client's own illager face, by name through the items atlas, over an original stand-in texture (`bettermodel:item/arch_pillager_illager_face`).
+- `mobs` pack: 21 items, all original art: the Arch Pillager Wand (`mobs:arch_pillager_wand`), the Blorb Membrane (`mobs:blorb_membrane`), the Cooked Blorb Membrane (`mobs:cooked_blorb_membrane`), the Limeclover Door (`mobs:limeclover_door`), the Limeclover Fence (`mobs:limeclover_fence`), the Limeclover Fence Gate (`mobs:limeclover_fence_gate`), the Limeclover Leaves (`mobs:limeclover_leaves`), the Limeclover Log X (`mobs:limeclover_log_x`), the Limeclover Log Z (`mobs:limeclover_log_z`), the Limeclover Planks (`mobs:limeclover_planks`), the Limeclover Slab (`mobs:limeclover_slab`), the Limeclover Stairs (`mobs:limeclover_stairs`), the Limeclover Trapdoor (`mobs:limeclover_trapdoor`), the Limeclover Wood (`mobs:limeclover_wood`), the Pastel Beacon (`mobs:pastel_beacon`), the Pastel Green Bush (`mobs:pastel_green_bush`), the Pastel Green Leaf Litter (`mobs:pastel_green_leaf_litter`), the Pastel Membrane (`mobs:pastel_membrane`), the Pastel Purple Bush (`mobs:pastel_purple_bush`), the Pastel Red Bush (`mobs:pastel_red_bush`) and the Pastel Red Leaf Litter (`mobs:pastel_red_leaf_litter`).
+- `mobs` pack: vanilla blocks the pack now draws and names as limeclover, wherever they are placed: **the mangrove fence and fence gate, and the waxed weathered copper grate, door and trapdoor and the waxed weathered cut copper block, stairs and slab.** A standing mangrove propagule of age 1, 2 or 3 is a pastel bush; every other one is unchanged. Their block states are in `assets/minecraft/blockstates/` and the names in `assets/minecraft/lang/en_us.json`.
+
+### Changed
+
+- `mobs` pack: the Nebula and its thrown fist (`mobs:nebula_fist`) are redrawn: a horned helmet, ragged ice, turned shoulders and two banded fists, painted pixel by pixel.
+- `mobs` pack: `assets/minecraft/atlases/items.json` adds `minecraft:entity/illager/pillager` for the Arch Pillager. It only names the vanilla texture; no Mojang pixels ship.
+- `mobs` pack: `brown_mushroom_block.json` in `assets/minecraft/blockstates/` draws the borrowed states of the limeclover log and wood. Every other existing model, texture and item is unchanged, and so is the pack icon.
+
+minecraft-ref: bf15edb11356319190a4598fc85b2ec0701ef65f
+
 ## [0.55.0] - 2026-12-27
 
 Two overworld biomes, the Enchanted Forest and the Volcanic Ruins: their blocks and items, the Fairy, the Golden Allay and the Wisp.

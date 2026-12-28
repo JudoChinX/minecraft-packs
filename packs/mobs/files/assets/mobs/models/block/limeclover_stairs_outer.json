@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "mobs:block/limeclover_planks",
+    "side": "mobs:block/limeclover_planks",
+    "top": "mobs:block/limeclover_planks"
+  }
+}
