@@ -125,6 +125,13 @@ _ITEMS = (
     'pastel_purple_bush',
     'pastel_red_bush',
     'pastel_red_leaf_litter',
+    'scoava_jelly',
+    'scoavar_slice',
+    'scoaver_chestplate',
+    'scoaver_projectile',
+    'fairy_wand',
+    'fairy_wing',
+    'magmatic_dust',
 )
 _MODELS = (
     'blob',
@@ -228,6 +235,15 @@ _MODELS = (
     'paradox_zombie',
     'pastel_skeleton',
     'pastel_zombie',
+    'scoava',
+    'scoava_sentinel',
+    'scoavar',
+    'scoavar_sentinel',
+    'scoaver',
+    'scoaver_sentinel',
+    'fairy',
+    'golden_allay',
+    'wisp',
 )
 # Uploaded models are whatever files sit in built-mobs/ (uploads come and go through a web page), never a fixed list.
 _UPLOADS = tuple(sorted(path.stem for path in (REPO_ROOT / 'built-mobs').glob('upl_*.bbmodel')))

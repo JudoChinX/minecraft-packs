@@ -1,3 +1,19 @@
 {
-  "block.minecraft.orange_carpet": "Paradox Snow Mat"
+  "block.minecraft.orange_carpet": "Paradox Snow Mat",
+  "block.minecraft.waxed_exposed_copper": "Enchanted Oak Wood",
+  "block.minecraft.waxed_exposed_cut_copper": "Enchanted Oak Planks",
+  "block.minecraft.waxed_exposed_cut_copper_stairs": "Enchanted Oak Stairs",
+  "block.minecraft.waxed_exposed_cut_copper_slab": "Enchanted Oak Slab",
+  "block.minecraft.waxed_exposed_copper_door": "Enchanted Oak Door",
+  "block.minecraft.waxed_exposed_copper_trapdoor": "Enchanted Oak Trapdoor",
+  "block.minecraft.crimson_sign": "Enchanted Oak Sign",
+  "block.minecraft.crimson_wall_sign": "Enchanted Oak Sign",
+  "block.minecraft.crimson_hanging_sign": "Enchanted Oak Hanging Sign",
+  "block.minecraft.crimson_wall_hanging_sign": "Enchanted Oak Hanging Sign",
+  "block.minecraft.resin_brick_stairs": "Lava Stone Stairs",
+  "block.minecraft.resin_brick_slab": "Lava Stone Slab",
+  "block.minecraft.end_stone_brick_stairs": "Polished Lava Stone Stairs",
+  "block.minecraft.end_stone_brick_slab": "Polished Lava Stone Slab",
+  "block.minecraft.red_nether_brick_stairs": "Lava Stone Brick Stairs",
+  "block.minecraft.red_nether_brick_slab": "Lava Stone Brick Slab"
 }

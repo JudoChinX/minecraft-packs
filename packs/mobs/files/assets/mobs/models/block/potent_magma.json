@@ -1,0 +1,6 @@
+{
+  "parent": "mobs:block/glowing_cube_15",
+  "textures": {
+    "all": "mobs:block/potent_magma"
+  }
+}

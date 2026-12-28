@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "mobs:block/polished_lava_stone",
+    "side": "mobs:block/polished_lava_stone",
+    "top": "mobs:block/polished_lava_stone"
+  }
+}
