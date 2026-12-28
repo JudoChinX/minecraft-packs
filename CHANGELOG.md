@@ -11,6 +11,8 @@ The Pastel Estate's biome, the last part of it that 0.56.0 did not ship.
 
 The Alluring Sanctuary's biome, and a red moon over the Rift.
 
+Ooze for the Rift's water, and the blocks and mobs of Mobs batches 55 and 56.
+
 ### Added
 
 - `rift` pack: the biome `paradox:pastel_estate` ("The Pastel Estate"): pastel green grass, a pale blue sky, pink fog and mint water, no rain or snow, no spawns and no features. The dimension never generates it; the Mobs plugin's pass writes it into stored chunks, and once it has, every later pack must keep it.
@@ -25,6 +27,9 @@ The Alluring Sanctuary's biome, and a red moon over the Rift.
 
 ### Changed
 
+- `rift` pack: the water of the Rift's own two biomes is ooze, a reddish orange (`#e2542a`, and `#8a2f16` seen from inside it), instead of mauve and amber (minecraft/ideas#69). It changes everywhere in them at the next restart, old chunks too; no block is touched, and the old zip undoes it. The Snowlands, the caves and the other biomes keep their water.
+- `mobs` pack: Rift gravel is redrawn as Paradox Gravel. The block's id and state are the old ones, so **all the gravel in the Rift's ground, and every piece already placed or in a chest, changes its look**.
+- `mobs` pack: an iron trapdoor whose `open` and `powered` disagree is a paradox leaf, and a disarmed tripwire with power is glasher foliage; vanilla makes neither trapdoor state, and every other state is drawn as before (`iron_trapdoor.json` and `tripwire.json` in `assets/minecraft/blockstates/`).
 - `mobs` pack: `brown_mushroom_block.json` and `mushroom_stem.json` in `assets/minecraft/blockstates/` draw the new borrowed states. Every other existing model, texture and item is unchanged, and so is the pack icon.
 - `mobs` pack: `assets/minecraft/lang/en_us.json` gains one name: every crimson door, wherever it is, is also **called** a "Purpleheart Door".
 - `built-mobs.zip`: `built_squog.json` and `built_box_elder_bug.json` are the version 2 specs, which spawn in the Alluring Sanctuary.
