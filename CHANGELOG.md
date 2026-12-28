@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-The Pastel Estate: a biome of the Paradox Rift, its Limeclover wood, its bushes and its two mobs.
+The Pastel Estate's biome, the last part of it that 0.56.0 did not ship.
 
 The Alluring Sanctuary's biome, and a red moon over the Rift.
 
@@ -16,23 +16,36 @@ The Alluring Sanctuary's biome, and a red moon over the Rift.
 - `rift` pack: the biome `paradox:pastel_estate` ("The Pastel Estate"): pastel green grass, a pale blue sky, pink fog and mint water, no rain or snow, no spawns and no features. The dimension never generates it; the Mobs plugin's pass writes it into stored chunks, and once it has, every later pack must keep it.
 - `rift` pack: the biome `paradox:alluring_sanctuary` ("The Alluring Sanctuary"): a pale lilac sky, pink-white fog, turquoise water, pink grass and purple vines, no rain or snow, no spawns and no features. The dimension never generates it; the Mobs plugin's pass writes it into stored chunks, and once it has, every later pack must keep it.
 - `rift` pack: the Rift's moon is always the new moon (the timeline `paradox:red_moon`), for a `mobs` resource pack to paint red.
-- `mobs` pack: two more mobs as BetterModel 3.5.0 display models, the Pastel Skeleton and the Pastel Zombie.
-- `mobs` pack: the Limeclover wood set. Its log, in all three directions, and its wood are borrowed brown mushroom block states. Its planks, leaves, stairs, slab, door and trapdoor borrow waxed weathered copper (cut copper, the grate, the cut stairs and slab, the door and the trapdoor), and its fence and gate the mangrove ones, so those vanilla blocks look like Limeclover everywhere.
-- `mobs` pack: the Pastel Beacon, the green and red pastel leaf litter, and the green, red and purple pastel bushes. The bushes are standing mangrove propagules of ages 1, 2 and 3; a propagule of age 0 or 4, and every hanging one, still looks like vanilla's.
-- `mobs` pack: the Pastel Membrane, the two mobs' drop.
-- `built-mobs.zip`: `built_pastel_corrupted_skeleton.json` and `built_pastel_corrupted_zombie.json`.
 - `mobs` pack: two more mobs as BetterModel 3.5.0 display models, the Flowered Turtle and the Sugar Fly.
 - `mobs` pack: the Purpleheart wood set, Alluring Soil and Alluring Grass. The logs and planks are borrowed mushroom stem states; the leaves, flowering leaves, soil and grass are brown mushroom block states. The door borrows the crimson door, so **every crimson door looks like Purpleheart**, wherever it is.
 - `mobs` pack: the Purpleheart Bush, the Sun Pitcher, the Moon Flower, the Paranoo Flower, Alluring Sugar Cane and Alluring Sugar. The plants are the dry states of the tube, fire, brain, bubble and horn corals and of the fire and brain coral fans, so **those corals out of water look like our plants**; a waterlogged one is still vanilla's.
 - `mobs` pack: the picture of the new moon is a full red moon of our own, in every world a client sees at new moon unless the Mobs jar keeps the other worlds off that phase.
 - `built-mobs.zip`: `built_flowered_turtle.json` and `built_sugar_fly.json`.
-- The `rift` pack, the `mobs` pack, the Mobs jar and the six built files here (the two Pastel Corrupted mobs, the Flowered Turtle, the Sugar Fly, the Squog and the Box Elder Bug) go live together, never before the jar: only that jar knows their new fields and groups, and apart the Rift's sky is empty or other worlds get a red moon.
+- The `rift` pack, the `mobs` pack, the Mobs jar and the four built files here (the Flowered Turtle, the Sugar Fly, the Squog and the Box Elder Bug) go live together, never before the jar: only that jar knows their new fields and groups, and apart the Rift's sky is empty or other worlds get a red moon.
 
 ### Changed
 
 - `mobs` pack: `brown_mushroom_block.json` and `mushroom_stem.json` in `assets/minecraft/blockstates/` draw the new borrowed states. Every other existing model, texture and item is unchanged, and so is the pack icon.
-- `mobs` pack: `assets/minecraft/lang/en_us.json` gains nine names, so vanilla blocks are also **called** by ours, wherever they are: every crimson door is a "Purpleheart Door", and the waxed weathered copper blocks above and the mangrove fence and fence gate carry Limeclover names.
+- `mobs` pack: `assets/minecraft/lang/en_us.json` gains one name: every crimson door, wherever it is, is also **called** a "Purpleheart Door".
 - `built-mobs.zip`: `built_squog.json` and `built_box_elder_bug.json` are the version 2 specs, which spawn in the Alluring Sanctuary.
+
+## [0.56.0] - 2026-12-28
+
+The Arch Pillager and his wand, three mobs of the Sunshine Plateau, the Pastel Estate's blocks and night mobs, and the Nebula redrawn.
+
+### Added
+
+- `mobs` pack: six more mobs as BetterModel 3.5.0 display models: the Arch Pillager, the Varner, the Dawn Corruptor, the Blorb, the Pastel Zombie and the Pastel Skeleton. The Arch Pillager wears the client's own illager face, by name through the items atlas, over an original stand-in texture (`bettermodel:item/arch_pillager_illager_face`).
+- `mobs` pack: 21 items, all original art: the Arch Pillager Wand (`mobs:arch_pillager_wand`), the Blorb Membrane (`mobs:blorb_membrane`), the Cooked Blorb Membrane (`mobs:cooked_blorb_membrane`), the Limeclover Door (`mobs:limeclover_door`), the Limeclover Fence (`mobs:limeclover_fence`), the Limeclover Fence Gate (`mobs:limeclover_fence_gate`), the Limeclover Leaves (`mobs:limeclover_leaves`), the Limeclover Log X (`mobs:limeclover_log_x`), the Limeclover Log Z (`mobs:limeclover_log_z`), the Limeclover Planks (`mobs:limeclover_planks`), the Limeclover Slab (`mobs:limeclover_slab`), the Limeclover Stairs (`mobs:limeclover_stairs`), the Limeclover Trapdoor (`mobs:limeclover_trapdoor`), the Limeclover Wood (`mobs:limeclover_wood`), the Pastel Beacon (`mobs:pastel_beacon`), the Pastel Green Bush (`mobs:pastel_green_bush`), the Pastel Green Leaf Litter (`mobs:pastel_green_leaf_litter`), the Pastel Membrane (`mobs:pastel_membrane`), the Pastel Purple Bush (`mobs:pastel_purple_bush`), the Pastel Red Bush (`mobs:pastel_red_bush`) and the Pastel Red Leaf Litter (`mobs:pastel_red_leaf_litter`).
+- `mobs` pack: vanilla blocks the pack now draws and names as limeclover, wherever they are placed: **the mangrove fence and fence gate, and the waxed weathered copper grate, door and trapdoor and the waxed weathered cut copper block, stairs and slab.** A standing mangrove propagule of age 1, 2 or 3 is a pastel bush; every other one is unchanged. Their block states are in `assets/minecraft/blockstates/` and the names in `assets/minecraft/lang/en_us.json`.
+
+### Changed
+
+- `mobs` pack: the Nebula and its thrown fist (`mobs:nebula_fist`) are redrawn: a horned helmet, ragged ice, turned shoulders and two banded fists, painted pixel by pixel.
+- `mobs` pack: `assets/minecraft/atlases/items.json` adds `minecraft:entity/illager/pillager` for the Arch Pillager. It only names the vanilla texture; no Mojang pixels ship.
+- `mobs` pack: `brown_mushroom_block.json` in `assets/minecraft/blockstates/` draws the borrowed states of the limeclover log and wood. Every other existing model, texture and item is unchanged, and so is the pack icon.
+
+minecraft-ref: bf15edb11356319190a4598fc85b2ec0701ef65f
 
 ## [0.55.0] - 2026-12-27
 
