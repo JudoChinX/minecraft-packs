@@ -10,7 +10,7 @@ from vanilla blocks.
 | `paradox:the_rift_west` ("The Paradox Rift") | as the east | as the east | yellow-orange sky (`#e8a030`), pale amber fog (`#f0b868`), amber water (`#d08a2a`), crimson spores | the surface west of x 0, by the Mobs plugin's one-time repaint; never in the dimension's biome source |
 | `paradox:snowlands` ("The Snowlands") | paradox snow, by the Mobs plugin's pass | black willows, by the same pass; the biome itself lists no features | pale lavender sky (`#c6b8ec`), lavender fog (`#d9cdf2`), pale purple water (`#a48fd8`), snowflakes; no rain or snow | 58 patches of the surface, by the Mobs plugin's repaint; never in the dimension's biome source |
 | `paradox:pastel_estate` ("The Pastel Estate") | grass tinted pastel green (`#b9f2a0`), by the Mobs plugin's pass | limeclover trees, bushes and leaf litter, by the same pass; the biome itself lists no features | pale blue sky (`#cfe6ff`), pink fog (`#f6e4f2`), mint water (`#a8dcd8`); no rain or snow | 6 patches of the surface, by the Mobs plugin's pass; never in the dimension's biome source |
-| `paradox:alluring_sanctuary` ("The Alluring Sanctuary") | by the Mobs plugin's pass | purpleheart trees, a garden and pools, by the same pass; the biome itself lists no features | pale lilac sky (`#e3d3ff`), pink-white fog (`#ffe3ee`), turquoise water (`#4fe0d0`), purple vines (`#8a4a86`); no rain or snow | patches of the surface, by the Mobs plugin's pass; never in the dimension's biome source |
+| `paradox:alluring_sanctuary` ("The Alluring Sanctuary") | by the Mobs plugin's pass | purpleheart trees, a garden and pools, by the same pass; the biome itself lists no features | pale lilac sky (`#e3d3ff`), pink-white fog (`#ffe3ee`), turquoise water (`#4fe0d0`), pink grass tint (`#f78cc6`), purple vines (`#8a4a86`); no rain or snow | patches of the surface, by the Mobs plugin's pass; never in the dimension's biome source |
 | `paradox:primary_cave` | deepslate, with blobs of tuff and smooth basalt | none | dark teal fog (`#0f2a2e`), warped spores | `depth` 0.8 and more: everything from about y -37 down to the floor |
 
 - **The dimension type** reaches from **y -416 to 320** (`min_y` -416, `height` 736, `logical_height`
@@ -19,7 +19,8 @@ from vanilla blocks.
   Nether portal spawns no piglins.
 - **The moon is always new**, which the `mobs` resource pack paints as a full red moon. The dimension type asks for the
   timeline tag `paradox:in_rift`: vanilla's `in_overworld` with `paradox:red_moon` in place of `minecraft:moon`.
-  `timeline/red_moon.json` is vanilla's `moon.json` (26.3) with the phase fixed; its slime track is kept.
+  `timeline/red_moon.json` is vanilla's `moon.json` (26.3) with the phase fixed; its slime track is kept. The `rift`
+  pack, the `mobs` pack and the Mobs jar go live together, or the Rift's sky is empty or other worlds get a red moon.
 - **Terrain shape is vanilla's.** `noise_settings/rift.json` is the vanilla overworld's noise settings
   with only `noise.min_y` and `noise.height` widened to match the dimension type and `material_rule`
   changed to `paradox:rift`. A dimension must have its own noise settings to use its own surface rule

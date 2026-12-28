@@ -373,7 +373,7 @@ def test_the_sanctuary_is_stored_only() -> None:
     assert sanctuary['has_precipitation'] is False
     assert spawns == {'argument': {'spawn_costs': {}, 'spawns_by_category': {}}, 'modifier': 'overlay'}
     assert sanctuary['features'] == [[]] * 11
-    assert sanctuary['effects'] == {'foliage_color': '#8a4a86', 'water_color': '#4fe0d0'}
+    assert sanctuary['effects'] == {'foliage_color': '#8a4a86', 'grass_color': '#f78cc6', 'water_color': '#4fe0d0'}
     assert sanctuary['attributes']['minecraft:visual/sky_color'] == '#e3d3ff'
     assert sanctuary['attributes']['minecraft:visual/fog_color'] == '#ffe3ee'
 
@@ -382,6 +382,8 @@ def test_the_rift_moon_never_changes() -> None:
     """Test the Rift's moon timeline holds one phase, the new moon, whose picture the mobs pack paints red."""
     timeline = _read('timeline/red_moon.json')
 
+    assert (timeline['clock'], timeline['period_ticks']) == ('minecraft:overworld', 192000)
+    assert 'minecraft:gameplay/surface_slime_spawn_chance' in timeline['tracks']
     assert timeline['tracks']['minecraft:visual/moon_phase'] == {'keyframes': [{'ticks': 0, 'value': 'new_moon'}]}
 
 

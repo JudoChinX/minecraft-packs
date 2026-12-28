@@ -14,7 +14,7 @@ The Alluring Sanctuary's biome, and a red moon over the Rift.
 ### Added
 
 - `rift` pack: the biome `paradox:pastel_estate` ("The Pastel Estate"): pastel green grass, a pale blue sky, pink fog and mint water, no rain or snow, no spawns and no features. The dimension never generates it; the Mobs plugin's pass writes it into stored chunks, and once it has, every later pack must keep it.
-- `rift` pack: the biome `paradox:alluring_sanctuary` ("The Alluring Sanctuary"): a pale lilac sky, pink-white fog, turquoise water and purple vines, no rain or snow, no spawns and no features. The dimension never generates it; the Mobs plugin's pass writes it into stored chunks, and once it has, every later pack must keep it.
+- `rift` pack: the biome `paradox:alluring_sanctuary` ("The Alluring Sanctuary"): a pale lilac sky, pink-white fog, turquoise water, pink grass and purple vines, no rain or snow, no spawns and no features. The dimension never generates it; the Mobs plugin's pass writes it into stored chunks, and once it has, every later pack must keep it.
 - `rift` pack: the Rift's moon is always the new moon (the timeline `paradox:red_moon`), for a `mobs` resource pack to paint red.
 - `mobs` pack: two more mobs as BetterModel 3.5.0 display models, the Pastel Skeleton and the Pastel Zombie.
 - `mobs` pack: the Limeclover wood set. Its log, in all three directions, and its wood are borrowed brown mushroom block states. Its planks, leaves, stairs, slab, door and trapdoor borrow waxed weathered copper (cut copper, the grate, the cut stairs and slab, the door and the trapdoor), and its fence and gate the mangrove ones, so those vanilla blocks look like Limeclover everywhere.
