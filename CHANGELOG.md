@@ -21,7 +21,23 @@ The Sunshine Plateau: its biome and its two blocks.
 
 - `mobs` pack: `assets/minecraft/blockstates/brown_mushroom_block.json`. Every other existing model, texture and item is unchanged, and so is the pack icon.
 
-minecraft-ref: da24ac6d0aeec6143ee9c4ded6bfcd6cd4c75df9
+minecraft-ref: 2d2045055380e2f14f19b18b479531dd80157542
+
+## [0.59.2] - 2026-12-28
+
+minecraft-ref: 83d2e12c4e30c95f951e4832eaf72b19c55204b5
+
+### Changed
+
+- New Dark Dip Blub skin, painted by Daxton.
+
+## [0.59.1] - 2026-12-28
+
+minecraft-ref: d5918d76e8f02ded75200cab9ecf9da46e403adf
+
+### Changed
+
+- New Blub skin, painted by Daxton.
 
 ## [0.59.0] - 2026-12-28
 
