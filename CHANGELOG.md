@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.59.2] - 2026-12-28
+
+minecraft-ref: 83d2e12c4e30c95f951e4832eaf72b19c55204b5
+
+### Changed
+
+- New Dark Dip Blub skin, painted by Daxton.
+
 ## [0.59.1] - 2026-12-28
 
 minecraft-ref: d5918d76e8f02ded75200cab9ecf9da46e403adf
