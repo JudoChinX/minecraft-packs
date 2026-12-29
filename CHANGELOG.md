@@ -21,7 +21,7 @@ The Sunshine Plateau: its biome and its two blocks.
 
 - `mobs` pack: `assets/minecraft/blockstates/brown_mushroom_block.json`. Every other existing model, texture and item is unchanged, and so is the pack icon.
 
-minecraft-ref: 2d2045055380e2f14f19b18b479531dd80157542
+minecraft-ref: 99fc5cdfbd5eddfcead156e46a0236c5e03ac354
 
 ## [0.59.2] - 2026-12-28
 
