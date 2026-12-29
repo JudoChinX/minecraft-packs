@@ -39,14 +39,6 @@
           },
           {
             "north": "true",
-            "south": "true",
-            "west": "true",
-            "down": "true",
-            "east": "false",
-            "up": "false"
-          },
-          {
-            "north": "true",
             "west": "true",
             "up": "true",
             "east": "false",
@@ -134,14 +126,6 @@
           },
           {
             "east": "true",
-            "west": "true",
-            "up": "true",
-            "down": "true",
-            "north": "false",
-            "south": "false"
-          },
-          {
-            "east": "true",
             "down": "false",
             "up": "true",
             "west": "false",
@@ -187,14 +171,6 @@
             "up": "true",
             "down": "false",
             "east": "true"
-          },
-          {
-            "south": "true",
-            "north": "true",
-            "west": "true",
-            "down": "true",
-            "east": "false",
-            "up": "false"
           },
           {
             "south": "true",
@@ -278,14 +254,6 @@
           {
             "west": "true",
             "north": "true",
-            "south": "true",
-            "down": "true",
-            "east": "false",
-            "up": "false"
-          },
-          {
-            "west": "true",
-            "north": "true",
             "up": "true",
             "east": "false",
             "south": "false"
@@ -304,14 +272,6 @@
             "up": "true",
             "down": "true",
             "east": "false",
-            "south": "false"
-          },
-          {
-            "west": "true",
-            "east": "true",
-            "up": "true",
-            "down": "true",
-            "north": "false",
             "south": "false"
           },
           {
@@ -441,14 +401,6 @@
           {
             "up": "true",
             "east": "true",
-            "west": "true",
-            "down": "true",
-            "north": "false",
-            "south": "false"
-          },
-          {
-            "up": "true",
-            "east": "true",
             "down": "false",
             "west": "false",
             "north": "false"
@@ -557,25 +509,9 @@
           {
             "down": "true",
             "north": "true",
-            "south": "true",
-            "west": "true",
-            "east": "false",
-            "up": "false"
-          },
-          {
-            "down": "true",
-            "north": "true",
             "west": "true",
             "up": "true",
             "east": "false",
-            "south": "false"
-          },
-          {
-            "down": "true",
-            "east": "true",
-            "west": "true",
-            "up": "true",
-            "north": "false",
             "south": "false"
           },
           {
@@ -602,14 +538,6 @@
             "up": "true",
             "down": "false",
             "west": "false"
-          },
-          {
-            "north": "false",
-            "east": "true",
-            "west": "true",
-            "up": "true",
-            "down": "true",
-            "south": "false"
           },
           {
             "north": "false",
@@ -684,14 +612,6 @@
       },
       "when": {
         "OR": [
-          {
-            "east": "false",
-            "north": "true",
-            "south": "true",
-            "west": "true",
-            "down": "true",
-            "up": "false"
-          },
           {
             "east": "false",
             "north": "true",
@@ -836,14 +756,6 @@
           {
             "south": "false",
             "east": "true",
-            "west": "true",
-            "up": "true",
-            "down": "true",
-            "north": "false"
-          },
-          {
-            "south": "false",
-            "east": "true",
             "down": "false",
             "up": "true",
             "west": "false"
@@ -932,24 +844,6 @@
             "up": "true",
             "down": "false",
             "south": "false"
-          }
-        ]
-      }
-    },
-    {
-      "apply": {
-        "model": "minecraft:block/mushroom_block_inside",
-        "x": 270
-      },
-      "when": {
-        "OR": [
-          {
-            "up": "false",
-            "north": "true",
-            "south": "true",
-            "west": "true",
-            "down": "true",
-            "east": "false"
           }
         ]
       }
@@ -1727,6 +1621,32 @@
         "north": "true",
         "south": "true",
         "up": "true",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "mobs:block/sunshine_foliage"
+      },
+      "when": {
+        "down": "true",
+        "east": "true",
+        "north": "false",
+        "south": "false",
+        "up": "true",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "mobs:block/sunshine_slate"
+      },
+      "when": {
+        "down": "true",
+        "east": "false",
+        "north": "true",
+        "south": "true",
+        "up": "false",
         "west": "true"
       }
     }

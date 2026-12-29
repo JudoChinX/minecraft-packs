@@ -7,9 +7,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.60.0] - 2026-12-29
+
+The Sunshine Plateau: its biome and its two blocks.
+
 ### Added
 
 - `rift` pack: the biome `paradox:sunshine_plateau` ("The Sunshine Plateau"): yellow grass and leaves, a pale yellow sky, cream fog and light blue water, no rain or snow, no spawns and no features. The dimension never generates it; the Mobs plugin's pass writes it into stored chunks, and once it has, every later pack must keep it.
+- `mobs` pack: the Sunshine Foliage and the Sunshine Slate (`mobs:sunshine_foliage`, `mobs:sunshine_slate`), borrowed brown mushroom block states, and their items.
+- The `rift` pack, the `mobs` pack and the Mobs jar go live together, before the pass paints anything.
+
+### Changed
+
+- `mobs` pack: `assets/minecraft/blockstates/brown_mushroom_block.json`. Every other existing model, texture and item is unchanged, and so is the pack icon.
+
+minecraft-ref: da24ac6d0aeec6143ee9c4ded6bfcd6cd4c75df9
 
 ## [0.59.0] - 2026-12-28
 

@@ -82,6 +82,8 @@ Every custom mob look on the server this repository serves, as one resource pack
   (its door is drawn on the crimson door), alluring soil and grass, the plants and alluring sugar cane, alluring sugar,
   and a red moon. The plants are the dry states of seven corals; a waterlogged one stays vanilla's. The new moon's
   picture (`assets/minecraft/textures/environment/celestial/moon/new_moon.png`) is our own full red moon.
+- **The Sunshine Plateau** (0.60.0), from the same pipeline: the Sunshine Foliage and the Sunshine Slate, borrowed brown
+  mushroom block states.
 - **Daxton's 49th to 51st batches** (0.53.0), from the same pipeline: the Adventurer, the Corrupted Skeleton, the Ender Jellopeeth, the
   Enderknight, the Monstrosity of Ender, the Paradox Golem, the Paradox Skeleton and the Paradox Zombie.
 - **Daxton's 52nd and 53rd batches** (0.54.0), from the same pipeline: the Paradox Golem redrawn in two pastel halves
