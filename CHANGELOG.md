@@ -31,7 +31,27 @@ The Sunshine Plateau: its biome and its two blocks.
 
 - `mobs` pack: `assets/minecraft/blockstates/brown_mushroom_block.json`. Every other existing model, texture and item is unchanged, and so is the pack icon.
 
-minecraft-ref: da24ac6d0aeec6143ee9c4ded6bfcd6cd4c75df9
+### Fixed
+
+- In the Mobs jar this release goes with: a tame Croaky that fetches is no longer held up by its own owner standing in its way, and one that is in the air for a moment looks again after two seconds, not half a minute. No pack file changes for it.
+
+minecraft-ref: 2b312c194f03376293c9b3e9d972bda30ced2ee7
+
+## [0.59.2] - 2026-12-28
+
+minecraft-ref: 83d2e12c4e30c95f951e4832eaf72b19c55204b5
+
+### Changed
+
+- New Dark Dip Blub skin, painted by Daxton.
+
+## [0.59.1] - 2026-12-28
+
+minecraft-ref: d5918d76e8f02ded75200cab9ecf9da46e403adf
+
+### Changed
+
+- New Blub skin, painted by Daxton.
 
 ## [0.59.0] - 2026-12-28
 
