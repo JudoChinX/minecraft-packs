@@ -25,7 +25,7 @@ The Sunshine Plateau: its biome and its two blocks.
 
 - In the Mobs jar this release goes with: a tame Croaky that fetches is no longer held up by its own owner standing in its way, and one that is in the air for a moment looks again after two seconds, not half a minute. No pack file changes for it.
 
-minecraft-ref: 807de5b2a6b2fff813478f4a0684e7d97dbd8612
+minecraft-ref: 2b312c194f03376293c9b3e9d972bda30ced2ee7
 
 ## [0.59.2] - 2026-12-28
 
