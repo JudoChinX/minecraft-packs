@@ -483,6 +483,28 @@
         "up": "true",
         "west": "true"
       }
+    },
+    "sunshine_foliage": {
+      "base": "brown_mushroom_block",
+      "faces": {
+        "down": "true",
+        "east": "true",
+        "north": "false",
+        "south": "false",
+        "up": "true",
+        "west": "true"
+      }
+    },
+    "sunshine_slate": {
+      "base": "brown_mushroom_block",
+      "faces": {
+        "down": "true",
+        "east": "false",
+        "north": "true",
+        "south": "true",
+        "up": "false",
+        "west": "true"
+      }
     }
   },
   "pieces": {

@@ -12,11 +12,26 @@ The bigger Rift: five new biomes past the old border.
 ### Added
 
 - `rift`: the land past the old border, blocks -1008 to 1007, has five biomes of its own, the Magma Desert (`paradox:magma_desert`), the Duality Jungle (`paradox:duality_jungle`), the Paradox Wastes (`paradox:paradox_wastes`) and two oceans, Aquaria (`paradox:aquaria`) and the Glacier Ocean (`paradox:glacier_ocean`), chosen by place, with a strip of plain Rift along the old border and a square kept free for a castle. Paradox leaves and glasher foliage grow in the Wastes, and a few leaves in the new land's plain Rift. The desert is rift sand with patches of paradox magma, the jungle duality soil with duality oaks in three sizes; sea grass grows on beds of clay in Aquaria, and tall, thin and sharp spikes of paradox ice stand in the Glacier Ocean. They need the Mobs plugin and `mobs` pack that know these blocks. The west's yellow-orange sky now generates there by itself.
-- `rift` pack: the biome `paradox:sunshine_plateau` ("The Sunshine Plateau"): yellow grass and leaves, a pale yellow sky, cream fog and light blue water, no rain or snow, no spawns and no features. The dimension never generates it; the Mobs plugin's pass writes it into stored chunks, and once it has, every later pack must keep it.
 
 ### Changed
 
 - `rift`: five channels of the noise router that only the biome source reads are the pack's own. Terrain, and every chunk that exists, stays as it is.
+
+## [0.60.0] - 2026-12-29
+
+The Sunshine Plateau: its biome and its two blocks.
+
+### Added
+
+- `rift` pack: the biome `paradox:sunshine_plateau` ("The Sunshine Plateau"): yellow grass and leaves, a pale yellow sky, cream fog and light blue water, no rain or snow, no spawns and no features. The dimension never generates it; the Mobs plugin's pass writes it into stored chunks, and once it has, every later pack must keep it.
+- `mobs` pack: the Sunshine Foliage and the Sunshine Slate (`mobs:sunshine_foliage`, `mobs:sunshine_slate`), borrowed brown mushroom block states, and their items.
+- The `rift` pack, the `mobs` pack and the Mobs jar go live together, before the pass paints anything.
+
+### Changed
+
+- `mobs` pack: `assets/minecraft/blockstates/brown_mushroom_block.json`. Every other existing model, texture and item is unchanged, and so is the pack icon.
+
+minecraft-ref: da24ac6d0aeec6143ee9c4ded6bfcd6cd4c75df9
 
 ## [0.59.0] - 2026-12-28
 
