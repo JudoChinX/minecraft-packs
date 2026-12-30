@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.62.1] - 2026-12-30
+
+minecraft-ref: a8d95916f36992532043785944866169e74e340d
+
+### Changed
+
+- New Harmonizer skin, painted by Daxton.
+
 ## [0.62.0] - 2026-12-30
 
 The Sting Eel, which lives in Aquaria.
