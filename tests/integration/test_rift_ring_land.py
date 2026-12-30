@@ -376,24 +376,28 @@ def _nbt(data: bytes) -> Any:
         end = at + 2 + int.from_bytes(data[at : at + 2])
         return data[at + 2 : end].decode(), end
 
-    def value(kind: int, at: int) -> tuple[Any, int]:
-        if kind == 3:
-            return int.from_bytes(data[at : at + 4], signed=True), at + 4
-        if kind == 8:
-            return text(at)
-        if kind == 9:
-            items, inner, count, at = [], data[at], int.from_bytes(data[at + 1 : at + 5]), at + 5
-            for _ in range(count):
-                item, at = value(inner, at)
-                items.append(item)
-            return items, at
-        assert kind == 10
+    def number(at: int) -> tuple[int, int]:
+        return int.from_bytes(data[at : at + 4], signed=True), at + 4
+
+    def items(at: int) -> tuple[list[Any], int]:
+        found, inner, count, at = [], data[at], int.from_bytes(data[at + 1 : at + 5]), at + 5
+        for _ in range(count):
+            item, at = value(inner, at)
+            found.append(item)
+        return found, at
+
+    def compound(at: int) -> tuple[dict[str, Any], int]:
         found: dict[str, Any] = {}
         while data[at]:
             inner = data[at]
             name, at = text(at + 1)
             found[name], at = value(inner, at)
         return found, at + 1
+
+    def value(kind: int, at: int) -> tuple[Any, int]:
+        readers: dict[int, Any] = {3: number, 8: text, 9: items, 10: compound}
+        result: tuple[Any, int] = readers[kind](at)
+        return result
 
     return value(10, 3)[0]
 

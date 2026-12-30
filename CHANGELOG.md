@@ -7,9 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [0.61.0] - 2026-12-30
+## [0.61.1] - 2026-12-30
 
-The bigger Rift: five new biomes past the old border. It goes live together with the Mobs jar of the ref below, and with the finished land that the server's Rift is given: an older `rift` pack never goes back in while a chunk of that land is stored.
+The bigger Rift: five new biomes past the old border. It goes live together with the Mobs jar of the ref below, and with the finished land that the server's Rift is given: an older `rift` pack never goes back in while a chunk of that land is stored. The tag v0.61.0 has no release: its lint check failed.
 
 ### Added
 
