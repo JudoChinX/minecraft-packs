@@ -7,7 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-The bigger Rift: five new biomes past the old border.
+## [0.61.0] - 2026-12-30
+
+The bigger Rift: five new biomes past the old border. It goes live together with the Mobs jar of the ref below, and with the finished land that the server's Rift is given: an older `rift` pack never goes back in while a chunk of that land is stored.
 
 ### Added
 
@@ -16,6 +18,9 @@ The bigger Rift: five new biomes past the old border.
 ### Changed
 
 - `rift`: five channels of the noise router that only the biome source reads are the pack's own. Terrain, and every chunk that exists, stays as it is.
+- The `mobs` pack is unchanged from 0.60.0.
+
+minecraft-ref: 0b478ba1a796c29019a65b2bb34b3d7beb790053
 
 ## [0.60.0] - 2026-12-29
 
