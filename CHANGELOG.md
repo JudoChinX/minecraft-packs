@@ -11,6 +11,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - `rift` pack: the biome `paradox:shores_of_oblivion`, the Shores of Oblivion. The dimension never generates it; the Mobs plugin's `mobs rift shores apply` stores it over the old land's ooze and lays rift sand beside it. The ooze itself looks as before.
 
+## [0.62.2] - 2026-12-30
+
+minecraft-ref: 7000a26584ec79ed364d1a2cb65d17a6209dc4e3
+
+### Changed
+
+- New Sifter skin, painted by Daxton.
+
+## [0.62.1] - 2026-12-30
+
+minecraft-ref: a8d95916f36992532043785944866169e74e340d
+
+### Changed
+
+- New Harmonizer skin, painted by Daxton.
+
 ## [0.62.0] - 2026-12-30
 
 The Sting Eel, which lives in Aquaria.
