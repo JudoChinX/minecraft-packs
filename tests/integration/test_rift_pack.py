@@ -92,6 +92,7 @@ def test_rift_biomes_have_no_carvers() -> None:
         'pastel_estate',
         'sunshine_plateau',
         'alluring_sanctuary',
+        'shores_of_oblivion',
         'primary_cave',
         *_RING,
         *_OCEANS,
@@ -428,6 +429,32 @@ def test_the_sanctuary_is_stored_only() -> None:
     assert sanctuary['effects'] == {'foliage_color': '#8a4a86', 'grass_color': '#f78cc6', 'water_color': '#4fe0d0'}
     assert sanctuary['attributes']['minecraft:visual/sky_color'] == '#e3d3ff'
     assert sanctuary['attributes']['minecraft:visual/fog_color'] == '#ffe3ee'
+
+
+def test_the_shores_of_oblivion_are_stored_only() -> None:
+    """Test the Shores of Oblivion are never generated, only stored by the Mobs pass, and add no rain, spawn or feature."""
+    shores = _read('worldgen/biome/shores_of_oblivion.json')
+    spawns = shores['attributes']['minecraft:gameplay/natural_mob_spawns']
+
+    assert 'paradox:shores_of_oblivion' not in _strings(_read('dimension/rift.json'))
+    assert shores['has_precipitation'] is False
+    assert spawns == {'argument': {'spawn_costs': {}, 'spawns_by_category': {}}, 'modifier': 'overlay'}
+    assert shores['features'] == [[]] * 11
+
+
+def test_the_shores_keep_the_ooze_of_the_rift() -> None:
+    """Test the ooze, its fog, the spores and the plants' tints are the plain Rift's; the sky and fog are between its two halves."""
+    shores = _read('worldgen/biome/shores_of_oblivion.json')
+    halves = [_read(f'worldgen/biome/{biome}.json') for biome in ('the_rift', 'the_rift_west')]
+
+    assert shores['effects'] == halves[0]['effects']
+    for key in ('minecraft:visual/water_fog_color', 'minecraft:visual/ambient_particles'):
+        assert shores['attributes'][key] == halves[0]['attributes'][key], key
+    for key in ('minecraft:visual/sky_color', 'minecraft:visual/fog_color'):
+        ours, east, west = (
+            [int(biome['attributes'][key][i : i + 2], 16) for i in (1, 3, 5)] for biome in (shores, *halves)
+        )
+        assert all(abs(2 * o - e - w) <= 1 for o, e, w in zip(ours, east, west, strict=True)), key
 
 
 def test_the_rift_moon_never_changes() -> None:
