@@ -93,6 +93,7 @@ def test_rift_biomes_have_no_carvers() -> None:
         'sunshine_plateau',
         'alluring_sanctuary',
         'shores_of_oblivion',
+        'duality_plains',
         'primary_cave',
         *_RING,
         *_OCEANS,
@@ -455,6 +456,30 @@ def test_the_shores_keep_the_ooze_of_the_rift() -> None:
             [int(biome['attributes'][key][i : i + 2], 16) for i in (1, 3, 5)] for biome in (shores, *halves)
         )
         assert all(abs(2 * o - e - w) <= 1 for o, e, w in zip(ours, east, west, strict=True)), key
+
+
+def test_the_duality_plains_are_stored_only() -> None:
+    """Test the Duality Plains are never generated, only stored by the Mobs pass, and add no rain, spawn or feature."""
+    plains = _read('worldgen/biome/duality_plains.json')
+    spawns = plains['attributes']['minecraft:gameplay/natural_mob_spawns']
+
+    assert 'paradox:duality_plains' not in _strings(_read('dimension/rift.json'))
+    assert plains['has_precipitation'] is False
+    assert spawns == {'argument': {'spawn_costs': {}, 'spawns_by_category': {}}, 'modifier': 'overlay'}
+    assert plains['features'] == [[]] * 11
+
+
+def test_the_duality_plains_colours() -> None:
+    """Test a soft violet sky and fog and purple leaves, over the plain Rift's ooze, red grass and spores."""
+    plains = _read('worldgen/biome/duality_plains.json')
+    east = _read('worldgen/biome/the_rift.json')
+
+    assert plains['effects'] == {**east['effects'], 'foliage_color': '#9a4fd0'}
+    assert plains['effects']['water_color'] == east['effects']['water_color']
+    for key in ('minecraft:visual/water_fog_color', 'minecraft:visual/ambient_particles'):
+        assert plains['attributes'][key] == east['attributes'][key], key
+    assert plains['attributes']['minecraft:visual/sky_color'] == '#9c86d6'
+    assert plains['attributes']['minecraft:visual/fog_color'] == '#c5b3e8'
 
 
 def test_the_rift_moon_never_changes() -> None:
