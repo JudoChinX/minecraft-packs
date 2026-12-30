@@ -16,10 +16,10 @@
 # Golem, the Paradox Skeleton, the Paradox Zombie, the Scoava, the Scoava Sentinel, the Scoavar, the Scoavar Sentinel,
 # the Scoaver, the Scoaver Sentinel, the Fairy, the Golden Allay, the Wisp, the Arch Pillager, the Blorb, the Dawn
 # Corruptor, the Pastel Skeleton, the Pastel Zombie, the Varner, the Flowered Turtle, the Sugar Fly, the Croaky, the
-# Duality Monkey, the Dust Devil, the Ice Mite and the Prieft Fish; nineteen item models (assets/mobs/): Jello, the
-# Harmonizer Tentacle, the Cooked Harmonizer Tentacle, the Tropical Slime, the Orb of Dominance, the Ancient Callings,
-# the Cutlass, the Peg Leg, the Crocofang Tooth, the Throwing Knife, the Coconut, the Redstone Golem Head and its
-# glowing-eyes twin, the Wicked Geomancer's Necklace, the Banana, the Illager Crown (also worn, through
+# Duality Monkey, the Dust Devil, the Ice Mite, the Prieft Fish and the Sting Eel; nineteen item models (assets/mobs/):
+# Jello, the Harmonizer Tentacle, the Cooked Harmonizer Tentacle, the Tropical Slime, the Orb of Dominance, the Ancient
+# Callings, the Cutlass, the Peg Leg, the Crocofang Tooth, the Throwing Knife, the Coconut, the Redstone Golem Head and
+# its glowing-eyes twin, the Wicked Geomancer's Necklace, the Banana, the Illager Crown (also worn, through
 # assets/mobs/equipment/), the Junk Axe, the Sand Dust, and the Moldy Oak Planks (a block model,
 # assets/mobs/models/block/); the items atlas (assets/minecraft/atlases/items.json), which gives the illagers' and the
 # pirates' heads the client's own pillager texture and the Hopping Pig the client's own pig texture by name, so the pack

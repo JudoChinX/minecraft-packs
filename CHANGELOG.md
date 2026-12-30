@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.62.0] - 2026-12-30
+
+The Sting Eel, which lives in Aquaria.
+
+### Added
+
+- `mobs` pack: the Sting Eel as a BetterModel 3.5.0 display model in ten pieces, purple and gold, and one item, the Glowing Eel Skin (`mobs:glowing_eel_skin`). Every other existing model, texture and item is unchanged, and so is the pack icon.
+
+### Changed
+
+- The `rift` pack is unchanged from 0.61.1.
+
+minecraft-ref: 19b019566440b242a7df14087d09dff97e540005
+
 ## [0.61.1] - 2026-12-30
 
 The bigger Rift: five new biomes past the old border. It goes live together with the Mobs jar of the ref below, and with the finished land that the server's Rift is given: an older `rift` pack never goes back in while a chunk of that land is stored. The tag v0.61.0 has no release: its lint check failed.
