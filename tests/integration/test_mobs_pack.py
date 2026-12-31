@@ -150,6 +150,10 @@ _ITEMS = (
     'paradox_sea_weed',
     'raw_prieft_fish',
     'glowing_eel_skin',
+    'enchanted_crystal',
+    'gravity_pearl',
+    'raw_bronze',
+    'smilter_claw',
 )
 _MODELS = (
     'blob',
@@ -274,6 +278,8 @@ _MODELS = (
     'ice_mite',
     'prieft_fish',
     'sting_eel',
+    'endersling',
+    'smilter',
 )
 # Uploaded models are whatever files sit in built-mobs/ (uploads come and go through a web page), never a fixed list.
 _UPLOADS = tuple(sorted(path.stem for path in (REPO_ROOT / 'built-mobs').glob('upl_*.bbmodel')))

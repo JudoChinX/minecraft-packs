@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "mobs:block/bronze_bricks",
+    "side": "mobs:block/bronze_bricks",
+    "top": "mobs:block/bronze_bricks"
+  }
+}

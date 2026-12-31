@@ -28,5 +28,9 @@
   "hearts": 15,
   "speed": "slow"
  },
- "version": 2
+ "version": 2,
+ "voice": {
+  "mob": "turtle",
+  "pitch": "normal"
+ }
 }

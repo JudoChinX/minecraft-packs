@@ -73,6 +73,7 @@ Every custom mob look on the server this repository serves, as one resource pack
   hides, the Paradox Snow Block and the six Black Willow blocks (borrowed brown mushroom block states), their sounds,
   and the paradox snow mat (below).
 - **Daxton's 61st batch**, from the same pipeline: the Sting Eel.
+- **Daxton's 62nd batch**, from the same pipeline: the Endersling and the Smilter.
 - **Daxton's 55th and 56th batches and the Alluring Sanctuary**, from the same pipeline: the Croaky, the Duality
   Monkey, the Dust Devil, the Flowered Turtle, the Ice Mite, the Prieft Fish and the Sugar Fly.
 - **Daxton's batches 54, 57 and 58**, from the same pipeline: the Arch Pillager and his wand, the Varner, the Dawn

@@ -7,6 +7,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.64.0] - 2026-12-31
+
+The Duality Plains: a new painted biome of the Rift, bronze, the Endersling and the Smilter.
+
+### Added
+
+- `mobs` pack: the Endersling and the Smilter as BetterModel 3.5.0 display models, and four items: the gravity pearl, the smilter claw, the enchanted crystal and raw bronze.
+- `mobs` pack: duality foliage, bronze ore, the raw bronze block, the bronze block, bronze bricks and chiseled bronze, on six mushroom stem states.
+- `rift` pack: the biome `paradox:duality_plains`, the Duality Plains, with a soft violet sky and fog and purple leaves. The dimension never generates it; the Mobs plugin's `mobs rift duality apply` stores it in the surface's chunks. An older `rift` pack never goes back in while a chunk of it is stored: undo the paint first.
+
+### Changed
+
+- Smooth red sandstone stairs and slabs look like bronze bricks, in every world: they are the bronze stairs and slab now.
+
+minecraft-ref: 5cd20c68362d1745c8217c3825e52209bee52d5a
+
 ## [0.63.0] - 2026-12-30
 
 The Shores of Oblivion. It goes live together with the Mobs jar of the ref below.

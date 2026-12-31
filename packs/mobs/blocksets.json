@@ -1,5 +1,71 @@
 {
   "states": {
+    "bronze_ore": {
+      "base": "mushroom_stem",
+      "faces": {
+        "down": "true",
+        "east": "false",
+        "north": "false",
+        "south": "false",
+        "up": "false",
+        "west": "false"
+      }
+    },
+    "raw_bronze_block": {
+      "base": "mushroom_stem",
+      "faces": {
+        "down": "true",
+        "east": "true",
+        "north": "false",
+        "south": "false",
+        "up": "false",
+        "west": "false"
+      }
+    },
+    "bronze_block": {
+      "base": "mushroom_stem",
+      "faces": {
+        "down": "true",
+        "east": "false",
+        "north": "false",
+        "south": "false",
+        "up": "false",
+        "west": "true"
+      }
+    },
+    "bronze_bricks": {
+      "base": "mushroom_stem",
+      "faces": {
+        "down": "true",
+        "east": "false",
+        "north": "false",
+        "south": "true",
+        "up": "false",
+        "west": "true"
+      }
+    },
+    "chiseled_bronze": {
+      "base": "mushroom_stem",
+      "faces": {
+        "down": "true",
+        "east": "false",
+        "north": "true",
+        "south": "false",
+        "up": "false",
+        "west": "true"
+      }
+    },
+    "duality_foliage": {
+      "base": "mushroom_stem",
+      "faces": {
+        "down": "true",
+        "east": "false",
+        "north": "true",
+        "south": "false",
+        "up": "false",
+        "west": "false"
+      }
+    },
     "duality_oak_log_x": {
       "base": "mushroom_stem",
       "faces": {
@@ -508,6 +574,8 @@
     }
   },
   "pieces": {
+    "bronze_brick_stairs": "smooth_red_sandstone_stairs",
+    "bronze_brick_slab": "smooth_red_sandstone_slab",
     "enchanted_oak_wood": "waxed_exposed_copper",
     "enchanted_oak_planks": "waxed_exposed_cut_copper",
     "enchanted_oak_stairs": "waxed_exposed_cut_copper_stairs",
@@ -537,6 +605,8 @@
     "crimson_wall_hanging_sign": "enchanted_oak_hanging_sign"
   },
   "lang": {
+    "block.minecraft.smooth_red_sandstone_stairs": "Bronze Brick Stairs",
+    "block.minecraft.smooth_red_sandstone_slab": "Bronze Brick Slab",
     "block.minecraft.waxed_exposed_copper": "Enchanted Oak Wood",
     "block.minecraft.waxed_exposed_cut_copper": "Enchanted Oak Planks",
     "block.minecraft.waxed_exposed_cut_copper_stairs": "Enchanted Oak Stairs",
