@@ -7,9 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.63.0] - 2026-12-30
+
+The Shores of Oblivion. It goes live together with the Mobs jar of the ref below.
+
 ### Added
 
 - `rift` pack: the biome `paradox:shores_of_oblivion`, the Shores of Oblivion. The dimension never generates it; the Mobs plugin's `mobs rift shores apply` stores it over the old land's ooze and lays rift sand beside it. The ooze itself looks as before.
+
+### Changed
+
+- The `mobs` pack is unchanged from 0.62.2.
+
+minecraft-ref: 88f319342851d2c7041094bafbe2f8eb464d92d1
 
 ## [0.62.2] - 2026-12-30
 
