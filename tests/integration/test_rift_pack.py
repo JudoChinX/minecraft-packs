@@ -94,6 +94,7 @@ def test_rift_biomes_have_no_carvers() -> None:
         'alluring_sanctuary',
         'shores_of_oblivion',
         'duality_plains',
+        'riftlands',
         'primary_cave',
         *_RING,
         *_OCEANS,
@@ -480,6 +481,30 @@ def test_the_duality_plains_colours() -> None:
         assert plains['attributes'][key] == east['attributes'][key], key
     assert plains['attributes']['minecraft:visual/sky_color'] == '#9c86d6'
     assert plains['attributes']['minecraft:visual/fog_color'] == '#c5b3e8'
+
+
+def test_the_riftlands_are_stored_only() -> None:
+    """Test the Riftlands are never generated, only stored by the Mobs pass, and add no rain, spawn or feature."""
+    lands = _read('worldgen/biome/riftlands.json')
+    spawns = lands['attributes']['minecraft:gameplay/natural_mob_spawns']
+
+    assert 'paradox:riftlands' not in _strings(_read('dimension/rift.json'))
+    assert lands['has_precipitation'] is False
+    assert spawns == {'argument': {'spawn_costs': {}, 'spawns_by_category': {}}, 'modifier': 'overlay'}
+    assert lands['features'] == [[]] * 11
+
+
+def test_the_riftlands_colours() -> None:
+    """Test a warm evening sky and fog and red leaves, over the plain Rift's ooze, red grass and spores."""
+    lands = _read('worldgen/biome/riftlands.json')
+    east = _read('worldgen/biome/the_rift.json')
+
+    assert lands['effects'] == {**east['effects'], 'foliage_color': '#b8323c'}
+    assert lands['effects']['water_color'] == east['effects']['water_color']
+    for key in ('minecraft:visual/water_fog_color', 'minecraft:visual/ambient_particles'):
+        assert lands['attributes'][key] == east['attributes'][key], key
+    assert lands['attributes']['minecraft:visual/sky_color'] == '#e8a27c'
+    assert lands['attributes']['minecraft:visual/fog_color'] == '#f0c9a8'
 
 
 def test_the_rift_moon_never_changes() -> None:

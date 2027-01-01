@@ -19,6 +19,7 @@ from vanilla blocks.
 | `paradox:sunshine_plateau` ("The Sunshine Plateau") | sunshine foliage, and 17 flat-topped hills of sunshine slate, by the Mobs plugin's pass | none | pale yellow sky (`#ffe98a`), cream fog (`#fff3c0`), light blue water (`#6fd0d8`); no rain or snow | 7 patches of the surface, by the Mobs plugin's pass; never in the dimension's biome source |
 | `paradox:shores_of_oblivion` ("The Shores of Oblivion") | one deep of rift sand on the low ground beside the ooze, by the Mobs plugin's pass | none | the plain Rift's ooze, water fog, spores and plant tints; sky (`#a2655b`) and fog (`#b5796b`) half way between the Rift's two halves; no rain or snow | the ooze of the old land and the strip beside it, by the Mobs plugin's pass; never in the dimension's biome source |
 | `paradox:duality_plains` ("The Duality Plains") | by the Mobs plugin's pass | none | soft violet sky (`#9c86d6`) and fog (`#c5b3e8`), purple leaves (`#9a4fd0`); the plain Rift's ooze, water fog, spores and grass tint; no rain or snow | patches of the surface, by the Mobs plugin's pass; never in the dimension's biome source |
+| `paradox:riftlands` ("The Riftlands") | bulfur, one deep, with riftshale boulders on it and lumps of riftshale in the rock below, by the Mobs plugin's pass | none | warm evening sky (`#e8a27c`), pale orange fog (`#f0c9a8`), red leaves (`#b8323c`); the plain Rift's ooze, water fog, spores and grass tint; no rain or snow | one patch of the new land, about 1,460 blocks from the arrival, by the Mobs plugin's pass; never in the dimension's biome source |
 | `paradox:primary_cave` | deepslate, with blobs of tuff and smooth basalt | none | dark teal fog (`#0f2a2e`), warped spores | `depth` 0.8 and more: everything from about y -37 down to the floor |
 
 - **The dimension type** reaches from **y -416 to 320** (`min_y` -416, `height` 736, `logical_height`
@@ -126,3 +127,4 @@ So does the Alluring Sanctuary's: `paradox:alluring_sanctuary`, freed by `mobs r
 So does the Sunshine Plateau's with `paradox:sunshine_plateau` and `mobs rift sunshine revert`.
 So do the Shores of Oblivion's with `paradox:shores_of_oblivion` and `mobs rift shores revert`.
 So do the Duality Plains' with `paradox:duality_plains` and `mobs rift duality revert`.
+So do the Riftlands' with `paradox:riftlands` and `mobs rift riftlands revert`.

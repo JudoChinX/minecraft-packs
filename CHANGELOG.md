@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- `rift` pack: the biome `paradox:riftlands`, the Riftlands, with a warm evening sky, pale orange fog and red leaves. The dimension never generates it; the Mobs plugin's `mobs rift riftlands apply` stores it in the surface's chunks. An older `rift` pack never goes back in while a chunk of it is stored: undo the paint first.
+
 ## [0.64.0] - 2026-12-31
 
 The Duality Plains: a new painted biome of the Rift, bronze, the Endersling and the Smilter.
