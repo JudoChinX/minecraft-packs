@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.66.0] - 2027-01-01
+
+The Quacker, the Octopus and the Soulmitter (minecraft/ideas#80, #81 and #82).
+
+### Added
+
+- `mobs` pack: the Quacker, the Octopus and the Soulmitter as BetterModel 3.5.0 display models, and six items: quacker armor, quacker hide and cooked quacker hide, the octopus tentacle and the cooked octopus tentacle, and the soul heart.
+
+### Changed
+
+- Nothing that was there before looks different. The `rift` pack is unchanged.
+
+minecraft-ref: d9009750f09d039aaacf5cb2f00608291ef0d525
+
 ## [0.65.0] - 2027-01-01
 
 Pastel foliage, barch and more detail (minecraft/ideas#78).
