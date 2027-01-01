@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "mobs:block/barch_planks",
+    "side": "mobs:block/barch_planks",
+    "top": "mobs:block/barch_planks"
+  }
+}

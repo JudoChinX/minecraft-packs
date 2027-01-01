@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_top_right_open",
+  "textures": {
+    "bottom": "mobs:block/barch_door_bottom",
+    "top": "mobs:block/barch_door_top"
+  }
+}

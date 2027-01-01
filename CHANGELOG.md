@@ -7,6 +7,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.65.0] - 2027-01-01
+
+Pastel foliage, barch and more detail (minecraft/ideas#78).
+
+### Added
+
+- Pastel Foliage (`mobs:pastel_foliage`), a mix of six pastels, on a mushroom stem state.
+- The barch set: log, leaves, planks, stairs, slab, door and trapdoor. They borrow a brown mushroom state, the waxed exposed copper grate (leaves), waxed weathered copper (planks), bamboo mosaic stairs, and the warped slab, door and trapdoor. Those vanilla pieces look like barch in every world from now on; none was placed anywhere.
+
+### Changed
+
+- Rift Sand, Paradox Gravel, Sunshine Foliage and Sunshine Slate drawn anew with more detail, in the same colors. The `rift` pack is unchanged.
+
+minecraft-ref: c87cfbebf661547f9d3a4a092fab63b04b2d6b6a
+
 ## [0.64.0] - 2026-12-31
 
 The Duality Plains: a new painted biome of the Rift, bronze, the Endersling and the Smilter.
