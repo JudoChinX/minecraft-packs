@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.67.0] - 2027-01-01
+
+The maze in the Ancient Shrine Ruin, the Exploder and its quarry, and the Adventurer's two looks (minecraft/ideas#77, #79 and #62).
+
+### Added
+
+- `mobs` pack: the Exploder and the Adventurer's two looks, one in a mask and one with antlers, as BetterModel 3.5.0 display models, and one item, the TNT stick.
+
+### Changed
+
+- Nothing that was there before looks different; the Adventurer's old model stays in the pack. The `rift` pack is unchanged.
+
+minecraft-ref: 95d89b4a2d6f4d395aec084eb10dd52a7e5d1911
+
 ## [0.66.0] - 2027-01-01
 
 The Quacker, the Octopus and the Soulmitter (minecraft/ideas#80, #81 and #82).

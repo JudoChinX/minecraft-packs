@@ -160,6 +160,7 @@ _ITEMS = (
     'quacker_armor',
     'quacker_hide',
     'soul_heart',
+    'tnt_stick',
 )
 _MODELS = (
     'blob',
@@ -289,6 +290,9 @@ _MODELS = (
     'octopus',
     'quacker',
     'soulmitter',
+    'adventurer_antlers',
+    'adventurer_mask',
+    'exploder',
 )
 # Uploaded models are whatever files sit in built-mobs/ (uploads come and go through a web page), never a fixed list.
 _UPLOADS = tuple(sorted(path.stem for path in (REPO_ROOT / 'built-mobs').glob('upl_*.bbmodel')))
