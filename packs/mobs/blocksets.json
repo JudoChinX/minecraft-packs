@@ -1,5 +1,16 @@
 {
   "states": {
+    "barch_log": {
+      "base": "brown_mushroom_block",
+      "faces": {
+        "down": "false",
+        "east": "true",
+        "north": "true",
+        "south": "true",
+        "up": "true",
+        "west": "true"
+      }
+    },
     "bronze_ore": {
       "base": "mushroom_stem",
       "faces": {
@@ -429,6 +440,17 @@
         "west": "false"
       }
     },
+    "pastel_foliage": {
+      "base": "mushroom_stem",
+      "faces": {
+        "down": "true",
+        "east": "true",
+        "north": "true",
+        "south": "false",
+        "up": "false",
+        "west": "false"
+      }
+    },
     "purpleheart_log_x": {
       "base": "mushroom_stem",
       "faces": {
@@ -574,6 +596,12 @@
     }
   },
   "pieces": {
+    "barch_leaves": "waxed_exposed_copper_grate",
+    "barch_planks": "waxed_weathered_copper",
+    "barch_stairs": "bamboo_mosaic_stairs",
+    "barch_slab": "warped_slab",
+    "barch_door": "warped_door",
+    "barch_trapdoor": "warped_trapdoor",
     "bronze_brick_stairs": "smooth_red_sandstone_stairs",
     "bronze_brick_slab": "smooth_red_sandstone_slab",
     "enchanted_oak_wood": "waxed_exposed_copper",
@@ -605,6 +633,12 @@
     "crimson_wall_hanging_sign": "enchanted_oak_hanging_sign"
   },
   "lang": {
+    "block.minecraft.waxed_exposed_copper_grate": "Barch Leaves",
+    "block.minecraft.waxed_weathered_copper": "Barch Planks",
+    "block.minecraft.bamboo_mosaic_stairs": "Barch Stairs",
+    "block.minecraft.warped_slab": "Barch Slab",
+    "block.minecraft.warped_door": "Barch Door",
+    "block.minecraft.warped_trapdoor": "Barch Trapdoor",
     "block.minecraft.smooth_red_sandstone_stairs": "Bronze Brick Stairs",
     "block.minecraft.smooth_red_sandstone_slab": "Bronze Brick Slab",
     "block.minecraft.waxed_exposed_copper": "Enchanted Oak Wood",

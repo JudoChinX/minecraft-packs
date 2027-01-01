@@ -7,9 +7,48 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.67.0] - 2027-01-01
+
+The maze in the Ancient Shrine Ruin, the Exploder and its quarry, and the Adventurer's two looks (minecraft/ideas#77, #79 and #62).
+
 ### Added
 
-- `rift` pack: the biome `paradox:riftlands`, the Riftlands, with a warm evening sky, pale orange fog and red leaves. The dimension never generates it; the Mobs plugin's `mobs rift riftlands apply` stores it in the surface's chunks. An older `rift` pack never goes back in while a chunk of it is stored: undo the paint first.
+- `mobs` pack: the Exploder and the Adventurer's two looks, one in a mask and one with antlers, as BetterModel 3.5.0 display models, and one item, the TNT stick.
+
+### Changed
+
+- Nothing that was there before looks different; the Adventurer's old model stays in the pack. The `rift` pack is unchanged.
+
+minecraft-ref: 95d89b4a2d6f4d395aec084eb10dd52a7e5d1911
+
+## [0.66.0] - 2027-01-01
+
+The Quacker, the Octopus and the Soulmitter (minecraft/ideas#80, #81 and #82).
+
+### Added
+
+- `mobs` pack: the Quacker, the Octopus and the Soulmitter as BetterModel 3.5.0 display models, and six items: quacker armor, quacker hide and cooked quacker hide, the octopus tentacle and the cooked octopus tentacle, and the soul heart.
+
+### Changed
+
+- Nothing that was there before looks different. The `rift` pack is unchanged.
+
+minecraft-ref: d9009750f09d039aaacf5cb2f00608291ef0d525
+
+## [0.65.0] - 2027-01-01
+
+Pastel foliage, barch and more detail (minecraft/ideas#78).
+
+### Added
+
+- Pastel Foliage (`mobs:pastel_foliage`), a mix of six pastels, on a mushroom stem state.
+- The barch set: log, leaves, planks, stairs, slab, door and trapdoor. They borrow a brown mushroom state, the waxed exposed copper grate (leaves), waxed weathered copper (planks), bamboo mosaic stairs, and the warped slab, door and trapdoor. Those vanilla pieces look like barch in every world from now on; none was placed anywhere.
+
+### Changed
+
+- Rift Sand, Paradox Gravel, Sunshine Foliage and Sunshine Slate drawn anew with more detail, in the same colors. The `rift` pack is unchanged.
+
+minecraft-ref: c87cfbebf661547f9d3a4a092fab63b04b2d6b6a
 
 ## [0.64.0] - 2026-12-31
 
