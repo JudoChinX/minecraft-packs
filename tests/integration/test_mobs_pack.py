@@ -293,6 +293,7 @@ _MODELS = (
     'adventurer_antlers',
     'adventurer_mask',
     'exploder',
+    'riftshale_golem',
 )
 # Uploaded models are whatever files sit in built-mobs/ (uploads come and go through a web page), never a fixed list.
 _UPLOADS = tuple(sorted(path.stem for path in (REPO_ROOT / 'built-mobs').glob('upl_*.bbmodel')))

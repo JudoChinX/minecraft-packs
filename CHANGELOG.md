@@ -7,6 +7,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.68.0] - 2027-01-01
+
+The Riftlands, riftshale and its golem (minecraft/ideas#83).
+
+### Added
+
+- `rift` pack: the biome `paradox:riftlands`, the Riftlands, with a warm evening sky, pale orange fog and red leaves. The dimension never generates it; the Mobs plugin's `mobs rift riftlands apply` stores it in the surface's chunks. An older `rift` pack never goes back in while a chunk of it is stored: undo the paint first.
+- `mobs` pack: the Riftshale Golem as a BetterModel 3.5.0 display model; bulfur, riftshale, polished and chiseled riftshale on four mushroom stem states; and the polished riftshale stairs and slab.
+
+### Changed
+
+- Dark prismarine stairs and slabs look like polished riftshale in every world from now on; none was placed anywhere. The full dark prismarine block keeps its look.
+
+minecraft-ref: d0bc2d2fc0641e2e64712525a4416d03239f457a
+
 ## [0.67.0] - 2027-01-01
 
 The maze in the Ancient Shrine Ruin, the Exploder and its quarry, and the Adventurer's two looks (minecraft/ideas#77, #79 and #62).

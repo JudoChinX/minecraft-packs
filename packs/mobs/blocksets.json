@@ -66,6 +66,17 @@
         "west": "true"
       }
     },
+    "bulfur": {
+      "base": "mushroom_stem",
+      "faces": {
+        "down": "true",
+        "east": "false",
+        "north": "false",
+        "south": "true",
+        "up": "false",
+        "west": "false"
+      }
+    },
     "duality_foliage": {
       "base": "mushroom_stem",
       "faces": {
@@ -572,6 +583,39 @@
         "west": "true"
       }
     },
+    "riftshale": {
+      "base": "mushroom_stem",
+      "faces": {
+        "down": "true",
+        "east": "true",
+        "north": "false",
+        "south": "false",
+        "up": "true",
+        "west": "true"
+      }
+    },
+    "polished_riftshale": {
+      "base": "mushroom_stem",
+      "faces": {
+        "down": "true",
+        "east": "true",
+        "north": "false",
+        "south": "true",
+        "up": "false",
+        "west": "false"
+      }
+    },
+    "chiseled_riftshale": {
+      "base": "mushroom_stem",
+      "faces": {
+        "down": "false",
+        "east": "false",
+        "north": "true",
+        "south": "false",
+        "up": "true",
+        "west": "false"
+      }
+    },
     "sunshine_foliage": {
       "base": "brown_mushroom_block",
       "faces": {
@@ -626,7 +670,9 @@
     "limeclover_trapdoor": "waxed_weathered_copper_trapdoor",
     "limeclover_fence": "mangrove_fence",
     "limeclover_fence_gate": "mangrove_fence_gate",
-    "purpleheart_door": "crimson_door"
+    "purpleheart_door": "crimson_door",
+    "polished_riftshale_stairs": "dark_prismarine_stairs",
+    "polished_riftshale_slab": "dark_prismarine_slab"
   },
   "walls": {
     "crimson_wall_sign": "enchanted_oak_sign",
@@ -665,7 +711,9 @@
     "block.minecraft.waxed_weathered_copper_trapdoor": "Limeclover Trapdoor",
     "block.minecraft.mangrove_fence": "Limeclover Fence",
     "block.minecraft.mangrove_fence_gate": "Limeclover Fence Gate",
-    "block.minecraft.crimson_door": "Purpleheart Door"
+    "block.minecraft.crimson_door": "Purpleheart Door",
+    "block.minecraft.dark_prismarine_stairs": "Polished Riftshale Stairs",
+    "block.minecraft.dark_prismarine_slab": "Polished Riftshale Slab"
   },
   "textures": [
     "minecraft/textures/gui/hanging_signs/crimson.png",
