@@ -1,5 +1,7 @@
 {
   "block.minecraft.orange_carpet": "Paradox Snow Mat",
+  "effect.minecraft.luck": "Ramming",
+  "effect.minecraft.unluck": "Air Drown",
   "block.minecraft.waxed_exposed_copper_grate": "Barch Leaves",
   "block.minecraft.waxed_weathered_copper": "Barch Planks",
   "block.minecraft.bamboo_mosaic_stairs": "Barch Stairs",

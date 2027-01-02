@@ -77,6 +77,9 @@ Every custom mob look on the server this repository serves, as one resource pack
 - **Daxton's 64th batch**, from the same pipeline: the Octopus, the Quacker and the Soulmitter.
 - **Daxton's 65th batch**, from the same pipeline: the Adventurer Antlers, the Adventurer Mask and the Exploder.
 - **Daxton's 66th batch**, from the same pipeline: the Riftshale Golem.
+- **Daxton's 67th batch**, from the same pipeline: the Bruger, the Bushmet, the Hobo, the Shadow Waling and the
+  Waling. Two vanilla effects get icons of our own: Bad Luck shows as Air Drown, Luck as Ramming
+  (`assets/minecraft/textures/mob_effect/`).
 - **Daxton's 55th and 56th batches and the Alluring Sanctuary**, from the same pipeline: the Croaky, the Duality
   Monkey, the Dust Devil, the Flowered Turtle, the Ice Mite, the Prieft Fish and the Sugar Fly.
 - **Daxton's batches 54, 57 and 58**, from the same pipeline: the Arch Pillager and his wand, the Varner, the Dawn

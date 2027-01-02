@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.69.0] - 2027-01-02
+
+The Walings, the Bushmet, the Hobo and the Bruger (minecraft/ideas#84, #85, #89 and #90).
+
+### Added
+
+- `mobs` pack: the Waling, the Shadow Waling, the Bushmet, the Hobo and the Bruger as BetterModel 3.5.0 display models, and three items: the Bushmet Horn, the Potion of Ramming and the Hobo Feather.
+
+### Changed
+
+- The icons of two vanilla effects: Bad Luck shows as Air Drown and Luck as Ramming, with those names for a client in English (US). Nothing else that was there before looks different. The `rift` pack is unchanged.
+
+minecraft-ref: 9cc8f4659e2e173e00d52cb94f40b4fff806c3bc
+
 ## [0.68.0] - 2027-01-01
 
 The Riftlands, riftshale and its golem (minecraft/ideas#83).

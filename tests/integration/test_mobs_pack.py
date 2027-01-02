@@ -161,6 +161,9 @@ _ITEMS = (
     'quacker_hide',
     'soul_heart',
     'tnt_stick',
+    'bushmet_horn',
+    'hobo_feather',
+    'potion_of_ramming',
 )
 _MODELS = (
     'blob',
@@ -294,6 +297,11 @@ _MODELS = (
     'adventurer_mask',
     'exploder',
     'riftshale_golem',
+    'bruger',
+    'bushmet',
+    'hobo',
+    'shadow_waling',
+    'waling',
 )
 # Uploaded models are whatever files sit in built-mobs/ (uploads come and go through a web page), never a fixed list.
 _UPLOADS = tuple(sorted(path.stem for path in (REPO_ROOT / 'built-mobs').glob('upl_*.bbmodel')))
@@ -468,6 +476,8 @@ _RESKIN = (
     'minecraft/blockstates/bubble_coral.json',
     'minecraft/blockstates/horn_coral.json',
     'minecraft/textures/environment/celestial/moon/new_moon.png',
+    'minecraft/textures/mob_effect/luck.png',
+    'minecraft/textures/mob_effect/unluck.png',
 )
 # The Alluring Sanctuary's plants: the dry coral each is drawn as, and its block model. A wet one is still vanilla's.
 _CORALS = {
@@ -512,7 +522,7 @@ def test_mobs_recolours_nothing() -> None:
 
     The files it may hold under ``assets/minecraft/`` are the items atlas, each borrowed block's blockstate and the
     tripwire's, JSON naming vanilla textures and block models, and the vanilla files listed in ``_RESKIN``: the paradox snow
-    mat's model, name and PNG, the propagule's and the seven corals' blockstates, and the new moon's picture. A block set
+    mat's model, name and PNG, the propagule's and the seven corals' blockstates, the new moon's picture and two effects' icons. A block set
     adds its pieces' blockstates, their names and, for its signs, its boards. Every PNG among them is original art.
     """
     assert _MOBS.vanilla is None
@@ -530,7 +540,8 @@ def test_mobs_recolours_nothing() -> None:
     allowed += _SETS['textures']
     assert shipped == sorted(allowed)
     lang = json.loads((_ASSETS / 'minecraft' / 'lang' / 'en_us.json').read_text())
-    assert lang == {'block.minecraft.orange_carpet': 'Paradox Snow Mat'} | _SETS['lang']
+    effects = {'effect.minecraft.luck': 'Ramming', 'effect.minecraft.unluck': 'Air Drown'}
+    assert lang == {'block.minecraft.orange_carpet': 'Paradox Snow Mat'} | effects | _SETS['lang']
 
 
 def test_atlas_only_maps_illager_and_pig_textures_onto_the_packs_own_sprites() -> None:
